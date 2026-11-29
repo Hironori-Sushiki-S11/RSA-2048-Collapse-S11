@@ -1,0 +1,37 @@
+name: AA independent review submission intake
+
+on:
+  pull_request:
+    paths:
+      - 'aa_review/**'
+      - '.github/workflows/aa-review-submissions.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compare-review-submissions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout revision
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Configure Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run all packet gate unit tests
+        run: python -m unittest discover -s aa_review -p 'test_*.py' -v
+      - name: Intake independent review packets (or report waiting state)
+        run: python aa_review/run_submissions.py
+      - name: Preserve comparison or waiting report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: aa-independent-review-report
+          path: aa_review/output/review-comparison.json
+          if-no-files-found: warn
+          retention-days: 30

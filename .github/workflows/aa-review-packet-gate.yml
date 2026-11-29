@@ -1,0 +1,27 @@
+name: AA independent review packet gate
+
+on:
+  pull_request:
+    paths:
+      - 'aa_review/**'
+      - '.github/workflows/aa-review-packet-gate.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  review-packet-unit-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout revision
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Configure Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run independent review gate tests
+        run: python -m unittest discover -s aa_review -p 'test_*.py' -v

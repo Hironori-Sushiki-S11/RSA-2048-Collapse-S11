@@ -1,0 +1,39 @@
+name: AA Layer 2 shared observation Select reproduction
+
+on:
+  pull_request:
+    paths:
+      - "aa_review/layer2_shared_observation_20261130/**"
+      - ".github/workflows/aa-layer2-shared-observation-20261130.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    name: Reproduce shared structural-observation Select
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verify frozen Python source before run
+        working-directory: aa_review/layer2_shared_observation_20261130
+        run: echo "4d254b6a8b9019de430902da473dc4967d77fa957645f1a2e1b881ba5f7db93c  AA_layer2_shared_observation_20261130.py" | sha256sum -c -
+      - name: Run matched controls, truth-oracle safeguards and adversarial checks
+        working-directory: aa_review/layer2_shared_observation_20261130
+        run: python AA_layer2_shared_observation_20261130.py
+      - name: Validate deterministic outcomes and source archive
+        working-directory: aa_review/layer2_shared_observation_20261130
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Save full evidence JSON
+        uses: actions/upload-artifact@v4
+        with:
+          name: aa-layer2-shared-observation-evidence
+          path: |
+            aa_review/layer2_shared_observation_20261130/AA_layer2_shared_observation_results_20261130.json
+            aa_review/layer2_shared_observation_20261130/AA_layer2_shared_observation_deterministic_20261130.json
+          retention-days: 90

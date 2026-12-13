@@ -1,0 +1,47 @@
+name: AA layer-two nonperiodic power observer reproduction
+
+on:
+  pull_request:
+    paths:
+      - "aa_review/layer2_power_observer_20261130/**"
+      - ".github/workflows/aa-layer2-power-observer-20261130.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify classical power witness layer-two extension
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install independent validation oracle
+        run: python -m pip install sympy==1.14.0
+      - name: Run factor-blind input observer and cross-check
+        working-directory: aa_review/layer2_power_observer_20261130
+        run: python AA_layer2_power_extension_20261130.py
+      - name: Assert exact counts and explicit claim boundaries
+        working-directory: aa_review/layer2_power_observer_20261130
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open("AA_layer2_power_extension_results_20261130.json"))
+          a=d["axes_2_to_40"]
+          b=d["axes_128_only"]
+          assert a["new_composite_witnesses"]==37
+          assert b["new_composite_witnesses"]==91
+          assert a["existing_gate"]["COMPOSITE_CERTIFIED"]==15246
+          assert a["power_observer_added"]["COMPOSITE_CERTIFIED"]==15283
+          assert a["power_observer_added"]["UNRESOLVED_GENERATIVE_STRUCTURE"]==4465
+          assert a["false_certificates_by_validation_oracle"]==0
+          assert b["false_certificates_by_validation_oracle"]==0
+          assert d["independent_power_validation"]["count"]==20299
+          assert d["not_a_new_AA_exclusive_observable"] is True
+          assert d["autonomous_discovery_of_unknown_observer"] is False
+          print("AA_LAYER2_COUNTS_AND_BOUNDARIES_PASS")
+          PY

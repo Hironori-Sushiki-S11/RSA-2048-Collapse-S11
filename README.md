@@ -11,6 +11,11 @@ AA records modular observations as an Address. When a new integer collides with 
 
 [査読ガイド / Review guide](AI_REVIEW_GUIDE.md) · [実験資料 / Evidence](aa_review/) · [二層監査 / #7 snapshot 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/4f2ec9f0a920aa6ab08994847742d61d050d393d) · [MIT](LICENSE)
 
+## 設計評価と独立検証ガイド / Architectural evaluation and independent verification
+
+- [PureAA の設計評価と独立検証ガイド（日本語・v1 → v2）](docs/EVALUATION_JA.md)
+- [PureAA architectural evaluation and guide to independent verification (English, v1 → v2)](docs/EVALUATION_EN.md)
+
 ## 1. 住所が重なるとき / When Addresses coincide
 
 音叉を一つの観測軸、いくつもの軸から返る音の組み合わせを和音と考えてみてください。二つの整数が同じ和音に聞こえたら、どの音叉を加えると違いが聞こえるでしょうか。

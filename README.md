@@ -9,7 +9,7 @@ Adaptive Address（AA）は、整数を複数の軸で観測し、その結果�
 
 AA records modular observations as an Address. When a new integer collides with an existing one, AA can extend the Address while preserving distinctions already made. A second question guides the structural experiments. **For a single integer, which hypotheses can the next observation rule out?**
 
-[査読ガイド / Review guide](AI_REVIEW_GUIDE.md) · [実験資料 / Evidence](aa_review/) · [検証対象 / Snapshot 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/4f2ec9f0a920aa6ab08994847742d61d050d393d) · [MIT](LICENSE)
+[査読ガイド / Review guide](AI_REVIEW_GUIDE.md) · [実験資料 / Evidence](aa_review/) · [二層監査 / #7 snapshot 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/4f2ec9f0a920aa6ab08994847742d61d050d393d) · [MIT](LICENSE)
 
 ## 1. 住所が重なるとき / When Addresses coincide
 
@@ -24,12 +24,60 @@ AA records modular observations as an Address. When a new integer collides with 
 
 Think of each axis as a tuning fork and the combined readings as a chord. Both primes and composites can share a chord. For residue coordinates, two integers have the same Address exactly when the least common multiple of the observed moduli divides their difference. Here, 6 divides $25-19$, but 5 does not.
 
+## 2. 設計思想 — 構成要素からの非破壊的完全再現 / Forward Structural Reconstruction
+
+**1億桁の整数を見分けるために、まず1億桁すべてを書き出す必要があるでしょうか。**  
+*Must we write out a hundred million digits to tell two integers apart?*
+
+整数が $N=2^E+\delta$ という形で与えられたとき、指数 $E$ と差分 $\delta$ を使って、必要な軸 $q$ の座標を直接求められます。
+
+$$
+N \bmod q = \bigl((2^E \bmod q) + \delta\bigr) \bmod q
+$$
+
+ここでいう「完全再現」の対象は、選んだ軸上の**観測座標すべて**です。構成要素から座標を何度でも計算し直せます。住所が重なったら、既存の座標を残し、違いが現れる軸を追加します。
+
+Given the exponent and offset, PureAA can reproduce every coordinate on the selected axes without expanding the decimal integer. This is a forward calculation. The Address alone need not determine the original integer outside the tested corpus.
+
+### 1ペアで見る軸選択 / How one pair became distinguishable
+
+[100M Digits v1 と v2](aa_review/aa_100m_digits_sparse_20261213/REVIEW_TASK.md) は、同じ24整数と同じ初期8軸から出発します。固定軸29で最後まで重なったペア C06 を追うと、どの情報を残し、何を加えたかが見えます。
+
+| 入力 / Input | 共通の先頭8座標 / Preserved prefix | v1 · mod 29 | v2 · mod 47 |
+|---|---|---:|---:|
+| C06_A | `2, 4, 3, 6, 9, 12, 0, 16` | 8 | **29** |
+| C06_B | `2, 4, 3, 6, 9, 12, 0, 16` | 8 | **41** |
+
+v2 は候補6軸で分離できるペア数を比較し、12ペアすべてを分ける最初の候補47を選びました。29と47はそれぞれの実験で選んだ第9軸です。
+
+Both runs began with the same eight coordinates. In v1, the fixed ninth axis left C06 tied. In v2, the algorithm scored six candidates and retained only 47. That single update separated all 12 pairs.
+
+## 3. 設計を評価する4つの観点 / Four aspects of the design
+
+1. **計算量 / Scaling**  
+   法 $q$ を固定すると、1座標の累乗計算に必要な剰余乗算は $O(\log E)$ 回です。[v2の保存記録](aa_review/aa_100m_digits_sparse_20261213/pureaa_100m_digits_adaptive_v2_results.json) では、24整数の初期観測・軸選択・再計算監査を含む総時間は **0.739 ms** でした。  
+   For a fixed modulus, the number of modular multiplications per coordinate scales with the bit length of the exponent. The archived time is one run. Total work also depends on corpus size and the number of axes evaluated.
+
+2. **必要な資源 / Resource requirements**  
+   [v2の実装](aa_review/aa_100m_digits_sparse_20261213/pureaa_100m_digits_adaptive_v2.py) は指数と差分を保持し、Python 3.9以上の標準ライブラリだけで動作します。スマートフォンでの実行時間、最大メモリ、消費電力は今後の測定項目です。  
+   The sparse benchmark uses the Python standard library and avoids storing the full decimal expansion. The archived run does not establish mobile performance, peak memory or energy use.
+
+3. **非破壊的更新と監査 / Preservation and replay**  
+   v2 では24整数すべてが異なる住所を持ち、全9座標を再計算した結果は全件で台帳と一致しました。  
+   All 24 Addresses were distinct. Recomputing all nine coordinates for each input produced zero mismatches. The deterministic hash covers the result core and excludes timing.
+
+4. **応用の可能性 / Research directions**  
+   大規模な状態を更新するたびに、以前の区別が保たれたかを検査できるでしょうか。状態の整合性検査や構造に基づく認証への応用は、今後の研究課題です。  
+   Future work could test whether updates preserve distinctions in large state collections. Authentication would require a threat model and independent security analysis. These results establish no post-quantum security guarantee.
+
+## 4. 二層アーキテクチャ / Two-layer architecture
+
 - **第一層 / Identity** — 現在の有限集合で、どの整数同士がまだ同じ住所を持つか。Which pairs remain indistinguishable in this finite corpus?
 - **第二層 / Structure** — 単独の整数について、保有情報からどの生成仮説を排除でき、何が未確定か。Which hypotheses about one integer can the retained observations exclude, and which remain unresolved?
 
-## 2. 研究モジュール / Evidence by experiment
+## 5. 研究モジュール / Evidence by experiment
 
-番号から各実験の README を開けます。各行はその実験で検証した範囲を示します。  
+各リンクから実験ごとの資料を開けます。各行はその実験で検証した範囲を示します。  
 Each link opens a separate experiment with its own inputs, checks and limits.
 
 | PR | 検証対象と主張の境界 / Test and limit |
@@ -42,7 +90,14 @@ Each link opens a separate experiment with its own inputs, checks and limits.
 | [12](aa_review/aa_nondestructive_update_20261202/README.md) | **第一層の非破壊的更新**　1,024〜131,072ビットの8段階で既存の座標と識別を保つ。Eight staged updates test preservation on constructed finite cohorts. |
 | [100M Digits](aa_review/aa_100m_digits_sparse_20261213/) | **第一層の疎表現**　100,000,001〜100,061,747桁。固定軸 mod 29 で11/12ペアを分離、再計算不一致0件。Sparse Layer-1 update · [Core SHA-256: `783e7ac5...`](aa_review/aa_100m_digits_sparse_20261213/REVIEW_TASK.md) · **v2** 初期8軸から mod 47 を自律選択し、1ラウンドで12/12ペアを完全分離（固有住所24/24、再計算不一致0件）。[v2 Core SHA-256: `931fdb6e...`](aa_review/aa_100m_digits_sparse_20261213/REVIEW_TASK.md) |
 
-## 3. 再現手順 / Reproduce the two-layer audit
+## 6. 再現手順 / Reproduction
+
+### 1億桁超の実験 / 100M Digits · [PR #13](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/pull/13) · [PR #14](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/pull/14)
+
+[統合版 29b23de](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/29b23de91b40e65ac6c8e9440fae2aad00b33397) で [v1・v2の再現手順](aa_review/aa_100m_digits_sparse_20261213/REVIEW_TASK.md) を実行してください。保存ファイルの照合後、再実行した結果の `core` を比較します。  
+Use the linked snapshot for both sparse benchmarks. Verify the archived checksums and compare the regenerated cores. The older snapshot below covers the two-layer audit.
+
+### 二層監査 / Two-layer audit · PR #7
 
 Linux、Python 3.13、GNU sha256sum を想定。空の作業場所で実行してください。SymPy はこの実験の独立検算に使います。  
 Use a fresh checkout. Verify the archived files before running the audit and compare the regenerated output afterward.
@@ -71,7 +126,7 @@ Of 19,999 inputs, the audit reports 251 certified primes, 15,246 certified compo
 | #10, #11 | 実行して決定論的 JSON を生成してから台帳と照合。Generate the deterministic JSON before checking the manifest. |
 | [#7](aa_review/two_layer_20261130/REVIEW_TASK.md), [#11](aa_review/layer2_shared_observation_20261130/REVIEW_TASK.md), [#12](aa_review/aa_nondestructive_update_20261202/REVIEW_TASK.md) | 個別の査読仕様 / Module-specific review tasks |
 
-## 4. 主張の境界 / Claims & Boundaries
+## 7. 主張の境界 / Claims & Boundaries
 
 **識別と証明。** 有限集合で衝突がゼロになっても、集合外の全整数の一意識別や素数性は保証されません。#11 では2,374件で正しい仮説の誤排除がゼロでした。限定した仮説がすべて消えても、一般の積の可能性は残ります。
 
@@ -82,11 +137,21 @@ Finite identification is relative to the tested corpus. In #11, no true hypothes
 研究の主体は Adaptive Address です。リポジトリ名は初期の応用研究に由来します。これらの実験から、汎用素因数分解や RSA-2048 の解読は主張しません。  
 Adaptive Address is the research subject. The repository name reflects earlier application work. These experiments establish neither general-purpose factorization nor a break of RSA-2048.
 
+## 8. 現代の計算機科学への問い / An Open Question to Modern Computing
+
+**巨大な対象を識別するために、その大きさをどこまで背負う必要があるでしょうか。**
+
+構成要素とその関係を保持できるとき、どの情報を保存し、どの座標を必要なときに再現すれば、これまでの区別を保ったまま新しい違いを見つけられるでしょうか。展開にかかる費用と、軸の選択・再計算・監査にかかる費用を合わせて比べると、どのような条件で時間やメモリ、電力を節約できるでしょうか。
+
+**How much of a large structure must we carry to identify it?**
+
+When we know how a structure was generated, what should we store and what can we reconstruct on demand while preserving earlier distinctions? Once we count the cost of selection, replay and verification, when does this approach save time, memory or energy?
+
 **Author** Hironori Sushiki (蘇 博則 / S11) · [MIT License](LICENSE)
 
 ---
 
-## 既存の研究資料 / Research archive
+## 9. 既存の研究資料 / Research archive
 
 [統合時点の README 全文 / Original README at 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/4f2ec9f0a920aa6ab08994847742d61d050d393d/README.md)
 

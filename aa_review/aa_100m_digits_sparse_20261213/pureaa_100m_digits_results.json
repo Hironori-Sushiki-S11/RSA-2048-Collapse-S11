@@ -1,0 +1,68 @@
+{
+  "deterministic_sha256": "783e7ac5360bae45a1e3c988010113a36e85fe200321c8a85d26e81440882134",
+  "timing_ms": {
+    "initial_8_axis_observation_ms": 0.214,
+    "non_destructive_axis_append_ms": 0.023,
+    "total_elapsed_ms": 0.609
+  },
+  "core": {
+    "benchmark_id": "PureAA-100M-Digits-Sparse-Nondestructive-v1",
+    "min_decimal_digits": 100000001,
+    "max_decimal_digits": 100061747,
+    "min_bit_length": 332192811,
+    "max_bit_length": 332397928,
+    "corpus_size": 24,
+    "pair_count": 12,
+    "initial_axes": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "added_axis": 29,
+    "initial_collisions_verified": 12,
+    "resolved_pairs_after_extension": 11,
+    "unique_addresses_final": 23,
+    "nondestructive_replay_mismatches": 0,
+    "sample_pair_0": {
+      "A": {
+        "label": "C00_A",
+        "expression": "2^332192810 + (1)",
+        "bit_length": 332192811,
+        "decimal_digits": 100000001
+      },
+      "B": {
+        "label": "C00_B",
+        "expression": "2^332200730 + (1)",
+        "bit_length": 332200731,
+        "decimal_digits": 100002385
+      },
+      "address_A": [
+        2,
+        0,
+        5,
+        2,
+        5,
+        5,
+        5,
+        17,
+        23
+      ],
+      "address_B": [
+        2,
+        0,
+        5,
+        2,
+        5,
+        5,
+        5,
+        17,
+        6
+      ]
+    }
+  }
+}

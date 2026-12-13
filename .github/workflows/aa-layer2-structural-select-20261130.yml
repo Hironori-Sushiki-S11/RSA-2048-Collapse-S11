@@ -1,0 +1,31 @@
+name: AA Layer 2 structural Select reproduction
+on:
+  pull_request:
+    paths:
+      - 'aa_review/layer2_structural_select_20261130/**'
+      - '.github/workflows/aa-layer2-structural-select-20261130.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install independent validation oracle
+        run: python -m pip install sympy==1.14.0
+      - name: Run all matched controls, adversarial cases, and oracle validation
+        working-directory: aa_review/layer2_structural_select_20261130
+        run: python AA_layer2_structural_select_20261130.py
+      - name: Check exact source and deterministic evidence SHA-256
+        working-directory: aa_review/layer2_structural_select_20261130
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Upload timing and memory sample (not a frozen checksum)
+        uses: actions/upload-artifact@v4
+        with:
+          name: aa-layer2-select-runtime
+          path: aa_review/layer2_structural_select_20261130/AA_layer2_structural_select_results_20261130.json

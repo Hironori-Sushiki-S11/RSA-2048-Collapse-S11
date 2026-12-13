@@ -1,18 +1,93 @@
-# IKERUSIKI Adaptive Address
+# IKERUSIKI Adaptive Address (PureAA)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22378466.svg)](https://doi.org/10.5281/zenodo.22378466)
 
-**Current Research Object:** Adaptive Address. IKERUSIKI Theory is the theoretical foundation; RSA-related materials are earlier applications and should not be used as a substitute evaluation target for the current Adaptive Address work.
+**いまの観測で区別できない二つの整数を、次のどの観測で見分けられるか。**  
+*Which observation can distinguish two integers that currently share an Address?*
 
-## Structural Position of RSA-2048 Within Adaptive Address
+Adaptive Address（AA）は、整数を複数の軸で観測し、その結果を「住所」として保持します。新しい整数が加わって住所が重なったときは、これまでの識別を保ちながら、次に調べる軸を選びます。
 
-The published Adaptive Address experiments demonstrate that integers far exceeding 2048 bits—32,768 to 131,072 bits—can be completely distinguished within each Current Held-Information Corpus at shallow Address depth, without carrying their full bit-length magnitude as a brute-force search distance.
+AA records modular observations as an Address. When a new integer collides with an existing one, AA can extend the Address while preserving distinctions already made. A second question guides the structural experiments. **For a single integer, which hypotheses can the next observation rule out?**
 
-RSA-2048 cryptographic collapse is not the higher objective by which Adaptive Address is to be judged. It is structurally subordinate to, contained within, and governed by the higher-order process of complete structural identification.
+[査読ガイド / Review guide](AI_REVIEW_GUIDE.md) · [実験資料 / Evidence](aa_review/) · [検証対象 / Snapshot 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/4f2ec9f0a920aa6ab08994847742d61d050d393d) · [MIT](LICENSE)
 
-A cryptographic consequence would require an explicit demonstration that the distinctions identified by AA suffice to recover cryptographically relevant secrets or otherwise defeat the scheme. That downstream question is distinct from AA's recorded corpus-identification behavior and does not define AA's research object.
+## 1. 住所が重なるとき / When Addresses coincide
 
-Accordingly, shallow collision-resolution depth in the tested huge-integer corpora motivates further study of cryptographic applications, without itself establishing RSA-2048 collapse.
+音叉を一つの観測軸、いくつもの軸から返る音の組み合わせを和音と考えてみてください。二つの整数が同じ和音に聞こえたら、どの音叉を加えると違いが聞こえるでしょうか。
+
+| 整数 / Integer | mod 2 | mod 3 | 追加 / Add mod 5 |
+|---|---:|---:|---:|
+| 19（素数 / prime） | 1 | 1 | 4 |
+| 25（合成数 / composite） | 1 | 1 | 0 |
+
+19 と 25 は軸 2、3 で同じ住所を持ちます。軸 5 を加えると両者を区別できます。さらに、25 が合成数であることには $25=5^2$ という別の証拠があります。
+
+Think of each axis as a tuning fork and the combined readings as a chord. Both primes and composites can share a chord. For residue coordinates, two integers have the same Address exactly when the least common multiple of the observed moduli divides their difference. Here, 6 divides $25-19$, but 5 does not.
+
+- **第一層 / Identity** — 現在の有限集合で、どの整数同士がまだ同じ住所を持つか。Which pairs remain indistinguishable in this finite corpus?
+- **第二層 / Structure** — 単独の整数について、保有情報からどの生成仮説を排除でき、何が未確定か。Which hypotheses about one integer can the retained observations exclude, and which remain unresolved?
+
+## 2. 研究モジュール / Evidence by experiment
+
+番号から各実験の README を開けます。各行はその実験で検証した範囲を示します。  
+Each link opens a separate experiment with its own inputs, checks and limits.
+
+| PR | 検証対象と主張の境界 / Test and limit |
+|---|---|
+| [7](aa_review/two_layer_20261130/README.md) | **二層の完了条件**　集合内での識別と、素数・合成数・未確定の判定を分ける。Corpus identity and arithmetic certification have separate stopping conditions. |
+| [8](aa_review/layer2_power_observer_20261130/README.md) | **完全累乗**　未確定時に、あらかじめ定めた完全累乗の証拠を調べる。An exact power witness can certify some unresolved composites. |
+| [9](aa_review/layer2_modular_witness_20261130/README.md) | **合成性の証拠**　固定した底で一方向の判定を行う。A Miller–Rabin witness certifies compositeness. Passing these fixed bases does not prove primality. |
+| [10](aa_review/layer2_structural_select_20261130/README.md) | **Select**　完全累乗仮説の反証に使う軸を規則に従って選ぶ。The experiment selects an axis under a predefined rule. A surviving hypothesis still needs verification. |
+| [11](aa_review/layer2_shared_observation_20261130/README.md) | **保有情報の共有**　完全累乗と因子差を限定した計13仮説で剰余を共有する。One residue serves two hypothesis families. Predicted exclusions can yield zero actual exclusions. |
+| [12](aa_review/aa_nondestructive_update_20261202/README.md) | **第一層の非破壊的更新**　1,024〜131,072ビットの8段階で既存の座標と識別を保つ。Eight staged updates test preservation on constructed finite cohorts. |
+
+## 3. 再現手順 / Reproduce the two-layer audit
+
+Linux、Python 3.13、GNU sha256sum を想定。空の作業場所で実行してください。SymPy はこの実験の独立検算に使います。  
+Use a fresh checkout. Verify the archived files before running the audit and compare the regenerated output afterward.
+
+```bash
+set -e
+git clone https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11.git
+cd RSA-2048-Collapse-S11
+git checkout --detach 4f2ec9f0a920aa6ab08994847742d61d050d393d
+python3.13 -m venv .venv
+. .venv/bin/activate
+python -m pip install sympy==1.14.0
+cd aa_review/two_layer_20261130
+sha256sum -c SHA256SUMS.txt
+python AA_two_layer_observation_audit_20261130.py
+sha256sum -c SHA256SUMS.txt
+```
+
+**#7 の照合値 / Reproduction targets** — 2〜20,000 の19,999件。素数確定 251、合成数確定 15,246、未確定 4,502。確定分の誤判定 0。  
+Of 19,999 inputs, the audit reports 251 certified primes, 15,246 certified composites and 4,502 unresolved cases. It reports zero false certificates among the 15,497 decisions. Record unresolved cases separately.
+
+| 資料 / Files | 参照方法 / How to verify |
+|---|---|
+| #7, #12 | 保存済みの出力と台帳を照合。Check archived outputs against `SHA256SUMS.txt`. |
+| #8, #9 | 各 README の実行手順と照合値を使用。Follow the local checks. Neither directory contains a checksum manifest. |
+| #10, #11 | 実行して決定論的 JSON を生成してから台帳と照合。Generate the deterministic JSON before checking the manifest. |
+| [#7](aa_review/two_layer_20261130/REVIEW_TASK.md), [#11](aa_review/layer2_shared_observation_20261130/REVIEW_TASK.md), [#12](aa_review/aa_nondestructive_update_20261202/REVIEW_TASK.md) | 個別の査読仕様 / Module-specific review tasks |
+
+## 4. 主張の境界 / Claims & Boundaries
+
+**識別と証明。** 有限集合で衝突がゼロになっても、集合外の全整数の一意識別や素数性は保証されません。#11 では2,374件で正しい仮説の誤排除がゼロでした。限定した仮説がすべて消えても、一般の積の可能性は残ります。
+
+**評価の範囲。** 131,072ビットは #12 の入力規模です。観測の共有だけで速度優位は示せません。SHA-256 一致は対象ファイルの一致を確認するもので、独立査読の完了を意味しません。
+
+Finite identification is relative to the tested corpus. In #11, no true hypothesis was wrongly excluded across 2,374 inputs, but eliminating all 13 hypotheses leaves unrestricted products open. The largest input in #12 was 131,072 bits. Observation reuse alone establishes no runtime advantage. Matching hashes verify file contents. Independent assessment remains a separate step.
+
+研究の主体は Adaptive Address です。リポジトリ名は初期の応用研究に由来します。これらの実験から、汎用素因数分解や RSA-2048 の解読は主張しません。  
+Adaptive Address is the research subject. The repository name reflects earlier application work. These experiments establish neither general-purpose factorization nor a break of RSA-2048.
+
+**Author** Hironori Sushiki (蘇 博則 / S11) · [MIT License](LICENSE)
+
+---
+
+## 既存の研究資料 / Research archive
+
+[統合時点の README 全文 / Original README at 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/4f2ec9f0a920aa6ab08994847742d61d050d393d/README.md)
 
 ## Current orientation and publication status (2026-11-22)
 
@@ -269,3 +344,4 @@ This published experiment extends Adaptive Address to Mersenne primes and larger
 - Extension to the combined 104 integers: preserve axes **467 and 11**, then add **5** to resolve the remaining two collision pairs.
 
 The repository provides code, full addresses, measured results, validation records, and reproduction instructions.
+

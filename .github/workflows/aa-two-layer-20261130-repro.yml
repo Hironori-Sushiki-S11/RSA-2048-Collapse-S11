@@ -1,0 +1,35 @@
+name: AA two-layer independent reproduction
+
+on:
+  pull_request:
+    paths:
+      - "aa_review/two_layer_20261130/**"
+      - ".github/workflows/aa-two-layer-20261130-repro.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-two-layer:
+    name: Verify two-layer AA evidence packet
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout exact PR source
+        uses: actions/checkout@v4
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install validation-only independent oracle
+        run: python -m pip install sympy==1.14.0
+      - name: Verify archived source and output checksums
+        working-directory: aa_review/two_layer_20261130
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Re-run two-layer audit
+        working-directory: aa_review/two_layer_20261130
+        run: python AA_two_layer_observation_audit_20261130.py
+      - name: Compare regenerated results with archived SHA-256
+        working-directory: aa_review/two_layer_20261130
+        run: sha256sum -c SHA256SUMS.txt

@@ -1,0 +1,408 @@
+{
+  "matched_controls": {
+    "same_input_decision_comparisons": 20006,
+    "AA_component_decoding": "distance + direction followed by generalized CRT",
+    "AA_removed_control": "direct original integer modulo same LCM",
+    "mismatches": 0,
+    "specific_improvement_due_to_AA": false
+  },
+  "experiment": "Task-relative AA two-layer completion gate",
+  "date": "2026-11-30",
+  "research_scope": "Identity completion versus independent certificate for multiplicative status",
+  "original_address_axiom": "A_B(x)=A_B(y) iff lcm(B) divides x-y",
+  "new_mathematical_lemmas": [
+    "gcd(N,M) = gcd(N mod M,M) so the GCD signal is already implicit in the present Address",
+    "If 1<gcd(N,M)<N, a nontrivial divisor is certified without knowing factor before the GCD",
+    "If gcd(N,M)=1 and every integer 2..floor(sqrt(N)) divides M, N is prime",
+    "If neither certificate is present, identity collision-free does not license a compositeness/primality verdict",
+    "A large numerical M alone does not guarantee factor-prime coverage: N=49,M=128 is a counterexample"
+  ],
+  "case_studies": [
+    {
+      "name": "identity_done_but_generative_unresolved",
+      "axes_count": 2,
+      "axis_first": 2,
+      "axis_last": 3,
+      "M_bits": 3,
+      "corpus_count": 2,
+      "identity_collision_phi": 0,
+      "identity_complete": true,
+      "generative_all_certified": false,
+      "members": [
+        {
+          "N": "47",
+          "N_bits": 6,
+          "M_bits": 3,
+          "coverage_horizon": 3,
+          "isqrt_N": 6,
+          "gcd_N_M": "1",
+          "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "4",
+          "gcd_is_function_of_existing_address": true
+        },
+        {
+          "N": "49",
+          "N_bits": 6,
+          "M_bits": 3,
+          "coverage_horizon": 3,
+          "isqrt_N": 7,
+          "gcd_N_M": "1",
+          "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "0",
+          "gcd_is_function_of_existing_address": true
+        }
+      ]
+    },
+    {
+      "name": "identity_done_but_window_M_larger_than_N",
+      "axes_count": 1,
+      "axis_first": 128,
+      "axis_last": 128,
+      "M_bits": 8,
+      "corpus_count": 2,
+      "identity_collision_phi": 0,
+      "identity_complete": true,
+      "generative_all_certified": false,
+      "members": [
+        {
+          "N": "47",
+          "N_bits": 6,
+          "M_bits": 8,
+          "coverage_horizon": 2,
+          "isqrt_N": 6,
+          "gcd_N_M": "1",
+          "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "46",
+          "gcd_is_function_of_existing_address": true
+        },
+        {
+          "N": "49",
+          "N_bits": 6,
+          "M_bits": 8,
+          "coverage_horizon": 2,
+          "isqrt_N": 7,
+          "gcd_N_M": "1",
+          "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "48",
+          "gcd_is_function_of_existing_address": true
+        }
+      ]
+    },
+    {
+      "name": "same_address_prime_composite_pair",
+      "axes_count": 2,
+      "axis_first": 2,
+      "axis_last": 3,
+      "M_bits": 3,
+      "corpus_count": 2,
+      "identity_collision_phi": 1,
+      "identity_complete": false,
+      "generative_all_certified": false,
+      "members": [
+        {
+          "N": "7",
+          "N_bits": 3,
+          "M_bits": 3,
+          "coverage_horizon": 3,
+          "isqrt_N": 2,
+          "gcd_N_M": "1",
+          "status": "PRIME_CERTIFIED_BY_FINITE_COVERAGE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "0",
+          "gcd_is_function_of_existing_address": true
+        },
+        {
+          "N": "25",
+          "N_bits": 5,
+          "M_bits": 3,
+          "coverage_horizon": 3,
+          "isqrt_N": 5,
+          "gcd_N_M": "1",
+          "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "0",
+          "gcd_is_function_of_existing_address": true
+        }
+      ]
+    },
+    {
+      "name": "identity_done_for_pair_but_structure_partial",
+      "axes_count": 3,
+      "axis_first": 2,
+      "axis_last": 4,
+      "M_bits": 4,
+      "corpus_count": 2,
+      "identity_collision_phi": 0,
+      "identity_complete": true,
+      "generative_all_certified": false,
+      "members": [
+        {
+          "N": "7",
+          "N_bits": 3,
+          "M_bits": 4,
+          "coverage_horizon": 4,
+          "isqrt_N": 2,
+          "gcd_N_M": "1",
+          "status": "PRIME_CERTIFIED_BY_FINITE_COVERAGE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "6",
+          "gcd_is_function_of_existing_address": true
+        },
+        {
+          "N": "25",
+          "N_bits": 5,
+          "M_bits": 4,
+          "coverage_horizon": 4,
+          "isqrt_N": 5,
+          "gcd_N_M": "1",
+          "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "0",
+          "gcd_is_function_of_existing_address": true
+        }
+      ]
+    },
+    {
+      "name": "1511_1517_at_coverage_30",
+      "axes_count": 29,
+      "axis_first": 2,
+      "axis_last": 30,
+      "M_bits": 42,
+      "corpus_count": 2,
+      "identity_collision_phi": 0,
+      "identity_complete": true,
+      "generative_all_certified": false,
+      "members": [
+        {
+          "N": "1511",
+          "N_bits": 11,
+          "M_bits": 42,
+          "coverage_horizon": 30,
+          "isqrt_N": 38,
+          "gcd_N_M": "1",
+          "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "1510",
+          "gcd_is_function_of_existing_address": true
+        },
+        {
+          "N": "1517",
+          "N_bits": 11,
+          "M_bits": 42,
+          "coverage_horizon": 30,
+          "isqrt_N": 38,
+          "gcd_N_M": "1",
+          "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "1516",
+          "gcd_is_function_of_existing_address": true
+        }
+      ]
+    },
+    {
+      "name": "1511_1517_at_coverage_40",
+      "axes_count": 39,
+      "axis_first": 2,
+      "axis_last": 40,
+      "M_bits": 53,
+      "corpus_count": 2,
+      "identity_collision_phi": 0,
+      "identity_complete": true,
+      "generative_all_certified": true,
+      "members": [
+        {
+          "N": "1511",
+          "N_bits": 11,
+          "M_bits": 53,
+          "coverage_horizon": 40,
+          "isqrt_N": 38,
+          "gcd_N_M": "1",
+          "status": "PRIME_CERTIFIED_BY_FINITE_COVERAGE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "1510",
+          "gcd_is_function_of_existing_address": true
+        },
+        {
+          "N": "1517",
+          "N_bits": 11,
+          "M_bits": 53,
+          "coverage_horizon": 40,
+          "isqrt_N": 38,
+          "gcd_N_M": "37",
+          "status": "COMPOSITE_CERTIFIED",
+          "witness_nontrivial_divisor": "37",
+          "status_proven_without_factoring": true,
+          "address_residue_r": "1516",
+          "gcd_is_function_of_existing_address": true
+        }
+      ]
+    },
+    {
+      "name": "221_223_at_coverage_15",
+      "axes_count": 14,
+      "axis_first": 2,
+      "axis_last": 15,
+      "M_bits": 19,
+      "corpus_count": 2,
+      "identity_collision_phi": 0,
+      "identity_complete": true,
+      "generative_all_certified": true,
+      "members": [
+        {
+          "N": "221",
+          "N_bits": 8,
+          "M_bits": 19,
+          "coverage_horizon": 15,
+          "isqrt_N": 14,
+          "gcd_N_M": "13",
+          "status": "COMPOSITE_CERTIFIED",
+          "witness_nontrivial_divisor": "13",
+          "status_proven_without_factoring": true,
+          "address_residue_r": "220",
+          "gcd_is_function_of_existing_address": true
+        },
+        {
+          "N": "223",
+          "N_bits": 8,
+          "M_bits": 19,
+          "coverage_horizon": 15,
+          "isqrt_N": 14,
+          "gcd_N_M": "1",
+          "status": "PRIME_CERTIFIED_BY_FINITE_COVERAGE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "222",
+          "gcd_is_function_of_existing_address": true
+        }
+      ]
+    },
+    {
+      "name": "large_semiprime_at_coverage_512",
+      "axes_count": 511,
+      "axis_first": 2,
+      "axis_last": 512,
+      "M_bits": 743,
+      "corpus_count": 1,
+      "identity_collision_phi": 0,
+      "identity_complete": true,
+      "generative_all_certified": false,
+      "members": [
+        {
+          "N": "100160063",
+          "N_bits": 27,
+          "M_bits": 743,
+          "coverage_horizon": 520,
+          "isqrt_N": 10007,
+          "gcd_N_M": "1",
+          "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+          "witness_nontrivial_divisor": null,
+          "status_proven_without_factoring": true,
+          "address_residue_r": "100160062",
+          "gcd_is_function_of_existing_address": true
+        }
+      ]
+    }
+  ],
+  "alias_adversary": {
+    "fixture": "historically known prime P and deliberately constructed composite C",
+    "P_digits": 386,
+    "C_digits": 386,
+    "M_bits": 743,
+    "construction_k": 391,
+    "P_mod_521": 159,
+    "C_mod_521": 0,
+    "same_address_for_every_axis_2_through_512": true,
+    "audit_2_to_512": {
+      "P": {
+        "N": "10407932194664399081925240327364085538615262247266704805319112350403608059673360298012239441732324184842421613954281007791383566248323464908139906605677320762924129509389220345773183349661583550472959420547689811211693677147548478866962501384438260291732348885311160828538416585028255604666224831890918801847068222203140521026698435488732958028878050869736186900714720710555703168729087",
+        "N_bits": 1279,
+        "M_bits": 743,
+        "coverage_horizon": 520,
+        "isqrt_N": 3226132699481594337650229932669505772017441235628244885631123722785761803162998767122846394796285964908262519578341713326387400858087872534573955058079614218029097609909460991319304989482693499,
+        "gcd_N_M": "1",
+        "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+        "witness_nontrivial_divisor": null,
+        "status_proven_without_factoring": true,
+        "address_residue_r": "21880428134590561518564220265644193961254689157709721977118418523331766072277767646981405816900944663958313397247001957223306089337980865706930488068919231002775829094968813220875289009761994199517193019497472510470868185086",
+        "gcd_is_function_of_existing_address": true
+      },
+      "C": {
+        "N": "10407932194664399081925240327364085538615262247266704805319112350403608059673360298012239441732324184842421613954281007791383566248323464908139906605677320762909465976536558895137461570052020839526534347139591874143271435479344184425342081542996389561547827167998359836035881540876454034800866844948194796412856666337396666697991498376725409452743531192996649826159557727202883725977087",
+        "N_bits": 1279,
+        "M_bits": 743,
+        "coverage_horizon": 520,
+        "isqrt_N": 3226132699481594337650229932669505772017441235628244885631123722785761803162998767122846394796285964908262519578341713326387400858087872534573955058079614218026824992162674300484748901228180970,
+        "gcd_N_M": "1",
+        "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+        "witness_nontrivial_divisor": null,
+        "status_proven_without_factoring": true,
+        "address_residue_r": "21880428134590561518564220265644193961254689157709721977118418523331766072277767646981405816900944663958313397247001957223306089337980865706930488068919231002775829094968813220875289009761994199517193019497472510470868185086",
+        "gcd_is_function_of_existing_address": true
+      }
+    },
+    "audit_after_posthoc_axis_521": {
+      "P": {
+        "N": "10407932194664399081925240327364085538615262247266704805319112350403608059673360298012239441732324184842421613954281007791383566248323464908139906605677320762924129509389220345773183349661583550472959420547689811211693677147548478866962501384438260291732348885311160828538416585028255604666224831890918801847068222203140521026698435488732958028878050869736186900714720710555703168729087",
+        "N_bits": 1279,
+        "M_bits": 752,
+        "coverage_horizon": 522,
+        "isqrt_N": 3226132699481594337650229932669505772017441235628244885631123722785761803162998767122846394796285964908262519578341713326387400858087872534573955058079614218029097609909460991319304989482693499,
+        "gcd_N_M": "1",
+        "status": "UNRESOLVED_GENERATIVE_STRUCTURE",
+        "witness_nontrivial_divisor": null,
+        "status_proven_without_factoring": true,
+        "address_residue_r": "4522197416163680270691488908622486428158208164788790152183432997000353078078544726657274213034656970437707978615416324970563941342133270976005857987059678064479150559132903476752603752273553199336971026642565395790108548825086",
+        "gcd_is_function_of_existing_address": true
+      },
+      "C": {
+        "N": "10407932194664399081925240327364085538615262247266704805319112350403608059673360298012239441732324184842421613954281007791383566248323464908139906605677320762909465976536558895137461570052020839526534347139591874143271435479344184425342081542996389561547827167998359836035881540876454034800866844948194796412856666337396666697991498376725409452743531192996649826159557727202883725977087",
+        "N_bits": 1279,
+        "M_bits": 752,
+        "coverage_horizon": 522,
+        "isqrt_N": 3226132699481594337650229932669505772017441235628244885631123722785761803162998767122846394796285964908262519578341713326387400858087872534573955058079614218026824992162674300484748901228180970,
+        "gcd_N_M": "521",
+        "status": "COMPOSITE_CERTIFIED",
+        "witness_nontrivial_divisor": "521",
+        "status_proven_without_factoring": true,
+        "address_residue_r": "9397540819861860788962157321009065515204907763389127284906940457017126166085333932251758087520559331692603449268433091568349629532661501928829696110966333467411889850007332695578642920809327004902546013067555646009716036185086",
+        "gcd_is_function_of_existing_address": true
+      }
+    },
+    "posthoc_521_is_NOT_factor_blind_axis_selection": true,
+    "external_ground_truth": "P is historically certified prime (Mersenne 2^1279-1); C has planted divisor 521"
+  },
+  "independent_oracle_validation": {
+    "source": "sympy.isprime used ONLY after audit for validation",
+    "range": "2..20000",
+    "precompute_axes": "2..40",
+    "certified_count": 15497,
+    "false_certificates": [],
+    "status_counts": {
+      "UNRESOLVED_GENERATIVE_STRUCTURE": 4502,
+      "PRIME_CERTIFIED_BY_FINITE_COVERAGE": 251,
+      "COMPOSITE_CERTIFIED": 15246
+    }
+  },
+  "evaluation": {
+    "independent_generating_observable_discovered": false,
+    "new_automatically_chosen_axis_from_unknown_factor_structure": false,
+    "second_layer_missing_certificate_status_implemented": true,
+    "claim_of_new_primality_algorithm": false,
+    "suggested_next_stage": "publication and external review; require independently-derived non-periodic generative observable before reopening"
+  }
+}

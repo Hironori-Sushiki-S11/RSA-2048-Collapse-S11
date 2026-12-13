@@ -1,0 +1,29 @@
+name: AA non-destructive finite update 2026-12-02
+on:
+  pull_request:
+    paths:
+      - 'aa_review/aa_nondestructive_update_20261202/**'
+      - '.github/workflows/aa-nondestructive-update-20261202.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout frozen source
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Reproduce AA finite update state and stored evidentiary boundary
+        run: python aa_review/aa_nondestructive_update_20261202/AA_nondestructive_update_20261202.py
+      - name: Independent arithmetic audit (does not import experimental module)
+        run: python aa_review/aa_nondestructive_update_20261202/AA_nondestructive_verify_20261202.py
+      - name: Frozen source, verifier and deterministic JSON hashes
+        working-directory: aa_review/aa_nondestructive_update_20261202
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Save deterministic ledger evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: aa-nondestructive-20261202
+          path: aa_review/aa_nondestructive_update_20261202/AA_nondestructive_update_deterministic_20261202.json

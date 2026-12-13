@@ -1,0 +1,314 @@
+{
+  "D4_semantic_alias_counterexamples": [
+    {
+      "D4_label_leaked_to_axis_Select": false,
+      "bits": 1024,
+      "false_D4": true,
+      "original_integer_values_available": true,
+      "positive_and_negative_difference_bits": 816,
+      "same_bit_length": true,
+      "same_complete_finite_A": true,
+      "true_D4": true
+    },
+    {
+      "D4_label_leaked_to_axis_Select": false,
+      "bits": 2048,
+      "false_D4": true,
+      "original_integer_values_available": true,
+      "positive_and_negative_difference_bits": 816,
+      "same_bit_length": true,
+      "same_complete_finite_A": true,
+      "true_D4": true
+    },
+    {
+      "D4_label_leaked_to_axis_Select": false,
+      "bits": 4096,
+      "false_D4": true,
+      "original_integer_values_available": true,
+      "positive_and_negative_difference_bits": 816,
+      "same_bit_length": true,
+      "same_complete_finite_A": true,
+      "true_D4": true
+    },
+    {
+      "D4_label_leaked_to_axis_Select": false,
+      "bits": 8192,
+      "false_D4": true,
+      "original_integer_values_available": true,
+      "positive_and_negative_difference_bits": 816,
+      "same_bit_length": true,
+      "same_complete_finite_A": true,
+      "true_D4": true
+    },
+    {
+      "D4_label_leaked_to_axis_Select": false,
+      "bits": 16384,
+      "false_D4": true,
+      "original_integer_values_available": true,
+      "positive_and_negative_difference_bits": 816,
+      "same_bit_length": true,
+      "same_complete_finite_A": true,
+      "true_D4": true
+    },
+    {
+      "D4_label_leaked_to_axis_Select": false,
+      "bits": 32768,
+      "false_D4": true,
+      "original_integer_values_available": true,
+      "positive_and_negative_difference_bits": 816,
+      "same_bit_length": true,
+      "same_complete_finite_A": true,
+      "true_D4": true
+    },
+    {
+      "D4_label_leaked_to_axis_Select": false,
+      "bits": 65536,
+      "false_D4": true,
+      "original_integer_values_available": true,
+      "positive_and_negative_difference_bits": 816,
+      "same_bit_length": true,
+      "same_complete_finite_A": true,
+      "true_D4": true
+    },
+    {
+      "D4_label_leaked_to_axis_Select": false,
+      "bits": 131072,
+      "false_D4": true,
+      "original_integer_values_available": true,
+      "positive_and_negative_difference_bits": 816,
+      "same_bit_length": true,
+      "same_complete_finite_A": true,
+      "true_D4": true
+    }
+  ],
+  "D4_semantic_certifications_from_identity_only": 0,
+  "adversarial_stream_depends_on_current_axis_state": true,
+  "all_prior_address_components_preserved": true,
+  "all_stages_collision_free": true,
+  "bits": [
+    1024,
+    2048,
+    4096,
+    8192,
+    16384,
+    32768,
+    65536,
+    131072
+  ],
+  "candidate_prime_axes": "prime q in 513..3001",
+  "does_select_use_truth_labels_or_factors": false,
+  "final_LCM_bits": 816,
+  "final_axis_count": 519,
+  "first_layer_select_rule": "maximize count of currently colliding exact differences not divisible by q, then smallest q",
+  "full_replay_modulo_computations": 223200,
+  "incremental_modulo_computations": 49824,
+  "initial_LCM_bits": 743,
+  "initial_axes": "2..512",
+  "seed": 20261202,
+  "selected_new_axes": [
+    547,
+    557,
+    563,
+    569,
+    571,
+    577,
+    587,
+    593
+  ],
+  "stages": [
+    {
+      "LCM_bit_length": 752,
+      "adversarial_construction": {
+        "construction_factors": [
+          521,
+          523,
+          541
+        ],
+        "does_select_see_group_labels": false,
+        "group_count": 2,
+        "group_size": 6
+      },
+      "bits": 1024,
+      "cohort_size": 12,
+      "initial_colliding_pairs": 30,
+      "new_axes": [
+        547
+      ],
+      "new_items": 12,
+      "new_observations_per_axis": 12,
+      "previous_distinctions_preserved": 0,
+      "remaining_collision_pairs": 0,
+      "unchanged_old_address_records": 0
+    },
+    {
+      "LCM_bit_length": 761,
+      "adversarial_construction": {
+        "construction_factors": [
+          521,
+          523,
+          541
+        ],
+        "does_select_see_group_labels": false,
+        "group_count": 2,
+        "group_size": 6
+      },
+      "bits": 2048,
+      "cohort_size": 24,
+      "initial_colliding_pairs": 30,
+      "new_axes": [
+        557
+      ],
+      "new_items": 12,
+      "new_observations_per_axis": 24,
+      "previous_distinctions_preserved": 66,
+      "remaining_collision_pairs": 0,
+      "unchanged_old_address_records": 12
+    },
+    {
+      "LCM_bit_length": 771,
+      "adversarial_construction": {
+        "construction_factors": [
+          521,
+          523,
+          541
+        ],
+        "does_select_see_group_labels": false,
+        "group_count": 2,
+        "group_size": 6
+      },
+      "bits": 4096,
+      "cohort_size": 36,
+      "initial_colliding_pairs": 30,
+      "new_axes": [
+        563
+      ],
+      "new_items": 12,
+      "new_observations_per_axis": 36,
+      "previous_distinctions_preserved": 276,
+      "remaining_collision_pairs": 0,
+      "unchanged_old_address_records": 24
+    },
+    {
+      "LCM_bit_length": 780,
+      "adversarial_construction": {
+        "construction_factors": [
+          521,
+          523,
+          541
+        ],
+        "does_select_see_group_labels": false,
+        "group_count": 2,
+        "group_size": 6
+      },
+      "bits": 8192,
+      "cohort_size": 48,
+      "initial_colliding_pairs": 30,
+      "new_axes": [
+        569
+      ],
+      "new_items": 12,
+      "new_observations_per_axis": 48,
+      "previous_distinctions_preserved": 630,
+      "remaining_collision_pairs": 0,
+      "unchanged_old_address_records": 36
+    },
+    {
+      "LCM_bit_length": 789,
+      "adversarial_construction": {
+        "construction_factors": [
+          521,
+          523,
+          541
+        ],
+        "does_select_see_group_labels": false,
+        "group_count": 2,
+        "group_size": 6
+      },
+      "bits": 16384,
+      "cohort_size": 60,
+      "initial_colliding_pairs": 30,
+      "new_axes": [
+        571
+      ],
+      "new_items": 12,
+      "new_observations_per_axis": 60,
+      "previous_distinctions_preserved": 1128,
+      "remaining_collision_pairs": 0,
+      "unchanged_old_address_records": 48
+    },
+    {
+      "LCM_bit_length": 798,
+      "adversarial_construction": {
+        "construction_factors": [
+          521,
+          523,
+          541
+        ],
+        "does_select_see_group_labels": false,
+        "group_count": 2,
+        "group_size": 6
+      },
+      "bits": 32768,
+      "cohort_size": 72,
+      "initial_colliding_pairs": 30,
+      "new_axes": [
+        577
+      ],
+      "new_items": 12,
+      "new_observations_per_axis": 72,
+      "previous_distinctions_preserved": 1770,
+      "remaining_collision_pairs": 0,
+      "unchanged_old_address_records": 60
+    },
+    {
+      "LCM_bit_length": 807,
+      "adversarial_construction": {
+        "construction_factors": [
+          521,
+          523,
+          541
+        ],
+        "does_select_see_group_labels": false,
+        "group_count": 2,
+        "group_size": 6
+      },
+      "bits": 65536,
+      "cohort_size": 84,
+      "initial_colliding_pairs": 30,
+      "new_axes": [
+        587
+      ],
+      "new_items": 12,
+      "new_observations_per_axis": 84,
+      "previous_distinctions_preserved": 2556,
+      "remaining_collision_pairs": 0,
+      "unchanged_old_address_records": 72
+    },
+    {
+      "LCM_bit_length": 816,
+      "adversarial_construction": {
+        "construction_factors": [
+          521,
+          523,
+          541
+        ],
+        "does_select_see_group_labels": false,
+        "group_count": 2,
+        "group_size": 6
+      },
+      "bits": 131072,
+      "cohort_size": 96,
+      "initial_colliding_pairs": 30,
+      "new_axes": [
+        593
+      ],
+      "new_items": 12,
+      "new_observations_per_axis": 96,
+      "previous_distinctions_preserved": 3486,
+      "remaining_collision_pairs": 0,
+      "unchanged_old_address_records": 84
+    }
+  ],
+  "total_integer_inputs": 96,
+  "version": "1.0"
+}

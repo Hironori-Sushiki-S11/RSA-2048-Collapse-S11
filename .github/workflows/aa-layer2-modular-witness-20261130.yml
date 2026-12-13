@@ -1,0 +1,34 @@
+name: AA layer-two modular witness reproduction
+
+on:
+  pull_request:
+    paths:
+      - "aa_review/layer2_modular_witness_20261130/**"
+      - ".github/workflows/aa-layer2-modular-witness-20261130.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  layer2-modular-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install independent validation oracle
+        run: python -m pip install sympy==1.14.0
+      - name: Execute all evidence and matched-control assertions
+        working-directory: aa_review/layer2_modular_witness_20261130
+        run: |
+          python AA_layer2_modular_extension_20261130.py
+          sha256sum AA_layer2_modular_results_20261130.json
+      - name: Archive reproducible evidence JSON
+        uses: actions/upload-artifact@v4
+        with:
+          name: aa-layer2-modular-witness-results
+          path: aa_review/layer2_modular_witness_20261130/AA_layer2_modular_results_20261130.json
+          retention-days: 30

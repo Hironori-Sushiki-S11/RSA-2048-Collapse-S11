@@ -40,7 +40,7 @@ Each link opens a separate experiment with its own inputs, checks and limits.
 | [10](aa_review/layer2_structural_select_20261130/README.md) | **Select**　完全累乗仮説の反証に使う軸を規則に従って選ぶ。The experiment selects an axis under a predefined rule. A surviving hypothesis still needs verification. |
 | [11](aa_review/layer2_shared_observation_20261130/README.md) | **保有情報の共有**　完全累乗と因子差を限定した計13仮説で剰余を共有する。One residue serves two hypothesis families. Predicted exclusions can yield zero actual exclusions. |
 | [12](aa_review/aa_nondestructive_update_20261202/README.md) | **第一層の非破壊的更新**　1,024〜131,072ビットの8段階で既存の座標と識別を保つ。Eight staged updates test preservation on constructed finite cohorts. |
-| [100M Digits](aa_review/aa_100m_digits_sparse_20261213/) | **第一層の疎表現**　100,000,001〜100,061,747桁。固定軸 mod 29 で11/12ペアを分離、再計算不一致0件。Sparse Layer-1 update · [Core SHA-256: `783e7ac5...`](aa_review/aa_100m_digits_sparse_20261213/REVIEW_TASK.md) |
+| [100M Digits](aa_review/aa_100m_digits_sparse_20261213/) | **第一層の疎表現**　100,000,001〜100,061,747桁。固定軸 mod 29 で11/12ペアを分離、再計算不一致0件。Sparse Layer-1 update · [Core SHA-256: `783e7ac5...`](aa_review/aa_100m_digits_sparse_20261213/REVIEW_TASK.md) · **v2** 初期8軸から mod 47 を自律選択し、1ラウンドで12/12ペアを完全分離（固有住所24/24、再計算不一致0件）。[v2 Core SHA-256: `931fdb6e...`](aa_review/aa_100m_digits_sparse_20261213/REVIEW_TASK.md) |
 
 ## 3. 再現手順 / Reproduce the two-layer audit
 

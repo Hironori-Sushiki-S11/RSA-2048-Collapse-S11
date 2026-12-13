@@ -1,0 +1,90 @@
+{
+  "deterministic_sha256": "931fdb6e328e3c84b9dca036805e4c8ac0cc6b244f054398e0bc8be5dbd3eb4b",
+  "timing_ms": {
+    "initial_8_axis_observation_ms": 0.161,
+    "adaptive_selection_loop_ms": 0.249,
+    "total_elapsed_ms": 0.739
+  },
+  "core": {
+    "benchmark_id": "PureAA-100M-Digits-Adaptive-Loop-v2",
+    "min_decimal_digits": 100000001,
+    "max_decimal_digits": 100061747,
+    "min_bit_length": 332192811,
+    "max_bit_length": 332397928,
+    "corpus_size": 24,
+    "pair_count": 12,
+    "initial_axes": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "selected_adaptive_axes": [
+      47
+    ],
+    "final_axes": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      47
+    ],
+    "adaptive_rounds": [
+      {
+        "round": 1,
+        "collided_pairs_before": [
+          "C00",
+          "C01",
+          "C02",
+          "C03",
+          "C04",
+          "C05",
+          "C06",
+          "C07",
+          "C08",
+          "C09",
+          "C10",
+          "C11"
+        ],
+        "selected_axis": 47,
+        "pairs_resolved_in_round": 12,
+        "remaining_collided_pairs": []
+      }
+    ],
+    "final_remaining_collisions": 0,
+    "unique_addresses_final": 24,
+    "nondestructive_replay_mismatches": 0,
+    "c06_final_resolution": {
+      "A": [
+        2,
+        4,
+        3,
+        6,
+        9,
+        12,
+        0,
+        16,
+        29
+      ],
+      "B": [
+        2,
+        4,
+        3,
+        6,
+        9,
+        12,
+        0,
+        16,
+        41
+      ]
+    }
+  }
+}

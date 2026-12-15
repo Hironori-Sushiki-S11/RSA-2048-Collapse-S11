@@ -11,6 +11,19 @@ AA records modular observations as an Address. When a new integer collides with 
 
 [査読ガイド / Review guide](AI_REVIEW_GUIDE.md) · [実験資料 / Evidence](aa_review/) · [二層監査 / #7 snapshot 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/4f2ec9f0a920aa6ab08994847742d61d050d393d) · [MIT](LICENSE)
 
+## AAの発想と研究の原点 / Origin and research philosophy
+
+**不規則性は、構造の不在を意味するのか。**  
+*Does irregularity mean the absence of structure?*
+
+発案者 / Originator: **Ikeru Hironori（蘇 博則）**
+
+基数を観測軸として捉え、保持情報の相互関係によって識別能力を引き出すというAAの着想と、その研究思想を記録します。  
+The originator's account of treating bases as observation axes and seeking distinguishing power through relationships among retained observations.
+
+- [AAの発想と研究の原点（日本語）](docs/AA_RESEARCH_ORIGIN_JA.md)
+- [Adaptive Address: Origin and Research Philosophy (English)](docs/AA_RESEARCH_ORIGIN_EN.md)
+
 ## 設計評価と独立検証ガイド / Architectural evaluation and independent verification
 
 - [PureAA の設計評価と独立検証ガイド（日本語・v1 → v2）](docs/EVALUATION_JA.md)

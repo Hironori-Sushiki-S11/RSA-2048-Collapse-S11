@@ -15,6 +15,10 @@ AA records modular observations as an Address. When a new integer collides with 
 
 **2026-12-17 · 10,000,000,000 decimal digits · 0 mismatched digits.**
 
+[![AA29 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25300434.svg)](https://doi.org/10.5281/zenodo.25300434)
+
+AA29 software archive / ソフトウェア公開記録: [10.5281/zenodo.25300434](https://doi.org/10.5281/zenodo.25300434).
+
 二重双方向ドッキングを統合したAA29で、1,000個の連続区間を全桁照合し、各区間の原本・復元SHA-256が一致しました。7バッチの実行時間累計55.735秒、最大プロセスRSS 4.125 MiB（2–4スレッド）。内部ドッキング1,563,346件、相対符号保持142,295件。
 
 AA29 reconstructs 1,000 ordered tiles, covering all ten billion decimal positions. [実測結果・再現条件 / Benchmark record and reproduction conditions](docs/AA29_10B_DOCKING_20261217.md).

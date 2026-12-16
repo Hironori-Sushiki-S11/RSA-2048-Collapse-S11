@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use AA29, please cite this software record."
+title: "Adaptive Address (AA29): Exact Reconstruction of 10 Billion Decimal Digits through Nested Bidirectional Docking"
+type: software
+authors:
+  - family-names: Ikeru
+    given-names: Hironori
+version: AA29
+date-released: 2026-12-17
+doi: 10.5281/zenodo.25300434
+url: "https://doi.org/10.5281/zenodo.25300434"
+repository-code: "https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11"
+license: MIT

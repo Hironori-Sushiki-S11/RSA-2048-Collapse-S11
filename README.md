@@ -11,6 +11,14 @@ AA records modular observations as an Address. When a new integer collides with 
 
 [査読ガイド / Review guide](AI_REVIEW_GUIDE.md) · [実験資料 / Evidence](aa_review/) · [二層監査 / #7 snapshot 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/4f2ec9f0a920aa6ab08994847742d61d050d393d) · [MIT](LICENSE)
 
+## AA29 — 100億桁完全復元 / 10-billion-digit reconstruction
+
+**2026-12-17 · 10,000,000,000 decimal digits · 0 mismatched digits.**
+
+二重双方向ドッキングを統合したAA29で、1,000個の連続区間を全桁照合し、各区間の原本・復元SHA-256が一致しました。7バッチの実行時間累計55.735秒、最大プロセスRSS 4.125 MiB（2–4スレッド）。内部ドッキング1,563,346件、相対符号保持142,295件。
+
+AA29 reconstructs 1,000 ordered tiles, covering all ten billion decimal positions. [実測結果・再現条件 / Benchmark record and reproduction conditions](docs/AA29_10B_DOCKING_20261217.md).
+
 ## AAの発想と研究の原点 / Origin and research philosophy
 
 **不規則性は、構造の不在を意味するのか。**  

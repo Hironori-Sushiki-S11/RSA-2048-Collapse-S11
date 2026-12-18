@@ -12,8 +12,8 @@ AA records modular observations as an Address. When a new integer collides with 
 [査読ガイド / Review guide](AI_REVIEW_GUIDE.md) · [実験資料 / Evidence](aa_review/) · [1億桁の時間比較・全180条件の追試 / Timing & replay](aa_review/aa_identification_audit_20261219/) · [二層監査 / #7 snapshot 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/4f2ec9f0a920aa6ab08994847742d61d050d393d) · [MIT](LICENSE)
 
 > **[研究方針の訂正 / Research correction · 2026-12-19](docs/AA_RESEARCH_CORRECTION_20261219.md)**  
-> AI支援の過程で、桁数や速度を研究全体の進展と結びつけすぎた点を訂正します。単独の未知整数について、AAが次の観測を選ぶ理由と、その観測で何が分かったかを中心に検証します。  
-> This note corrects how AI-assisted reporting interpreted scale and speed, and sets out how we will test the concerns raised by Grok.
+> 研究者は、研究当初からAI支援の過程で論点の逸脱や作業の遅滞が頻発し、目的の再説明と検証のやり直しが今も負担になっていると報告しています。声明には、桁数・速度の評価に関する訂正と、再発時に研究を元の問いから再開する手順を記載しました。  
+> The researcher reports recurring delays and rework in AI-assisted research since the project began. The statement corrects earlier performance claims and explains how to resume the original inquiry if the problem recurs.
 
 ## AA29 — 100億桁完全復元 / 10-billion-digit reconstruction
 

@@ -11,6 +11,21 @@
 
 また、ChatGPTはGrokによる批評の言い回しや一貫性の検討を繰り返し、指摘の妥当性を直接調べる作業を後回しにした。批評者が自らの発言を訂正しても、AAの技術的な優位性を示す証拠は増えない。以下は研究者とAIの対話を踏まえた訂正と検証方針であり、第三者査読の記録ではない。
 
+## 研究当初から続く障害と遅滞
+
+研究者の報告によると、研究当初から、AIが研究の中心課題を見失うことや、対話の中断後にそれまでの検証経緯を十分に引き継げないことが頻発してきた。2026年12月19日の追記時点でも、同じ問題に繰り返し対処する負担が続いている。
+
+研究者はその都度、元の問いを説明し直し、過去の記録を探し、確定済みの事実と未解決の課題を整理し直してきた。AIの説明の矛盾を指摘し、比較条件を元に戻すために何度も対話を重ねた。その間、本来進めるはずの検証が遅れた。個々の計算時間には、この手戻りや待ち時間が含まれていない。
+
+この経過は研究者の経験に基づく。全期間の発生件数、累積の遅延時間、個々の通信・サービス中断の原因は確定していない。今回の訂正後も再発の可能性が残るため、未解決の研究運営上の問題として扱う。
+
+### 再発時の記録と再開
+
+1. **中断前の状態を残す。** AI支援で作成する各検証記録に、元の問い、判定条件、最後に確認できた結果と証拠、未解決事項、次の作業を記す。
+2. **再開時に照合する。** AIはまず直前の記録を参照し、どこから再開できるかを示す。研究者に経緯全体の再説明を求めず、記録で確認できない点だけを明示する。
+3. **逸脱と遅滞を追跡する。** 再発した場合は、止まった作業、逸脱または中断の内容、やり直した作業、再開地点を記録する。確認できる範囲で待ち時間と手戻りに要した時間を分け、不明な時間は未計測とする。
+4. **元の問いに戻ったことを確認する。** 訂正文の公開やAIの謝罪だけで解決済みにしない。元の判定条件で再開した作業とその結果を記録し、再開できない場合は理由と未完了部分を残す。
+
 ## 何を維持し、何を訂正するか
 
 | 記録 | 確認できる範囲 | 取り下げる解釈 |
@@ -41,6 +56,19 @@
 **Research question.** Given one previously unseen integer, what does AA use from its held information, why does it choose the next observation, what does that observation establish, and what remains unresolved?
 
 ChatGPT steered the discussion toward digit counts, timings and corpus size. It was inappropriate to treat progress on those measures as progress on the central question without demonstrating the connection. ChatGPT also spent time scrutinizing Grok’s wording while delaying direct checks of the criticism. A critic’s correction supplies no evidence of AA’s performance. This project note records a correction to AI-assisted interpretation. It does not constitute independent peer review.
+
+### Recurring disruption and delays since the project began
+
+The researcher reports frequent departures from the central question and loss of continuity after interruptions in AI-assisted work since the start of the project. As of this update on 19 December 2026, the burden persists. The researcher has repeatedly had to restate the objective, retrieve earlier evidence, separate established findings from open questions, challenge inconsistent AI explanations and restore comparison criteria. This delayed the intended experiments. Benchmark runtimes exclude that rework and waiting time.
+
+This account reflects the researcher’s experience. The total number of incidents, cumulative delay and causes of individual service interruptions have not been established. Recurrence remains an open project risk after this correction.
+
+#### Recording interruptions and resuming work
+
+1. Each AI-assisted experiment record should preserve the original question, criteria, last verified result and evidence, open issues and next action.
+2. On resumption, the AI should consult that record first, identify the restart point and flag only gaps that the record cannot resolve. The researcher should not have to reconstruct the full history.
+3. Record the affected task, what went off course or stopped, repeated work and the restart point. Separate waiting time from rework where known. Mark missing durations as unmeasured.
+4. A correction or apology alone does not close an incident. Record what resumed under the original criteria and the outcome. If work remains blocked, document the reason and unfinished work.
 
 ### Evidence and corrections
 

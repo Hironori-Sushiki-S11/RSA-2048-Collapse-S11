@@ -1,0 +1,65 @@
+name: AA14 Dora 100 103 105
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['.github/workflows/aa14-dora.yml']
+  push:
+    branches: [main]
+    paths: ['.github/workflows/aa14-dora.yml']
+permissions:
+  contents: read
+jobs:
+  public-wave:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: aa_review/aa_spatial_14
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify frozen code
+        run: |
+          sha256sum -c frozen.sha256
+          date -u
+          python -m pip install --only-binary=:all: numpy==2.3.5
+      - name: Select, fetch, verify and measure
+        run: |
+          python -u - <<'PY'
+          import run, json
+          # Fixed before download. GitHub's run ID identifies the run only.
+          records = [(100, 0), (103, 0), (105, 0)]
+          run.select = lambda _: records
+          print("Dora selection, first channel, samples [0,3072), no resampling")
+          run.main()
+          rows = json.loads((run.OUT/'summary.json').read_text())
+          if list(rows) != ['100','103','105']:
+              raise ValueError('unexpected records')
+          for n, modes in rows.items():
+              for name in run.MODES:
+                  s = modes[name]
+                  if s['n'] != 1386:
+                      raise ValueError('unexpected block count')
+                  print('DECISIONS', n, name, s['digest'])
+          PY
+      - name: Check evidence
+        if: always()
+        run: |
+          cd results
+          echo 'Dora selection: 100, 103, 105. First 3072 samples. Run ID does not select data.' >> "$GITHUB_STEP_SUMMARY"
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+          sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aa14-dora-${{ github.run_id }}-${{ github.run_attempt }}
+          path: aa_review/aa_spatial_14/results/
+          retention-days: 60
+          if-no-files-found: error

@@ -15,6 +15,12 @@ AA records modular observations as an Address. When a new integer collides with 
 > 研究者は、研究当初からAI支援の過程で論点の逸脱や作業の遅滞が頻発し、目的の再説明と検証のやり直しが今も負担になっていると報告しています。声明には、桁数・速度の評価に関する訂正と、再発時に研究を元の問いから再開する手順を記載しました。  
 > The researcher reports recurring delays and rework in AI-assisted research since the project began. The statement corrects earlier performance claims and explains how to resume the original inquiry if the problem recurs.
 
+## [十進1,000桁 × 10万件の識別試験 / 100,000 dense decimal inputs](aa_review/aa_100k_dense_20261219/)
+
+初期8軸で衝突した31組を、自律選択・固定昇順・固定降順の3方式とも追加1軸で分離しました。初期3軸の補助試験では、自律選択は追加軸数が最少で、候補評価を含む処理時間は最長でした。[追試手順](aa_review/aa_100k_dense_20261219/README.md) · [初回ログ](aa_review/aa_100k_dense_20261219/original/runs.jsonl) · [再実行ログ](aa_review/aa_100k_dense_20261219/replay.jsonl)
+
+All three policies separated 100,000 records of 1,000 digits each with one additional axis starting from eight. Starting from three, adaptive selection used the fewest extra axes and took the longest.
+
 ## AA29 — 100億桁完全復元 / 10-billion-digit reconstruction
 
 **2026-12-17 · 10,000,000,000 decimal digits · 0 mismatched digits.**

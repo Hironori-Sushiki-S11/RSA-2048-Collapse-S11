@@ -1,0 +1,83 @@
+{
+  "end": {
+    "counts": {
+      "four_at_zero": {
+        "correct": 240
+      },
+      "by_winding": {
+        "0": 152,
+        "-1": 53,
+        "1": 34,
+        "-2": 1
+      },
+      "3": {
+        "correct": 15360
+      },
+      "4": {
+        "correct": 15360
+      },
+      "8": {
+        "correct": 15360
+      },
+      "16": {
+        "correct": 15360
+      },
+      "adaptive": {
+        "correct": 15360
+      },
+      "resolution": {
+        "4": 15360
+      }
+    },
+    "max_gap_degrees": 69.38294582197204,
+    "max_R_change_reversal": 0
+  },
+  "start": {
+    "counts": {
+      "four_at_zero": {
+        "hold": 233,
+        "correct": 7
+      },
+      "by_winding": {
+        "1": 58,
+        "0": 86,
+        "-1": 68,
+        "-2": 16,
+        "2": 10,
+        "3": 2
+      },
+      "3": {
+        "correct": 7727,
+        "wrong": 7633
+      },
+      "4": {
+        "hold": 14876,
+        "correct": 484
+      },
+      "8": {
+        "hold": 12208,
+        "correct": 3152
+      },
+      "16": {
+        "correct": 6496,
+        "hold": 8864
+      },
+      "adaptive": {
+        "correct": 15360
+      },
+      "resolution": {
+        "16": 3344,
+        "32": 3616,
+        "1024": 64,
+        "64": 2176,
+        "8": 2668,
+        "4": 484,
+        "128": 1600,
+        "256": 1024,
+        "512": 384
+      }
+    },
+    "max_gap_degrees": 179.88671591161994,
+    "max_R_change_reversal": 0
+  }
+}

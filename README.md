@@ -7,6 +7,10 @@ AAは、数論媒質と空間媒質に通底する「包摂主義・全体調律
 
 AA studies how observations and relationships across elements shape a whole, and how that whole guides further observations. The research spans numerical and spatial systems. Integers provide one experimental setting.
 
+**[第14回｜公開波形の自動選定と再実行 / Automated waveform selection](aa_review/aa_spatial_14/)**
+
+GitHubの実行IDで公開心電図の3記録と開始位置を選び、第13回と同じ条件で比較します。初回の4,158区画で5つの巻き数を正しく確定したのはAA 3,041、均等1,147、固定27。各方式の誤確定は0件でした。
+
 **[第13回｜公開地震波形での比較と判断履歴 / Public waveform benchmark](aa_review/aa_spatial_13/)**
 
 1区画36ビットの観測上限で、5つの巻き数すべてを正しく確定した区画は、全3,969区画中、AA 2,731、均等848、固定10。AAは未確定の辺に観測を集中し、均等方式より少ない平均参照量で多くの区画を確定しました。処理時間は均等方式が最短でした。

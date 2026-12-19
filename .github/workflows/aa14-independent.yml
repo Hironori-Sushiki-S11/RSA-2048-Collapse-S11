@@ -1,0 +1,85 @@
+name: AA14 external replay
+on:
+  workflow_dispatch:
+    inputs:
+      selection:
+        description: 'Published selection after reveal'
+        required: true
+        type: string
+      nonce:
+        description: 'Published nonce after reveal'
+        required: true
+        type: string
+      commitment:
+        description: 'Original public registration digest'
+        required: true
+        type: string
+      result:
+        description: 'Published result digest'
+        required: true
+        type: string
+  pull_request:
+    paths: ['aa_review/aa14_external/**', '.github/workflows/aa14-independent.yml']
+  push:
+    branches: [main]
+    paths: ['aa_review/aa14_external/**', '.github/workflows/aa14-independent.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: aa_review/aa14_external
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          echo "dd0300b88df7aab2af4ac030ddb2b9fb0f8d2a958d3c547b7e6cd3cec557811b  trial.py" | sha256sum -c -
+          python -m pip install --only-binary=:all: numpy==2.3.5
+      - name: Public Dora control and invalid input checks
+        if: github.event_name != 'workflow_dispatch'
+        run: |
+          python test_trial.py
+          python trial.py run
+          python - <<'PY'
+          import json, pathlib
+          log=pathlib.Path('../../docs/AA14_DORA_LOG.txt').read_text().splitlines()
+          results=json.loads(pathlib.Path('evidence/digests.json').read_text())
+          for n,(wave,modes) in results.items():
+              assert any(json.loads(l)['wave']==wave for l in log if l.startswith('{"record"'))
+              for m,h in modes.items():
+                  assert f'DECISIONS {n} {m} {h}' in log
+          print('Dora control matched: 3 inputs, 9 decision digests')
+          PY
+          echo 'Public control only, not an independent submission.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Verify a disclosed external submission
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          SELECTION: ${{ inputs.selection }}
+          NONCE: ${{ inputs.nonce }}
+          COMMITMENT: ${{ inputs.commitment }}
+          RESULT: ${{ inputs.result }}
+        run: |
+          python trial.py replay "$SELECTION" "$NONCE" "$COMMITMENT"
+          python - <<'PY'
+          import os, pathlib, re
+          expected=os.environ['RESULT']
+          if not re.fullmatch('[0-9a-f]{64}',expected) or 'result '+expected not in pathlib.Path('evidence/reveal.md').read_text().splitlines():
+              raise SystemExit('Result digest mismatch')
+          PY
+      - run: |
+          cd evidence
+          sha256sum -c SHA256SUMS.txt
+          cat reveal.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aa14-replay-${{ github.run_id }}-${{ github.run_attempt }}
+          path: aa_review/aa14_external/evidence/
+          retention-days: 60

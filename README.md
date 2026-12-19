@@ -2,6 +2,11 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22378466.svg)](https://doi.org/10.5281/zenodo.22378466)
 
+**研究の主軸 / Research focus**  
+AAは、数論媒質と空間媒質に通底する「包摂主義・全体調律性」を探究します。個々の働きと相互関係を全体に取り込み、全体の状態を次の個々の観測に生かします。整数はこの働きを検証する対象の一つです。
+
+AA studies how observations and relationships across elements shape a whole, and how that whole guides further observations. The research spans numerical and spatial systems. Integers provide one experimental setting.
+
 **いまの観測で区別できない二つの整数を、次のどの観測で見分けられるか。**  
 *Which observation can distinguish two integers that currently share an Address?*
 
@@ -20,6 +25,9 @@ AA records modular observations as an Address. When a new integer collides with 
 初期8軸で衝突した31組を、自律選択・固定昇順・固定降順の3方式とも追加1軸で分離しました。初期3軸の補助試験では、自律選択は追加軸数が最少で、候補評価を含む処理時間は最長でした。[追試手順](aa_review/aa_100k_dense_20261219/README.md) · [初回ログ](aa_review/aa_100k_dense_20261219/original/runs.jsonl) · [再実行ログ](aa_review/aa_100k_dense_20261219/replay.jsonl)
 
 All three policies separated 100,000 records of 1,000 digits each with one additional axis starting from eight. Starting from three, adaptive selection used the fewest extra axes and took the longest.
+
+**[追加監査・公開標本・標準方式との比較 / Follow-up audit and benchmarks](aa_review/aa_100k_dense_20261219/followup/)**  
+新規10万件と初期衝突1,000組で、それぞれ異なる観測軸を選択し、既存の住所を保って全件を識別しました。種類数の集計では、新規10万件で Python の `set` が最速でした。
 
 ## AA29 — 100億桁完全復元 / 10-billion-digit reconstruction
 

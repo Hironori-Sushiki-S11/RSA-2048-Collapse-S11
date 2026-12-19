@@ -56,6 +56,15 @@ jobs:
               for m,h in modes.items():
                   assert f'DECISIONS {n} {m} {h}' in log
           print('Dora control matched: 3 inputs, 9 decision digests')
+          import ast, subprocess, sys, tempfile
+          for cell in json.loads(pathlib.Path('independent.ipynb').read_text())['cells']:
+              if cell['cell_type']=='code':
+                  ast.parse(''.join(cell['source']))
+          with tempfile.TemporaryDirectory() as tmp:
+              args=json.loads(pathlib.Path('private.json').read_text())
+              subprocess.run([sys.executable,str(pathlib.Path('trial.py').resolve()),'replay',*args],cwd=tmp,check=True)
+              assert json.loads((pathlib.Path(tmp)/'evidence/digests.json').read_text())==results
+              print('Post-disclosure replay matched')
           PY
           echo 'Public control only, not an independent submission.' >> "$GITHUB_STEP_SUMMARY"
       - name: Verify a disclosed external submission

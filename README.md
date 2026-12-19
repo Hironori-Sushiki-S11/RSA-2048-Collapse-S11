@@ -7,11 +7,13 @@ AAは、数論媒質と空間媒質に通底する「包摂主義・全体調律
 
 AA studies how observations and relationships across elements shape a whole, and how that whole guides further observations. The research spans numerical and spatial systems. Integers provide one experimental setting.
 
-**[第11回｜空間の位相差を整数で保持する / Winding from local phase differences](aa_review/aa_spatial_11_20261219/)**
+**[第11回｜局所的な関係から全体の巻き数を再現 / Recovering winding from local relationships](aa_review/aa_spatial_11_20261219/)**
 
-12点の環で、隣同士の位相差を整数で記録し、全体のねじれの向きと周回数を読み取りました。第10回の終了時の240件すべてで、各辺2ビット（計3バイト）の記録から巻き数が一致しました。開始時には向きが曖昧な辺の両端だけを追加観測し、全点を一括で細分する場合に比べ、位相の参照ビット数を41.81％削減しました。
+**全240試行で、隣り合う12点の位相差を記録した計3バイトから、終了時の巻き数を再現しました。** このうち88件では、振動の速さがそろった後も残るねじれの向きと周回数を読み取れました。
 
-Across 240 simulated rings, 12 two-bit differences preserved the final winding number, including 88 nonzero windings. At the initial time, refining only the endpoints of ambiguous edges reduced the number of phase bits read by 41.81% across 64 rotations of the reference grid per trial.
+開始時には、向きが曖昧な辺の両端だけを追加観測しました。全点を一括で細分する方式と比べ、**位相の参照ビット数を41.81％削減**しました。
+
+Three bytes of local phase differences preserved the final winding number in all 240 simulations, including 88 cases with nonzero winding after frequency synchronization. At the initial time, selective refinement reduced phase bits read by 41.81% compared with refining all points together.
 
 [対話型HTMLをダウンロード](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/raw/main/aa_review/aa_spatial_11_20261219/AA_spatial_11.html) · [再現用ZIP](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/raw/main/aa_review/aa_spatial_11_20261219/AA_spatial_11.zip) · [結果](aa_review/aa_spatial_11_20261219/results.json) · [追加観測の集計](aa_review/aa_spatial_11_20261219/selective.json)
 

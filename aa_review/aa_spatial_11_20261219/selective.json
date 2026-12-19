@@ -1,0 +1,18 @@
+{
+  "2": {
+    "n": 15360,
+    "selective_bits": 537468,
+    "all_bits": 923664,
+    "max_selective_bits": 63,
+    "mean_bits": 34.99140625,
+    "saved_pct": 41.81130800810684
+  },
+  "3": {
+    "n": 15360,
+    "selective_bits": 368640,
+    "all_bits": 368640,
+    "max_selective_bits": 24,
+    "mean_bits": 24.0,
+    "saved_pct": 0.0
+  }
+}

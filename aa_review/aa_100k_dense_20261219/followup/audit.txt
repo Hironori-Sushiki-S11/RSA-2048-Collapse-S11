@@ -1,0 +1,11 @@
+PASS pixels 1797 8 1797
+PASS pixels 1797 3 1797
+PASS decimal 1 8 1
+PASS decimal 1 3 1
+PASS decimal 2400 8 2400
+PASS decimal 2400 3 2400
+PASS decimal 24000 8 24000
+PASS decimal 24000 3 24000
+PASS decimal 100000 8 100000
+PASS decimal 100000 3 100000
+PASS updates, adaptive choices, scores, prefix checks, coordinates: 46 12 355 1968973 6199507

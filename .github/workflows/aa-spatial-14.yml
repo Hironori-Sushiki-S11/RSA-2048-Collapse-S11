@@ -1,0 +1,53 @@
+name: AA spatial 14
+on:
+  workflow_dispatch:
+    inputs:
+      replay_id:
+        description: 'Earlier GitHub run ID to reproduce selection (blank for fresh selection)'
+        required: false
+        type: string
+  pull_request:
+    paths: ['aa_review/aa_spatial_14/**', '.github/workflows/aa-spatial-14.yml']
+  push:
+    branches: [main]
+    paths: ['aa_review/aa_spatial_14/**', '.github/workflows/aa-spatial-14.yml']
+permissions:
+  contents: read
+jobs:
+  public-wave:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: aa_review/aa_spatial_14
+    env:
+      REPLAY_ID: ${{ inputs.replay_id }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify frozen code
+        run: |
+          sha256sum -c frozen.sha256
+          date -u
+          python -m pip install --only-binary=:all: numpy==2.3.5
+      - name: Select, fetch, verify and measure
+        run: python -u run.py
+      - name: Check evidence
+        if: always()
+        run: |
+          cd results
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+          sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aa14-${{ github.run_id }}-${{ github.run_attempt }}
+          path: aa_review/aa_spatial_14/results/
+          retention-days: 60
+          if-no-files-found: error

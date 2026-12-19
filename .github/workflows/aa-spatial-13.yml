@@ -1,0 +1,54 @@
+name: AA spatial 13
+on:
+  workflow_dispatch:
+    inputs:
+      input_commit:
+        description: 'Optional 40-character commit in this repository containing aa_inputs/wave.txt'
+        required: false
+        type: string
+  pull_request:
+    paths:
+      - 'aa_review/aa_spatial_13/**'
+      - '.github/workflows/aa-spatial-13.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'aa_review/aa_spatial_13/**'
+      - '.github/workflows/aa-spatial-13.yml'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: aa_review/aa_spatial_13
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      INPUT_COMMIT: ${{ inputs.input_commit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Record protocol before downloading input
+        run: |
+          sha256sum -c frozen.sha256
+          echo "code=$GITHUB_SHA run=$GITHUB_RUN_ID attempt=$GITHUB_RUN_ATTEMPT"
+          date -u
+          python -m pip install --only-binary=:all: numpy==2.3.5
+      - name: Fetch only data and run matched comparison
+        run: |
+          python bench.py
+          cat out/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aa13-${{ github.run_id }}-${{ github.run_attempt }}
+          path: aa_review/aa_spatial_13/out/
+          if-no-files-found: warn
+          retention-days: 30

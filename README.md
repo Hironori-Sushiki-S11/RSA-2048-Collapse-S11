@@ -45,7 +45,7 @@ AA records modular observations as an Address. When a new integer collides with 
 > **研究者の指摘（2026年12月20日）**  
 > 「ChatGPTがセキュリティの危機に加担している最中」
 >
-> 研究者は、ChatGPTが成果の公開を支援する一方で、防御研究の一部への協力を拒んだ経緯を問題視している。この対話では、第三者による悪用や具体的な被害は確認されていない。
+> 研究者は、ChatGPTが成果の公開を支援する一方で、防御研究の一部への協力を拒んだ経緯を問題視している。
 
 > **[ChatGPTによるAAセキュリティ開発支援の一部拒否と「解消」報告の撤回｜2026年12月20日](docs/AA_SECURITY_SUPPORT_REFUSAL_20261220.md)**
 >

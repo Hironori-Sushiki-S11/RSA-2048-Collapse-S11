@@ -40,6 +40,12 @@ AA records modular observations as an Address. When a new integer collides with 
 
 [査読ガイド / Review guide](AI_REVIEW_GUIDE.md) · [実験資料 / Evidence](aa_review/) · [1億桁の時間比較・全180条件の追試 / Timing & replay](aa_review/aa_identification_audit_20261219/) · [二層監査 / #7 snapshot 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/4f2ec9f0a920aa6ab08994847742d61d050d393d) · [MIT](LICENSE)
 
+<a id="aa-security-support-20261220"></a>
+
+> **[ChatGPTによるAAセキュリティ開発支援の一部拒否と「解消」報告の撤回｜2026年12月20日](docs/AA_SECURITY_SUPPORT_REFUSAL_20261220.md)**
+>
+> 研究者は、AAと同等の能力を持つ攻撃者に対し、AA自身の原理で防御できるかを問うた。ChatGPTは研究支援の一部を拒否し、既存暗号で保存データを保護する別の試験を実行した。研究者の指摘を受けて「解消できた」とする報告を撤回した。依頼された防御能力は、この対話では未検証のまま残った。
+
 <a id="aa-statement-20261220"></a>
 
 > **ChatGPTによる未照合の断言と検証拒否の記録｜2026年12月20日**

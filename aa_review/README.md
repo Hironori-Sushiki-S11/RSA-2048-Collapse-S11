@@ -44,3 +44,12 @@ python aa_review/aa_review_compare.py reviewer_a.json reviewer_b.json
 The comparer produces AGREEMENT, DISAGREEMENT or INCOMPLETE_COVERAGE per claim. It blocks packets with incomplete declared evidence, invalid claim references or mismatching repository/commit SHA.
 
 **Evidence gate limitation:** this is a structural *packet validator*, not a source-reading validator. It does not independently verify the claimed READ status, evidence truth, proof correctness, AI independence, or unbiased evaluation. Those remain separate Collector → Validator → Evaluator → Claim-State Lock steps. A synthetic test pass cannot be reported as independent review of AA. Do not submit secret API keys or private data. No repository mutation is performed by the comparer.
+
+## Submit an external review
+
+1. Follow the [independent review task](REVIEW_TASK_20261129.md), including its fixed source commit and claim wording. Review the sources yourself; do not copy another review.
+2. Create one JSON packet per reviewer using the format above. Save it as `aa_review/submissions/<reviewer>-<date>.json`.
+3. Open a Pull Request against `main`. The [submission workflow](../.github/workflows/aa-review-submissions.yml) runs the packet tests and comparison. GitHub may require maintainer approval before running workflows from a fork.
+4. Read the workflow run and its `aa-independent-review-report` artifact from the repository's [Actions page](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/actions/workflows/aa-review-submissions.yml). Fewer than two packets produces a waiting report, not a completed review.
+
+The repository, source history, Pull Requests, workflow logs, and reports are public. This does **not** make GitHub account or organization audit logs public. The workflow validates packet structure and compares reviewer assessments; it does not prove mathematical correctness, independently verify evidence, or establish reviewer independence.

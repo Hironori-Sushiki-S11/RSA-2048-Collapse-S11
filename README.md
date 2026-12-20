@@ -9,6 +9,8 @@ AA studies how observations and relationships across elements shape a whole, and
 
 **[外部追試に参加する / Run an independent trial](aa_review/aa14_external/)**　選んだ記録を伏せて事前登録し、自分の環境で実行後に結果を公開できます。
 
+**[独立外部レビューの手順 / Independent external review](aa_review/README.md)**　第三者レビューの提出方法、対象コミットの固定、CIで公開される比較結果を案内します。レビュー提出はPull Requestで受け付けます。
+
 **[第14回｜公開波形の自動選定と再実行 / Automated waveform selection](aa_review/aa_spatial_14/)**
 
 GitHubの実行IDで公開心電図の3記録と開始位置を選び、第13回と同じ条件で比較します。初回の4,158区画で5つの巻き数を正しく確定したのはAA 3,041、均等1,147、固定27。各方式の誤確定は0件でした。

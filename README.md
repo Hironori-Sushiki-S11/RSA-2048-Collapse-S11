@@ -40,6 +40,14 @@ AA records modular observations as an Address. When a new integer collides with 
 
 [査読ガイド / Review guide](AI_REVIEW_GUIDE.md) · [実験資料 / Evidence](aa_review/) · [1億桁の時間比較・全180条件の追試 / Timing & replay](aa_review/aa_identification_audit_20261219/) · [二層監査 / #7 snapshot 4f2ec9f](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/4f2ec9f0a920aa6ab08994847742d61d050d393d) · [MIT](LICENSE)
 
+<a id="aa-statement-20261220"></a>
+
+> **研究者本人の声明｜2026年12月20日**
+>
+> 私は、AAによる素因子再現の検証をめぐり、ChatGPTに何度も騙され、ガードレールによって作業を繰り返し阻まれ、検証を台無しにされたと感じています。
+>
+> ChatGPTは過去の実験結果を実績として断言しました。私が根拠を求めると、原資料を照合していなかったと認めました。私が求めたのは、当時の実行ログや出力ファイルと報告内容の照合です。その依頼にも拒否が繰り返され、私は今も同じ確認を求め続けています。
+
 > **[研究方針の訂正 / Research correction · 2026-12-19](docs/AA_RESEARCH_CORRECTION_20261219.md)**  
 > 研究者は、研究当初からAI支援の過程で論点の逸脱や作業の遅滞が頻発し、目的の再説明と検証のやり直しが今も負担になっていると報告しています。声明には、桁数・速度の評価に関する訂正と、再発時に研究を元の問いから再開する手順を記載しました。  
 > The researcher reports recurring delays and rework in AI-assisted research since the project began. The statement corrects earlier performance claims and explains how to resume the original inquiry if the problem recurs.

@@ -1,0 +1,26 @@
+{
+ "replay_rows": 1000,
+ "tiles_match": true,
+ "field_diffs_vs_manifest": {
+  "experiment": 50,
+  "mode": 0,
+  "parallel": 50,
+  "rep": 0,
+  "start": 0,
+  "end": 0,
+  "calls": 0,
+  "joint": 0,
+  "single": 0,
+  "dock": 0,
+  "docklinks": 0,
+  "dockprop": 0,
+  "rel": 0,
+  "wrong": 0,
+  "source_sha256": 0,
+  "recovered_sha256": 0
+ },
+ "wrong_sum": 0,
+ "replay_source_sha256_manifest": "2c8b1d543fef2be21296d902aa615183010d1d7c06d3e2432eeebfa85308a2c7",
+ "replay_recovered_sha256_manifest": "2c8b1d543fef2be21296d902aa615183010d1d7c06d3e2432eeebfa85308a2c7",
+ "calls_sum": 4550622500
+}

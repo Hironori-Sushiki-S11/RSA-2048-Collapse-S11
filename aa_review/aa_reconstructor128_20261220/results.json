@@ -1,0 +1,1293 @@
+{
+  "seed": 20261221,
+  "node_limit": 2000000,
+  "samples_per_digits": 20,
+  "self_test_exit": 0,
+  "fixtures_exit": 0,
+  "fixtures_stdout": "fixture=Balanced result=RECONSTRUCTED N=1000036000099 p=1000003 q=1000033 nodes=150609 pruned_scale=1255408 pruned_overshoot=100002 pruned_overflow=0 elapsed_ms=30.6171\nfixture=UnbalancedA result=RECONSTRUCTED N=1000700070049 p=10007 q=100000007 nodes=301438 pruned_scale=2512774 pruned_overshoot=200080 pruned_overflow=0 elapsed_ms=65.1929\nfixture=UnbalancedB result=RECONSTRUCTED N=1009000007063 p=1009 q=1000000007 nodes=453112 pruned_scale=3776465 pruned_overshoot=301447 pruned_overflow=0 elapsed_ms=102.093\nfixture=UnbalancedC result=RECONSTRUCTED N=1010000001919 p=101 q=10000000019 nodes=1536 pruned_scale=12712 pruned_overshoot=1004 pruned_overflow=0 elapsed_ms=0.235834",
+  "blind_summary": {
+    "11": {
+      "samples": 20,
+      "success": 20,
+      "aborted": 0,
+      "not_found": 0,
+      "success_rate": 1.0,
+      "abort_rate": 0.0,
+      "median_nodes_all": 52773.5,
+      "median_nodes_success": 52773.5,
+      "max_nodes_success": 123363,
+      "median_elapsed_ms": 8.911760000000001,
+      "all_successes_verified": true
+    },
+    "13": {
+      "samples": 20,
+      "success": 20,
+      "aborted": 0,
+      "not_found": 0,
+      "success_rate": 1.0,
+      "abort_rate": 0.0,
+      "median_nodes_all": 242204.0,
+      "median_nodes_success": 242204.0,
+      "max_nodes_success": 978064,
+      "median_elapsed_ms": 51.845,
+      "all_successes_verified": true
+    },
+    "15": {
+      "samples": 20,
+      "success": 3,
+      "aborted": 17,
+      "not_found": 0,
+      "success_rate": 0.15,
+      "abort_rate": 0.85,
+      "median_nodes_all": 2000001.0,
+      "median_nodes_success": 272572,
+      "max_nodes_success": 1560173,
+      "median_elapsed_ms": 419.5515,
+      "all_successes_verified": true
+    },
+    "17": {
+      "samples": 20,
+      "success": 0,
+      "aborted": 20,
+      "not_found": 0,
+      "success_rate": 0.0,
+      "abort_rate": 1.0,
+      "median_nodes_all": 2000001.0,
+      "median_nodes_success": null,
+      "max_nodes_success": null,
+      "median_elapsed_ms": 313.9455,
+      "all_successes_verified": true
+    }
+  },
+  "blind_cases": [
+    {
+      "digits": 11,
+      "p": 112289,
+      "q": 217081,
+      "N": 24375808409,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 74491,
+      "elapsed_ms": 13.0227,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 161333,
+      "q": 261439,
+      "N": 42178738187,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 32413,
+      "elapsed_ms": 5.27273,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 214147,
+      "q": 202799,
+      "N": 43428797453,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 98156,
+      "elapsed_ms": 17.3898,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 275027,
+      "q": 119057,
+      "N": 32743889539,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 54923,
+      "elapsed_ms": 9.13745,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 146519,
+      "q": 212683,
+      "N": 31162100477,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 67679,
+      "elapsed_ms": 11.4143,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 238339,
+      "q": 291563,
+      "N": 69490833857,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 103817,
+      "elapsed_ms": 18.0755,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 181183,
+      "q": 310021,
+      "N": 56170534843,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 50624,
+      "elapsed_ms": 8.68607,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 310111,
+      "q": 272759,
+      "N": 84585566249,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 123363,
+      "elapsed_ms": 22.5913,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 230353,
+      "q": 146521,
+      "N": 33751551913,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 5707,
+      "elapsed_ms": 0.823204,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 314107,
+      "q": 293729,
+      "N": 92262335003,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 118703,
+      "elapsed_ms": 20.4539,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 209581,
+      "q": 242309,
+      "N": 50783362529,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 22863,
+      "elapsed_ms": 3.34969,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 145501,
+      "q": 198469,
+      "N": 28877437969,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 1172,
+      "elapsed_ms": 0.171437,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 267167,
+      "q": 256211,
+      "N": 68451124237,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 3923,
+      "elapsed_ms": 0.591336,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 240893,
+      "q": 265621,
+      "N": 63986239553,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 59238,
+      "elapsed_ms": 10.2642,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 153409,
+      "q": 136163,
+      "N": 20888629667,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 29990,
+      "elapsed_ms": 5.25439,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 280927,
+      "q": 284051,
+      "N": 79797595277,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 76667,
+      "elapsed_ms": 14.8568,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 162823,
+      "q": 196543,
+      "N": 32001720889,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 27784,
+      "elapsed_ms": 4.23339,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 255197,
+      "q": 250361,
+      "N": 63891376117,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 18727,
+      "elapsed_ms": 2.8316,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 114997,
+      "q": 125731,
+      "N": 14458687807,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 49414,
+      "elapsed_ms": 7.81933,
+      "verified": true
+    },
+    {
+      "digits": 11,
+      "p": 249317,
+      "q": 155599,
+      "N": 38793475883,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 92519,
+      "elapsed_ms": 16.1045,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1790081,
+      "q": 1827071,
+      "N": 3270605082751,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 175335,
+      "elapsed_ms": 26.33,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1155701,
+      "q": 2643853,
+      "N": 3055503555953,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 16072,
+      "elapsed_ms": 2.44199,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 2017643,
+      "q": 1386457,
+      "N": 2797375260851,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 523902,
+      "elapsed_ms": 92.4938,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1695413,
+      "q": 1709999,
+      "N": 2899154534587,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 238670,
+      "elapsed_ms": 37.618,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1572751,
+      "q": 2091847,
+      "N": 3289954461097,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 125669,
+      "elapsed_ms": 19.58,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 2363983,
+      "q": 2953537,
+      "N": 6982111257871,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 590717,
+      "elapsed_ms": 104.074,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1820051,
+      "q": 2578721,
+      "N": 4693403734771,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 128276,
+      "elapsed_ms": 19.4339,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 2411957,
+      "q": 2353849,
+      "N": 5677382572493,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 978064,
+      "elapsed_ms": 241.43,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 2652511,
+      "q": 2387563,
+      "N": 6333037120693,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 491757,
+      "elapsed_ms": 112.241,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1726411,
+      "q": 1022191,
+      "N": 1764721786501,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 160174,
+      "elapsed_ms": 24.5156,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1513361,
+      "q": 1702637,
+      "N": 2576704432957,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 126463,
+      "elapsed_ms": 46.321,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 2168519,
+      "q": 2981339,
+      "N": 6465090266941,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 946718,
+      "elapsed_ms": 227.648,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 2118601,
+      "q": 1576097,
+      "N": 3339120680297,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 641439,
+      "elapsed_ms": 201.252,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1500407,
+      "q": 3060373,
+      "N": 4591805071811,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 517288,
+      "elapsed_ms": 158.295,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 2223101,
+      "q": 1199819,
+      "N": 2667318818719,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 645461,
+      "elapsed_ms": 193.477,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1374407,
+      "q": 1267043,
+      "N": 1741432768501,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 245738,
+      "elapsed_ms": 38.9184,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 2608181,
+      "q": 1892861,
+      "N": 4936924095841,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 179238,
+      "elapsed_ms": 57.369,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1708573,
+      "q": 1028101,
+      "N": 1756585609873,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 3195,
+      "elapsed_ms": 0.500681,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 1308011,
+      "q": 2773549,
+      "N": 3627832601039,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 24717,
+      "elapsed_ms": 3.83494,
+      "verified": true
+    },
+    {
+      "digits": 13,
+      "p": 2137117,
+      "q": 1619417,
+      "N": 3460883600789,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 481520,
+      "elapsed_ms": 179.532,
+      "verified": true
+    },
+    {
+      "digits": 15,
+      "p": 12151417,
+      "q": 16486739,
+      "N": 200337240559163,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 452.375,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 16117039,
+      "q": 23419811,
+      "N": 377458007259629,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 473.816,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 27746773,
+      "q": 18302287,
+      "N": 507829402769851,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 708.805,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 26364631,
+      "q": 23109557,
+      "N": 609274942878467,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 438.292,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 14777713,
+      "q": 23598983,
+      "N": 348738997865879,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 421.542,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 12096059,
+      "q": 28673903,
+      "N": 346841222448277,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 613.105,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 22987607,
+      "q": 29896627,
+      "N": 687251912101589,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 578.8,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 27703619,
+      "q": 10459429,
+      "N": 289764035973551,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 412.516,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 30895303,
+      "q": 10993637,
+      "N": 339651746187011,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 417.561,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 14515547,
+      "q": 27768679,
+      "N": 403077565152413,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 509.358,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 16420057,
+      "q": 13804019,
+      "N": 226662778809083,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 477.848,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 18533509,
+      "q": 14938093,
+      "N": 276855281058337,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 461.023,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 15481211,
+      "q": 22277579,
+      "N": 344883901068169,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 272572,
+      "elapsed_ms": 41.0873,
+      "verified": true
+    },
+    {
+      "digits": 15,
+      "p": 12567397,
+      "q": 10468691,
+      "N": 131564195867327,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 1560173,
+      "elapsed_ms": 328.767,
+      "verified": true
+    },
+    {
+      "digits": 15,
+      "p": 30278503,
+      "q": 10253587,
+      "N": 310463264740261,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 305.486,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 21193927,
+      "q": 15849901,
+      "N": 335921644751227,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 220177,
+      "elapsed_ms": 33.4998,
+      "verified": true
+    },
+    {
+      "digits": 15,
+      "p": 26579257,
+      "q": 19974289,
+      "N": 530901760723273,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 335.887,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 10801033,
+      "q": 25678099,
+      "N": 277349994676267,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 316.693,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 19233217,
+      "q": 18589223,
+      "N": 357530559820391,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 302.598,
+      "verified": false
+    },
+    {
+      "digits": 15,
+      "p": 29277317,
+      "q": 15105187,
+      "N": 442239348143279,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 302.982,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 264969473,
+      "q": 182122373,
+      "N": 48256869195319429,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 303.43,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 136914391,
+      "q": 267217991,
+      "N": 36585988502008481,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 309.611,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 229610401,
+      "q": 176295871,
+      "N": 40479365634954271,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 310.365,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 303967253,
+      "q": 105555677,
+      "N": 32085469176245281,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 358.095,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 247263209,
+      "q": 146269553,
+      "N": 36167079053775577,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 401.498,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 150232421,
+      "q": 165014621,
+      "N": 24790546013227441,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 330.458,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 252408491,
+      "q": 147237227,
+      "N": 37163926286094457,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 314.96,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 135846419,
+      "q": 174803263,
+      "N": 23746397308065197,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 300.919,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 306376747,
+      "q": 250063493,
+      "N": 76613639528797271,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 316.747,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 178169311,
+      "q": 157664929,
+      "N": 28091051768793919,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 339.719,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 291504557,
+      "q": 129515677,
+      "N": 37754410048440089,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 319.012,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 191842723,
+      "q": 277359673,
+      "N": 53209434918709579,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 312.931,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 192113497,
+      "q": 271245721,
+      "N": 52109964007596337,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 334.459,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 127504177,
+      "q": 266315561,
+      "N": 33956346427598297,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 320.813,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 191727889,
+      "q": 291906679,
+      "N": 55966651349670631,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 305.827,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 142380709,
+      "q": 159524851,
+      "N": 22713261388499359,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 300.04,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 224621303,
+      "q": 265766929,
+      "N": 59696913886288487,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 303.637,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 237578941,
+      "q": 110391817,
+      "N": 26226770977925797,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 296.482,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 156508763,
+      "q": 196348039,
+      "N": 30730188701365757,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 311.443,
+      "verified": false
+    },
+    {
+      "digits": 17,
+      "p": 136875787,
+      "q": 153571879,
+      "N": 21020271799193773,
+      "exit": 2,
+      "result": "ABORTED_NODE_LIMIT",
+      "nodes": 2000001,
+      "elapsed_ms": 329.796,
+      "verified": false
+    }
+  ],
+  "edge_cases": [
+    {
+      "label": "prime_N_1000003",
+      "args": [
+        "1000003"
+      ],
+      "stdin": null,
+      "expected_exit": 1,
+      "exit": 1,
+      "pass": true,
+      "result": "NOT_FOUND",
+      "p": null,
+      "q": null,
+      "nodes": 587,
+      "product_verified": null,
+      "stdout": "result=NOT_FOUND N=1000003 nodes=587 pruned_scale=4869 pruned_overshoot=399 pruned_overflow=0 elapsed_ms=0.124377",
+      "stderr": ""
+    },
+    {
+      "label": "prime_N_2",
+      "args": [
+        "2"
+      ],
+      "stdin": null,
+      "expected_exit": 1,
+      "exit": 1,
+      "pass": true,
+      "result": "NOT_FOUND",
+      "p": null,
+      "q": null,
+      "nodes": 2,
+      "product_verified": null,
+      "stdout": "result=NOT_FOUND N=2 nodes=2 pruned_scale=8 pruned_overshoot=0 pruned_overflow=0 elapsed_ms=0.005908",
+      "stderr": ""
+    },
+    {
+      "label": "composite_pair_441",
+      "args": [
+        "441"
+      ],
+      "stdin": null,
+      "expected_exit": 0,
+      "exit": 0,
+      "pass": true,
+      "result": "RECONSTRUCTED",
+      "p": "21",
+      "q": "21",
+      "nodes": 5,
+      "product_verified": true,
+      "stdout": "result=RECONSTRUCTED N=441 p=21 q=21 nodes=5 pruned_scale=18 pruned_overshoot=1 pruned_overflow=0 elapsed_ms=0.01344",
+      "stderr": ""
+    },
+    {
+      "label": "even_2x1000003",
+      "args": [
+        "2000006"
+      ],
+      "stdin": null,
+      "expected_exit": 0,
+      "exit": 0,
+      "pass": true,
+      "result": "RECONSTRUCTED",
+      "p": "2",
+      "q": "1000003",
+      "nodes": 187,
+      "product_verified": true,
+      "stdout": "result=RECONSTRUCTED N=2000006 p=2 q=1000003 nodes=187 pruned_scale=1470 pruned_overshoot=141 pruned_overflow=0 elapsed_ms=0.041513",
+      "stderr": ""
+    },
+    {
+      "label": "multiple_of_10_product_10x1000003",
+      "args": [
+        "10000030"
+      ],
+      "stdin": null,
+      "expected_exit": 0,
+      "exit": 0,
+      "pass": true,
+      "result": "RECONSTRUCTED",
+      "p": "2",
+      "q": "5000015",
+      "nodes": 8,
+      "product_verified": true,
+      "stdout": "result=RECONSTRUCTED N=10000030 p=2 q=5000015 nodes=8 pruned_scale=9 pruned_overshoot=0 pruned_overflow=0 elapsed_ms=0.007451",
+      "stderr": ""
+    },
+    {
+      "label": "multiple_of_10_product_1010",
+      "args": [
+        "1010"
+      ],
+      "stdin": null,
+      "expected_exit": 0,
+      "exit": 0,
+      "pass": true,
+      "result": "RECONSTRUCTED",
+      "p": "2",
+      "q": "505",
+      "nodes": 4,
+      "product_verified": true,
+      "stdout": "result=RECONSTRUCTED N=1010 p=2 q=505 nodes=4 pruned_scale=9 pruned_overshoot=0 pruned_overflow=0 elapsed_ms=0.012669",
+      "stderr": ""
+    },
+    {
+      "label": "N_zero",
+      "args": [
+        "0"
+      ],
+      "stdin": null,
+      "expected_exit": 1,
+      "exit": 1,
+      "pass": true,
+      "result": "NOT_FOUND",
+      "p": null,
+      "q": null,
+      "nodes": 0,
+      "product_verified": null,
+      "stdout": "result=NOT_FOUND N=0 nodes=0 pruned_scale=0 pruned_overshoot=0 pruned_overflow=0 elapsed_ms=0.011247",
+      "stderr": ""
+    },
+    {
+      "label": "N_one",
+      "args": [
+        "1"
+      ],
+      "stdin": null,
+      "expected_exit": 1,
+      "exit": 1,
+      "pass": true,
+      "result": "NOT_FOUND",
+      "p": null,
+      "q": null,
+      "nodes": 0,
+      "product_verified": null,
+      "stdout": "result=NOT_FOUND N=1 nodes=0 pruned_scale=0 pruned_overshoot=0 pruned_overflow=0 elapsed_ms=0.012339",
+      "stderr": ""
+    },
+    {
+      "label": "N_four",
+      "args": [
+        "4"
+      ],
+      "stdin": null,
+      "expected_exit": 0,
+      "exit": 0,
+      "pass": true,
+      "result": "RECONSTRUCTED",
+      "p": "2",
+      "q": "2",
+      "nodes": 2,
+      "product_verified": true,
+      "stdout": "result=RECONSTRUCTED N=4 p=2 q=2 nodes=2 pruned_scale=0 pruned_overshoot=0 pruned_overflow=0 elapsed_ms=0.007171",
+      "stderr": ""
+    },
+    {
+      "label": "square_1000003^2",
+      "args": [
+        "1000006000009"
+      ],
+      "stdin": null,
+      "expected_exit": 0,
+      "exit": 0,
+      "pass": true,
+      "result": "RECONSTRUCTED",
+      "p": "1000003",
+      "q": "1000003",
+      "nodes": 150950,
+      "product_verified": true,
+      "stdout": "result=RECONSTRUCTED N=1000006000009 p=1000003 q=1000003 nodes=150950 pruned_scale=1258478 pruned_overshoot=100001 pruned_overflow=0 elapsed_ms=22.2247",
+      "stderr": ""
+    },
+    {
+      "label": "u128_max_small_limit",
+      "args": [
+        "340282366920938463463374607431768211455",
+        "--node-limit",
+        "1000"
+      ],
+      "stdin": null,
+      "expected_exit": 2,
+      "exit": 2,
+      "pass": true,
+      "result": "ABORTED_NODE_LIMIT",
+      "p": null,
+      "q": null,
+      "nodes": 1001,
+      "product_verified": null,
+      "stdout": "result=ABORTED_NODE_LIMIT N=340282366920938463463374607431768211455 nodes=1001 pruned_scale=8021 pruned_overshoot=797 pruned_overflow=0 elapsed_ms=0.188943",
+      "stderr": ""
+    },
+    {
+      "label": "ten_to_38_small_limit",
+      "args": [
+        "100000000000000000000000000000000000000",
+        "--node-limit",
+        "1000"
+      ],
+      "stdin": null,
+      "expected_exit": 2,
+      "exit": 2,
+      "pass": true,
+      "result": "ABORTED_NODE_LIMIT",
+      "p": null,
+      "q": null,
+      "nodes": 1001,
+      "product_verified": null,
+      "stdout": "result=ABORTED_NODE_LIMIT N=100000000000000000000000000000000000000 nodes=1001 pruned_scale=8199 pruned_overshoot=641 pruned_overflow=0 elapsed_ms=0.156845",
+      "stderr": ""
+    },
+    {
+      "label": "stdin_balanced_fixture",
+      "args": [
+        "-"
+      ],
+      "stdin": "1000036000099\n",
+      "expected_exit": 0,
+      "exit": 0,
+      "pass": true,
+      "result": "RECONSTRUCTED",
+      "p": "1000003",
+      "q": "1000033",
+      "nodes": 150609,
+      "product_verified": true,
+      "stdout": "result=RECONSTRUCTED N=1000036000099 p=1000003 q=1000033 nodes=150609 pruned_scale=1255408 pruned_overshoot=100002 pruned_overflow=0 elapsed_ms=21.5861",
+      "stderr": ""
+    },
+    {
+      "label": "input_alpha",
+      "args": [
+        "abc"
+      ],
+      "stdin": null,
+      "expected_exit": 3,
+      "exit": 3,
+      "pass": true,
+      "result": null,
+      "p": null,
+      "q": null,
+      "nodes": null,
+      "product_verified": null,
+      "stdout": "",
+      "stderr": "error: N is not a decimal integer in [0, 2^128-1]"
+    },
+    {
+      "label": "input_negative",
+      "args": [
+        "-5"
+      ],
+      "stdin": null,
+      "expected_exit": 3,
+      "exit": 3,
+      "pass": true,
+      "result": null,
+      "p": null,
+      "q": null,
+      "nodes": null,
+      "product_verified": null,
+      "stdout": "",
+      "stderr": "error: N is not a decimal integer in [0, 2^128-1]"
+    },
+    {
+      "label": "input_above_u128_max",
+      "args": [
+        "340282366920938463463374607431768211456"
+      ],
+      "stdin": null,
+      "expected_exit": 3,
+      "exit": 3,
+      "pass": true,
+      "result": null,
+      "p": null,
+      "q": null,
+      "nodes": null,
+      "product_verified": null,
+      "stdout": "",
+      "stderr": "error: N is not a decimal integer in [0, 2^128-1]"
+    },
+    {
+      "label": "input_empty_stdin",
+      "args": [
+        "-"
+      ],
+      "stdin": "",
+      "expected_exit": 3,
+      "exit": 3,
+      "pass": true,
+      "result": null,
+      "p": null,
+      "q": null,
+      "nodes": null,
+      "product_verified": null,
+      "stdout": "",
+      "stderr": "error: no N provided\nusage:\n  AA_reconstructor128 <N> [--node-limit <count>]\n  AA_reconstructor128 --node-limit <count>   (reads N from stdin)\n  AA_reconstructor128 -                     (reads N from stdin)\n  AA_reconstructor128 --fixtures            (original 4 fixtures)\n  AA_reconstructor128 --self-test\nexit codes: 0 found, 1 not found, 2 node-limit abort, 3 input error"
+    },
+    {
+      "label": "input_bad_node_limit",
+      "args": [
+        "1000036000099",
+        "--node-limit",
+        "xyz"
+      ],
+      "stdin": null,
+      "expected_exit": 3,
+      "exit": 3,
+      "pass": true,
+      "result": null,
+      "p": null,
+      "q": null,
+      "nodes": null,
+      "product_verified": null,
+      "stdout": "",
+      "stderr": "error: invalid --node-limit value"
+    },
+    {
+      "label": "input_multiple_N",
+      "args": [
+        "100",
+        "200"
+      ],
+      "stdin": null,
+      "expected_exit": 3,
+      "exit": 3,
+      "pass": true,
+      "result": null,
+      "p": null,
+      "q": null,
+      "nodes": null,
+      "product_verified": null,
+      "stdout": "",
+      "stderr": "error: multiple N values given"
+    },
+    {
+      "label": "input_unknown_option",
+      "args": [
+        "--bogus"
+      ],
+      "stdin": null,
+      "expected_exit": 3,
+      "exit": 3,
+      "pass": true,
+      "result": null,
+      "p": null,
+      "q": null,
+      "nodes": null,
+      "product_verified": null,
+      "stdout": "",
+      "stderr": "error: unknown option --bogus\nusage:\n  AA_reconstructor128 <N> [--node-limit <count>]\n  AA_reconstructor128 --node-limit <count>   (reads N from stdin)\n  AA_reconstructor128 -                     (reads N from stdin)\n  AA_reconstructor128 --fixtures            (original 4 fixtures)\n  AA_reconstructor128 --self-test\nexit codes: 0 found, 1 not found, 2 node-limit abort, 3 input error"
+    }
+  ]
+}

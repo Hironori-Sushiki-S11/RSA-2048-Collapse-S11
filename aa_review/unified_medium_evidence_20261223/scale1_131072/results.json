@@ -1,0 +1,192 @@
+{
+ "corpus": {
+  "n": 131072,
+  "bits": 4096,
+  "axes_candidates": [
+   2,
+   64
+  ]
+ },
+ "autonomous": {
+  "order_head": [
+   64,
+   63,
+   61,
+   59,
+   55,
+   53,
+   47,
+   43,
+   41,
+   37,
+   62,
+   58,
+   46,
+   57,
+   51
+  ],
+  "axes_used": [
+   64,
+   63,
+   61,
+   59,
+   55,
+   53
+  ],
+  "n_axes": 6,
+  "cost": 481726,
+  "unresolved_final": 0,
+  "trajectory": [
+   {
+    "axis": 64,
+    "unresolved_before": 131072
+   },
+   {
+    "axis": 63,
+    "unresolved_before": 131072
+   },
+   {
+    "axis": 61,
+    "unresolved_before": 131072
+   },
+   {
+    "axis": 59,
+    "unresolved_before": 86196
+   },
+   {
+    "axis": 55,
+    "unresolved_before": 2274
+   },
+   {
+    "axis": 53,
+    "unresolved_before": 40
+   },
+   {
+    "axis": 47,
+    "unresolved_before": 0
+   }
+  ],
+  "held_bits_total": 2407712,
+  "held_bits_mean_per_object": 18.369384765625
+ },
+ "fixed": {
+  "axes_used": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25
+  ],
+  "n_axes": 24,
+  "cost": 1824055,
+  "unresolved_final": 0
+ },
+ "random": {
+  "trials": [
+   {
+    "trial": 0,
+    "n_axes": 23,
+    "cost": 1379946,
+    "unresolved_final": 0
+   },
+   {
+    "trial": 1,
+    "n_axes": 9,
+    "cost": 750003,
+    "unresolved_final": 0
+   },
+   {
+    "trial": 2,
+    "n_axes": 25,
+    "cost": 1335967,
+    "unresolved_final": 0
+   },
+   {
+    "trial": 3,
+    "n_axes": 15,
+    "cost": 962527,
+    "unresolved_final": 0
+   },
+   {
+    "trial": 4,
+    "n_axes": 11,
+    "cost": 762153,
+    "unresolved_final": 0
+   },
+   {
+    "trial": 5,
+    "n_axes": 9,
+    "cost": 597528,
+    "unresolved_final": 0
+   },
+   {
+    "trial": 6,
+    "n_axes": 8,
+    "cost": 661455,
+    "unresolved_final": 0
+   },
+   {
+    "trial": 7,
+    "n_axes": 15,
+    "cost": 875373,
+    "unresolved_final": 0
+   },
+   {
+    "trial": 8,
+    "n_axes": 11,
+    "cost": 664668,
+    "unresolved_final": 0
+   },
+   {
+    "trial": 9,
+    "n_axes": 12,
+    "cost": 759355,
+    "unresolved_final": 0
+   }
+  ],
+  "median_cost": 760754.0,
+  "median_n_axes": 11.5
+ },
+ "ratios": {
+  "auto_over_fixed_cost": 0.2640962032394856,
+  "auto_over_random_median_cost": 0.6332217773419528
+ },
+ "update": {
+  "n_new": 10000,
+  "extra_axes": [],
+  "existing_address_changed": 0,
+  "existing_extended_need_extra_axis": 0,
+  "existing_identified_final": 131072,
+  "new_identified_final": 10000,
+  "update_cost": 60000,
+  "update_cost_per_new": 6.0,
+  "rebuild_cost": 522496,
+  "rebuild_cost_per_object": 3.7037541113757513,
+  "rebuild_n_axes": 6
+ },
+ "criteria": {
+  "1_auto_cost_le_70pct_fixed": true,
+  "2_auto_cost_le_85pct_random_median": true,
+  "3_update_nondestructive": true,
+  "4_update_per_new_le_rebuild_per_object": false
+ }
+}

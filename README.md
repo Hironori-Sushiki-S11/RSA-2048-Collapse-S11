@@ -7,6 +7,8 @@ AAは、数論媒質と空間媒質に通底する「包摂主義・全体調律
 
 AA studies how observations and relationships across elements shape a whole, and how that whole guides further observations. The research spans numerical and spatial systems. Integers provide one experimental setting.
 
+**[統合媒質フレームワーク：数論媒質・空間媒質・元素ルール媒質](docs/UNIFIED_MEDIUM_FRAMEWORK_JA.md)**　3つの媒質観の統合、実証済み領域と未解決領域（C）の境界、先例との位置づけ、アデール定式化。
+
 **[外部追試に参加する / Run an independent trial](aa_review/aa14_external/)**　選んだ記録を伏せて事前登録し、自分の環境で実行後に結果を公開できます。
 
 **[独立外部レビューの手順 / Independent external review](aa_review/README.md)**　第三者レビューの提出方法、対象コミットの固定、CIで公開される比較結果を案内します。レビュー提出はPull Requestで受け付けます。

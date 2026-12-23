@@ -1,0 +1,348 @@
+{
+  "channels": [
+    "C3",
+    "Cz",
+    "C4"
+  ],
+  "criteria": {
+    "c1_adaptive_rate_gt_uniform": true,
+    "c2_adaptive_bits_le_uniform": true,
+    "c3_wrong_zero": true,
+    "c4_nondestructive": true
+  },
+  "inputs": {
+    "S001R01.edf": {
+      "bytes": 1275936,
+      "sha256": "4743b736131a7e147c150e8b37711029b6cda5e356c4b3e8261a03cdcaaf8b0c",
+      "url": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R01.edf"
+    },
+    "S001R02.edf": {
+      "bytes": 1275936,
+      "sha256": "31a95e0a880e6c3d89960d9d62c144f24cc4e9f5d7e93c7f864ef61cd49e847e",
+      "url": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R02.edf"
+    }
+  },
+  "modes": {
+    "adaptive": {
+      "per_signal": {
+        "S001R01.edf:C3": {
+          "bits": 148508,
+          "correct": 3051,
+          "hold": 1611,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R01.edf:C4": {
+          "bits": 148558,
+          "correct": 3102,
+          "hold": 1560,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R01.edf:Cz": {
+          "bits": 148442,
+          "correct": 3074,
+          "hold": 1588,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R02.edf:C3": {
+          "bits": 148591,
+          "correct": 3068,
+          "hold": 1594,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R02.edf:C4": {
+          "bits": 147990,
+          "correct": 3165,
+          "hold": 1497,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R02.edf:Cz": {
+          "bits": 147878,
+          "correct": 3104,
+          "hold": 1558,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        }
+      },
+      "summary": {
+        "bits": 889967,
+        "correct": 18564,
+        "correct_rate": 0.6636636636636637,
+        "hold": 9408,
+        "mean_bits": 31.816352066352067,
+        "mono_violations": 0,
+        "n": 27972,
+        "undefined": 0,
+        "wrong": 0
+      }
+    },
+    "fixed": {
+      "per_signal": {
+        "S001R01.edf:C3": {
+          "bits": 167742,
+          "correct": 6,
+          "hold": 4656,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R01.edf:C4": {
+          "bits": 167778,
+          "correct": 4,
+          "hold": 4658,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R01.edf:Cz": {
+          "bits": 167790,
+          "correct": 5,
+          "hold": 4657,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R02.edf:C3": {
+          "bits": 167778,
+          "correct": 5,
+          "hold": 4657,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R02.edf:C4": {
+          "bits": 167784,
+          "correct": 5,
+          "hold": 4657,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R02.edf:Cz": {
+          "bits": 167754,
+          "correct": 7,
+          "hold": 4655,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        }
+      },
+      "summary": {
+        "bits": 1006626,
+        "correct": 32,
+        "correct_rate": 0.001144001144001144,
+        "hold": 27940,
+        "mean_bits": 35.986915486915485,
+        "mono_violations": 0,
+        "n": 27972,
+        "undefined": 0,
+        "wrong": 0
+      }
+    },
+    "random": {
+      "summary": {
+        "bits": 956168.5,
+        "correct": 10804.5,
+        "correct_rate": 0.38626126126126126,
+        "hold": 17167.5,
+        "mean_bits": 34.18305805805806,
+        "mono_violations": 0,
+        "n": 27972,
+        "undefined": 0,
+        "wrong": 0.0
+      },
+      "trials": [
+        {
+          "bits": 956264,
+          "correct": 10826,
+          "correct_rate": 0.38702988702988705,
+          "hold": 17146,
+          "mean_bits": 34.18647218647219,
+          "mono_violations": 0,
+          "n": 27972,
+          "undefined": 0,
+          "wrong": 0
+        },
+        {
+          "bits": 956478,
+          "correct": 10738,
+          "correct_rate": 0.3838838838838839,
+          "hold": 17234,
+          "mean_bits": 34.1941226941227,
+          "mono_violations": 0,
+          "n": 27972,
+          "undefined": 0,
+          "wrong": 0
+        },
+        {
+          "bits": 955866,
+          "correct": 10802,
+          "correct_rate": 0.3861718861718862,
+          "hold": 17170,
+          "mean_bits": 34.172243672243674,
+          "mono_violations": 0,
+          "n": 27972,
+          "undefined": 0,
+          "wrong": 0
+        },
+        {
+          "bits": 956156,
+          "correct": 10807,
+          "correct_rate": 0.3863506363506364,
+          "hold": 17165,
+          "mean_bits": 34.18261118261118,
+          "mono_violations": 0,
+          "n": 27972,
+          "undefined": 0,
+          "wrong": 0
+        },
+        {
+          "bits": 955956,
+          "correct": 10802,
+          "correct_rate": 0.3861718861718862,
+          "hold": 17170,
+          "mean_bits": 34.17546117546117,
+          "mono_violations": 0,
+          "n": 27972,
+          "undefined": 0,
+          "wrong": 0
+        },
+        {
+          "bits": 956456,
+          "correct": 10801,
+          "correct_rate": 0.3861361361361361,
+          "hold": 17171,
+          "mean_bits": 34.193336193336194,
+          "mono_violations": 0,
+          "n": 27972,
+          "undefined": 0,
+          "wrong": 0
+        },
+        {
+          "bits": 956094,
+          "correct": 10848,
+          "correct_rate": 0.38781638781638783,
+          "hold": 17124,
+          "mean_bits": 34.18039468039468,
+          "mono_violations": 0,
+          "n": 27972,
+          "undefined": 0,
+          "wrong": 0
+        },
+        {
+          "bits": 956505,
+          "correct": 10765,
+          "correct_rate": 0.38484913484913486,
+          "hold": 17207,
+          "mean_bits": 34.19508794508795,
+          "mono_violations": 0,
+          "n": 27972,
+          "undefined": 0,
+          "wrong": 0
+        },
+        {
+          "bits": 956181,
+          "correct": 10809,
+          "correct_rate": 0.3864221364221364,
+          "hold": 17163,
+          "mean_bits": 34.183504933504935,
+          "mono_violations": 0,
+          "n": 27972,
+          "undefined": 0,
+          "wrong": 0
+        },
+        {
+          "bits": 956050,
+          "correct": 10833,
+          "correct_rate": 0.38728013728013727,
+          "hold": 17139,
+          "mean_bits": 34.17882167882168,
+          "mono_violations": 0,
+          "n": 27972,
+          "undefined": 0,
+          "wrong": 0
+        }
+      ]
+    },
+    "uniform": {
+      "per_signal": {
+        "S001R01.edf:C3": {
+          "bits": 166437,
+          "correct": 969,
+          "hold": 3693,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R01.edf:C4": {
+          "bits": 166383,
+          "correct": 937,
+          "hold": 3725,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R01.edf:Cz": {
+          "bits": 166365,
+          "correct": 1011,
+          "hold": 3651,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R02.edf:C3": {
+          "bits": 166446,
+          "correct": 919,
+          "hold": 3743,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R02.edf:C4": {
+          "bits": 166347,
+          "correct": 984,
+          "hold": 3678,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        },
+        "S001R02.edf:Cz": {
+          "bits": 166293,
+          "correct": 979,
+          "hold": 3683,
+          "n": 4662,
+          "undefined": 0,
+          "wrong": 0
+        }
+      },
+      "summary": {
+        "bits": 998271,
+        "correct": 5799,
+        "correct_rate": 0.2073144573144573,
+        "hold": 22173,
+        "mean_bits": 35.688223938223935,
+        "mono_violations": 0,
+        "n": 27972,
+        "undefined": 0,
+        "wrong": 0
+      }
+    }
+  },
+  "stream_update": {
+    "added_blocks": 13986,
+    "changed_after_addition": 0,
+    "first_half_blocks": 13986,
+    "update_bits": 444898,
+    "update_mean_bits": 31.81023881023881
+  }
+}

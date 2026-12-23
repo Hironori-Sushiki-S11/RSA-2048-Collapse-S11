@@ -1,0 +1,54 @@
+{
+  "aa_review/unified_medium_evidence_20261223/scale1_131072/PROTOCOL.md": {
+    "bytes": 3572,
+    "sha256": "b4e341af85e64622d06b07013903cc1c0652d4509a45f0b07cbae01fe9a8a696"
+  },
+  "aa_review/unified_medium_evidence_20261223/scale1_131072/experiment.py": {
+    "bytes": 8220,
+    "sha256": "3c5c9ff0676210a94ab12e38622b5c40dbfbe41c00f805f0b5bfb7801a320f57"
+  },
+  "aa_review/unified_medium_evidence_20261223/scale1_131072/results.json": {
+    "bytes": 2766,
+    "sha256": "d98c78bfa2882bc140aba8409cdaaa9f36ae8be6e61a63d9125e4f9f051fbcf0"
+  },
+  "aa_review/unified_medium_evidence_20261223/scale1_131072/REPORT.md": {
+    "bytes": 4531,
+    "sha256": "c04018a357b2602741dc35df6778771e8f62e8340c4edcd101aed13b395dc438"
+  },
+  "aa_review/unified_medium_evidence_20261223/scale2_1048576/PROTOCOL.md": {
+    "bytes": 4143,
+    "sha256": "95584f7956ed7e26550aaed18c404168e5aed1a183baaec593d02aac3f7b8844"
+  },
+  "aa_review/unified_medium_evidence_20261223/scale2_1048576/experiment.py": {
+    "bytes": 9995,
+    "sha256": "c37c602111aaeeb21df8571e332d830a0551d8feddaeb2128bc68fd1acc9ce2d"
+  },
+  "aa_review/unified_medium_evidence_20261223/scale2_1048576/results.json": {
+    "bytes": 3105,
+    "sha256": "6569d8de8a0de9101d649a50db2440aacb66acd746a2668d0ba1645b5be6635e"
+  },
+  "aa_review/unified_medium_evidence_20261223/scale2_1048576/REPORT.md": {
+    "bytes": 5087,
+    "sha256": "83dadf6f28dac5f1d87083356a43d82b316d2151232bf82be5f66f7a559d58ce"
+  },
+  "aa_review/unified_medium_evidence_20261223/eeg_realdata/PROTOCOL.md": {
+    "bytes": 2571,
+    "sha256": "c9ee2e2f40cf7379967162e7de6e6226997a87aa43364f30847c99230b8deddd"
+  },
+  "aa_review/unified_medium_evidence_20261223/eeg_realdata/experiment.py": {
+    "bytes": 8561,
+    "sha256": "e5a737d76dd8352201a0d0724ec1a0036b4a3223b70935489a9053a92a0b7a10"
+  },
+  "aa_review/unified_medium_evidence_20261223/eeg_realdata/results.json": {
+    "bytes": 8370,
+    "sha256": "67d7af220be031bd1c3570f377b0efe1fd2ab08170a40f10ca5a9362eea0354d"
+  },
+  "aa_review/unified_medium_evidence_20261223/eeg_realdata/REPORT.md": {
+    "bytes": 1640,
+    "sha256": "aee83b815eb927670cd9ce27559f5490342c74a7d6ac527738254d982cc47e9a"
+  },
+  "aa_review/unified_medium_evidence_20261223/README.md": {
+    "bytes": 676,
+    "sha256": "380cc52a57ff4ce48c56663ed50bfead690989704c1ed1522ca139fc4882e2ae"
+  }
+}

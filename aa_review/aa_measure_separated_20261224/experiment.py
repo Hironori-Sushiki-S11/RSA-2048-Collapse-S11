@@ -21,11 +21,11 @@ def run(N,W):
             chunk=np.unpackbits(bits[start//8:(min(start+8000000,W)+7)//8])[:min(8000000,W-start)]
             idx=np.flatnonzero(chunk)
             take=idx[(np.arange(seen,seen+len(idx)) % step)==0]
-            sub.extend((a0+start+take).tolist()); seen+=len(idx)
+            sub.extend((start+take).tolist()); seen+=len(idx)
         sub=np.array(sub,dtype=np.int64)
         best=None; best_frac=2
         for m in pool:
-            frac=lut[m][((sub % m)**2 - (N % m)) % m].mean()
+            frac=lut[m][(((a0 % m + sub) % m)**2 - (N % m)) % m].mean()
             if frac<best_frac: best_frac=frac; best=m
         m=best; pool.remove(m); used.append(m)
         # 軸mの応答を周期mのビット列として重ねる
@@ -35,9 +35,9 @@ def run(N,W):
         bits &= np.packbits(keep)
         remaining=int(np.unpackbits(bits)[:W].sum())
         transitions.append(remaining)
-    cand=np.array([],dtype=np.int64)
+    cand=[]
     if remaining==1:
-        cand=np.array([a0+int(np.flatnonzero(np.unpackbits(bits)[:W])[0])],dtype=np.int64)
+        cand=[a0+int(np.flatnonzero(np.unpackbits(bits)[:W])[0])]
     return cand,used,transitions
 rows=[]
 for digits,ratio,W in [(18,1.1,3000000),(24,1.01,30000000)]:

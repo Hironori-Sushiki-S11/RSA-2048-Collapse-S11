@@ -23,7 +23,7 @@ Anyone can reproduce the deterministic output and verify the SHA-256 checksum fr
 ### Environment
 - Python: `3.11`
 - Dependencies: pinned in `requirements.txt` (numpy, sympy)
-- OS: Linux (GitHub Actions `ubuntu-latest`) / Android (Pydroid 3)
+- OS: Linux / Android (Pydroid 3)
 
 ### Steps
 ```bash
@@ -40,4 +40,6 @@ results.json: OK
 experiment.py: OK
 ```
 
-Automated verification on a clean environment runs via GitHub Actions: `.github/workflows/verify.yml`.
+Verification is manual. This PR does not include a GitHub Actions workflow for this experiment.
+
+検証は手動で行います。このPRには、本実験を自動検証するGitHub Actionsワークフローは含まれていません。

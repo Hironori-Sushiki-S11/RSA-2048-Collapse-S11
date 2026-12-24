@@ -1,7 +1,7 @@
 # AA RSA-2048 Experiment Audit
 
-Audit date: 2026-12-24  
-Repository revision examined: `94d677445074d1af2a1e9d2287057310cffa6812` (`main`)  
+Audit date: 2026-12-24
+Repository revision examined: `94d677445074d1af2a1e9d2287057310cffa6812` (`main`)
 Experiment source: `experiment.py`
 
 ## Executive result

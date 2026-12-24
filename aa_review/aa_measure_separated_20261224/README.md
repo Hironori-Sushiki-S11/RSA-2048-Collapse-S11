@@ -14,7 +14,7 @@
 
 ## 出力
 results.json に各軸ごとの残候補数（remaining_transitions）、
-到達軸数、pq=N検証結果、処理時間を記録する。
+到達軸数、pq=N検証結果を記録する（処理時間はrun.log側に記録し、results.jsonは決定論的出力とする）。
 
 ## Independent Reproduction / 外部独立再現手順
 
@@ -23,7 +23,7 @@ Anyone can reproduce the deterministic output and verify the SHA-256 checksum fr
 ### Environment
 - Python: `3.11`
 - Dependencies: pinned in `requirements.txt` (numpy, sympy)
-- OS: Linux / Android (Pydroid 3)
+- OS: Linux (GitHub Actions `ubuntu-latest`) / Android (Pydroid 3)
 
 ### Steps
 ```bash
@@ -40,6 +40,4 @@ results.json: OK
 experiment.py: OK
 ```
 
-Verification is manual. This PR does not include a GitHub Actions workflow for this experiment.
-
-検証は手動で行います。このPRには、本実験を自動検証するGitHub Actionsワークフローは含まれていません。
+Automated verification via GitHub Actions (`.github/workflows/verify.yml`) is not yet placed: the GitHub App lacks workflows permission.

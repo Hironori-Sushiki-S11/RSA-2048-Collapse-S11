@@ -6,18 +6,38 @@ lut={}
 for m in primes:
     a=np.zeros(m,dtype=bool); a[list({pow(x,2,m) for x in range(m)})]=True; lut[m]=a
 def run(N,W):
+    """候補窓の整数を並べず、窓に対するビット集合（住所）だけを保持する。
+    残候補はビットで表し、軸の応答は周期mのビット列として重ねる。"""
     a0=math.isqrt(N)
     if a0*a0<N: a0+=1
-    cand=np.arange(a0,a0+W,dtype=np.int64)
-    pool=list(primes); used=[]; transitions=[int(len(cand))]
-    while len(cand)>1 and pool:
-        sub=cand[::max(1,len(cand)//20000)]
+    bits=np.ones((W+7)//8,dtype=np.uint8)*0xFF
+    if W%8: bits[-1]=np.uint8((0xFF << (8-W%8)) & 0xFF)
+    pool=list(primes); used=[]; transitions=[W]; remaining=W
+    while remaining>1 and pool:
+        step=max(1,remaining//20000)
+        # 部分標本: ビット集合を塊ごとに開き、等間隔の残候補だけ取る
+        sub=[]; seen=0
+        for start in range(0,W,8000000):
+            chunk=np.unpackbits(bits[start//8:(min(start+8000000,W)+7)//8])[:min(8000000,W-start)]
+            idx=np.flatnonzero(chunk)
+            take=idx[(np.arange(seen,seen+len(idx)) % step)==0]
+            sub.extend((a0+start+take).tolist()); seen+=len(idx)
+        sub=np.array(sub,dtype=np.int64)
         best=None; best_frac=2
         for m in pool:
             frac=lut[m][((sub % m)**2 - (N % m)) % m].mean()
             if frac<best_frac: best_frac=frac; best=m
         m=best; pool.remove(m); used.append(m)
-        cand=cand[lut[m][((cand % m)**2 - (N % m)) % m]]; transitions.append(int(len(cand)))
+        # 軸mの応答を周期mのビット列として重ねる
+        pat=np.array([lut[m][(((a0+i) % m)**2 - (N % m)) % m] for i in range(m)],dtype=bool)
+        reps=(W+m-1)//m
+        keep=np.tile(pat,reps)[:W]
+        bits &= np.packbits(keep)
+        remaining=int(np.unpackbits(bits)[:W].sum())
+        transitions.append(remaining)
+    cand=np.array([],dtype=np.int64)
+    if remaining==1:
+        cand=np.array([a0+int(np.flatnonzero(np.unpackbits(bits)[:W])[0])],dtype=np.int64)
     return cand,used,transitions
 rows=[]
 for digits,ratio,W in [(18,1.1,3000000),(24,1.01,30000000)]:

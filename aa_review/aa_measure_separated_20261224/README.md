@@ -15,3 +15,29 @@
 ## 出力
 results.json に各軸ごとの残候補数（remaining_transitions）、
 到達軸数、pq=N検証結果、処理時間を記録する。
+
+## Independent Reproduction / 外部独立再現手順
+
+Anyone can reproduce the deterministic output and verify the SHA-256 checksum from a clean environment.
+
+### Environment
+- Python: `3.11`
+- Dependencies: pinned in `requirements.txt` (numpy, sympy)
+- OS: Linux (GitHub Actions `ubuntu-latest`) / Android (Pydroid 3)
+
+### Steps
+```bash
+git clone https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11.git
+cd RSA-2048-Collapse-S11/aa_review/aa_measure_separated_20261224
+pip install -r requirements.txt
+python experiment.py
+sha256sum -c SHA256SUMS.txt
+```
+
+Expected output:
+```
+results.json: OK
+experiment.py: OK
+```
+
+Automated verification on a clean environment runs via GitHub Actions: `.github/workflows/verify.yml`.

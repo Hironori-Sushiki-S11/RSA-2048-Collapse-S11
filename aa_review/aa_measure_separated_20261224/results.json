@@ -45,8 +45,7 @@
       3,
       1
     ],
-    "verified": true,
-    "seconds": 2.5772857666015625
+    "verified": true
   },
   {
     "digits": 18,
@@ -96,8 +95,7 @@
       2,
       1
     ],
-    "verified": true,
-    "seconds": 2.756258249282837
+    "verified": true
   },
   {
     "digits": 18,
@@ -147,8 +145,7 @@
       3,
       1
     ],
-    "verified": true,
-    "seconds": 2.717636823654175
+    "verified": true
   },
   {
     "digits": 18,
@@ -196,8 +193,7 @@
       4,
       1
     ],
-    "verified": true,
-    "seconds": 2.620706796646118
+    "verified": true
   },
   {
     "digits": 18,
@@ -245,8 +241,7 @@
       2,
       1
     ],
-    "verified": true,
-    "seconds": 2.3641653060913086
+    "verified": true
   },
   {
     "digits": 24,
@@ -300,8 +295,7 @@
       3,
       1
     ],
-    "verified": true,
-    "seconds": 6.086475849151611
+    "verified": true
   },
   {
     "digits": 24,
@@ -355,8 +349,7 @@
       7,
       1
     ],
-    "verified": true,
-    "seconds": 6.0458550453186035
+    "verified": true
   },
   {
     "digits": 24,
@@ -410,8 +403,7 @@
       3,
       1
     ],
-    "verified": true,
-    "seconds": 5.712409973144531
+    "verified": true
   },
   {
     "digits": 24,
@@ -467,8 +459,7 @@
       2,
       1
     ],
-    "verified": true,
-    "seconds": 6.654196262359619
+    "verified": true
   },
   {
     "digits": 24,
@@ -524,7 +515,6 @@
       4,
       1
     ],
-    "verified": true,
-    "seconds": 7.255572319030762
+    "verified": true
   }
 ]

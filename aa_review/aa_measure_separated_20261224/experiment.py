@@ -30,6 +30,6 @@ for digits,ratio,W in [(18,1.1,3000000),(24,1.01,30000000)]:
         if len(cand)==1:
             a=int(cand[0]); b=math.isqrt(a*a-N); ok=(a-b)*(a+b)==N
         rows.append({"digits":digits,"ratio":ratio,"window":W,"N":N,"axes":len(used),
-                     "remaining":int(len(cand)),"axis_list":used,"remaining_transitions":transitions,"verified":bool(ok),"seconds":sec})
-        print(rows[-1])
+                     "remaining":int(len(cand)),"axis_list":used,"remaining_transitions":transitions,"verified":bool(ok)})
+        print({**rows[-1],"seconds":sec})
 json.dump(rows,open("results.json","w"),indent=2)

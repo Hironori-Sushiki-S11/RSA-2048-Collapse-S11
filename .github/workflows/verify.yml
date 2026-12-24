@@ -1,0 +1,37 @@
+name: Verify AA Independent Reproduction
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Show environment info
+        run: |
+          python --version
+          uname -a
+
+      - name: Install dependencies
+        working-directory: aa_review/aa_measure_separated_20261224
+        run: pip install -r requirements.txt
+
+      - name: Run reproduction script
+        working-directory: aa_review/aa_measure_separated_20261224
+        run: python experiment.py
+
+      - name: Verify SHA-256 checksums
+        working-directory: aa_review/aa_measure_separated_20261224
+        run: sha256sum -c SHA256SUMS.txt

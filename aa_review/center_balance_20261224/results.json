@@ -1,0 +1,572 @@
+{
+  "seed": 20261224,
+  "budget": 200000,
+  "cases": [
+    {
+      "label": "ratio_1.01",
+      "n_bits": 512,
+      "p_bits": 256,
+      "q_bits": 256,
+      "ratio": 1.01,
+      "delta": 0.004975165426584046,
+      "route_center": [
+        {
+          "width": 0,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 1,
+          "candidates": 1
+        },
+        {
+          "width": 0,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 1,
+          "candidates": 1
+        },
+        {
+          "width": 10,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 6,
+          "candidates": 11
+        },
+        {
+          "width": 10,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 11,
+          "candidates": 11
+        },
+        {
+          "width": 1000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 501,
+          "candidates": 1001
+        },
+        {
+          "width": 1000,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 1001,
+          "candidates": 1001
+        },
+        {
+          "width": 100000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 50001,
+          "candidates": 100001
+        },
+        {
+          "width": 100000,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 100001,
+          "candidates": 100001
+        }
+      ],
+      "route_ratio": [
+        {
+          "p_interval_width": 0,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 1
+        },
+        {
+          "p_interval_width": 10,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 3
+        },
+        {
+          "p_interval_width": 1000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 251
+        },
+        {
+          "p_interval_width": 100000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 25001
+        }
+      ],
+      "info_accounting": {
+        "prior_center_range_bits": 255,
+        "readout_bits_for_budget": {
+          "1": 255.0,
+          "1000": 245.03421571533792,
+          "1000000": 235.06843143067582,
+          "1000000000": 225.10264714601374
+        }
+      }
+    },
+    {
+      "label": "ratio_2",
+      "n_bits": 513,
+      "p_bits": 256,
+      "q_bits": 257,
+      "ratio": 2.0,
+      "delta": 0.34657359027997264,
+      "route_center": [
+        {
+          "width": 0,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 1,
+          "candidates": 1
+        },
+        {
+          "width": 0,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 1,
+          "candidates": 1
+        },
+        {
+          "width": 10,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 6,
+          "candidates": 11
+        },
+        {
+          "width": 10,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 11,
+          "candidates": 11
+        },
+        {
+          "width": 1000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 501,
+          "candidates": 1001
+        },
+        {
+          "width": 1000,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 1001,
+          "candidates": 1001
+        },
+        {
+          "width": 100000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 50001,
+          "candidates": 100001
+        },
+        {
+          "width": 100000,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 100001,
+          "candidates": 100001
+        }
+      ],
+      "route_ratio": [
+        {
+          "p_interval_width": 0,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 1
+        },
+        {
+          "p_interval_width": 10,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 3
+        },
+        {
+          "p_interval_width": 1000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 251
+        },
+        {
+          "p_interval_width": 100000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 25001
+        }
+      ],
+      "info_accounting": {
+        "prior_center_range_bits": 256,
+        "readout_bits_for_budget": {
+          "1": 256.0,
+          "1000": 246.03421571533792,
+          "1000000": 236.06843143067582,
+          "1000000000": 226.10264714601374
+        }
+      }
+    },
+    {
+      "label": "ratio_10",
+      "n_bits": 515,
+      "p_bits": 256,
+      "q_bits": 260,
+      "ratio": 10.0,
+      "delta": 1.151292546497023,
+      "route_center": [
+        {
+          "width": 0,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 1,
+          "candidates": 1
+        },
+        {
+          "width": 0,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 1,
+          "candidates": 1
+        },
+        {
+          "width": 10,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 6,
+          "candidates": 11
+        },
+        {
+          "width": 10,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 11,
+          "candidates": 11
+        },
+        {
+          "width": 1000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 501,
+          "candidates": 1001
+        },
+        {
+          "width": 1000,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 1001,
+          "candidates": 1001
+        },
+        {
+          "width": 100000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 50001,
+          "candidates": 100001
+        },
+        {
+          "width": 100000,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 100001,
+          "candidates": 100001
+        }
+      ],
+      "route_ratio": [
+        {
+          "p_interval_width": 0,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 1
+        },
+        {
+          "p_interval_width": 10,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 3
+        },
+        {
+          "p_interval_width": 1000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 251
+        },
+        {
+          "p_interval_width": 100000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 25001
+        }
+      ],
+      "info_accounting": {
+        "prior_center_range_bits": 259,
+        "readout_bits_for_budget": {
+          "1": 259.0,
+          "1000": 249.03421571533792,
+          "1000000": 239.06843143067582,
+          "1000000000": 229.10264714601374
+        }
+      }
+    },
+    {
+      "label": "rsa2048_scale",
+      "n_bits": 2048,
+      "p_bits": 1024,
+      "q_bits": 1024,
+      "ratio": 1.2071368469415937,
+      "delta": 0.09412565671821133,
+      "route_center": [
+        {
+          "width": 0,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 1,
+          "candidates": 1
+        },
+        {
+          "width": 0,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 1,
+          "candidates": 1
+        },
+        {
+          "width": 10,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 6,
+          "candidates": 11
+        },
+        {
+          "width": 10,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 11,
+          "candidates": 11
+        },
+        {
+          "width": 1000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 501,
+          "candidates": 1001
+        },
+        {
+          "width": 1000,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 1001,
+          "candidates": 1001
+        },
+        {
+          "width": 100000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 50001,
+          "candidates": 100001
+        },
+        {
+          "width": 100000,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 100001,
+          "candidates": 100001
+        }
+      ],
+      "route_ratio": [
+        {
+          "p_interval_width": 0,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 1
+        },
+        {
+          "p_interval_width": 10,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 3
+        },
+        {
+          "p_interval_width": 1000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 251
+        },
+        {
+          "p_interval_width": 100000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 25001
+        }
+      ],
+      "info_accounting": {
+        "prior_center_range_bits": 1023,
+        "readout_bits_for_budget": {
+          "1": 1023.0,
+          "1000": 1013.034215715338,
+          "1000000": 1003.0684314306758,
+          "1000000000": 993.1026471460137
+        }
+      }
+    },
+    {
+      "label": "n4096_scale",
+      "n_bits": 4096,
+      "p_bits": 2048,
+      "q_bits": 2048,
+      "ratio": 1.2157700567356682,
+      "delta": 0.09768883379172949,
+      "route_center": [
+        {
+          "width": 0,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 1,
+          "candidates": 1
+        },
+        {
+          "width": 0,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 1,
+          "candidates": 1
+        },
+        {
+          "width": 10,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 6,
+          "candidates": 11
+        },
+        {
+          "width": 10,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 11,
+          "candidates": 11
+        },
+        {
+          "width": 1000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 501,
+          "candidates": 1001
+        },
+        {
+          "width": 1000,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 1001,
+          "candidates": 1001
+        },
+        {
+          "width": 100000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 50001,
+          "candidates": 100001
+        },
+        {
+          "width": 100000,
+          "contains_true": false,
+          "found": false,
+          "exact": false,
+          "checks": 100001,
+          "candidates": 100001
+        }
+      ],
+      "route_ratio": [
+        {
+          "p_interval_width": 0,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 1
+        },
+        {
+          "p_interval_width": 10,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 3
+        },
+        {
+          "p_interval_width": 1000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 251
+        },
+        {
+          "p_interval_width": 100000,
+          "contains_true": true,
+          "found": true,
+          "exact": true,
+          "checks": 25001
+        }
+      ],
+      "info_accounting": {
+        "prior_center_range_bits": 2047,
+        "readout_bits_for_budget": {
+          "1": 2047.0,
+          "1000": 2037.034215715338,
+          "1000000": 2027.068431430676,
+          "1000000000": 2017.1026471460136
+        }
+      }
+    }
+  ],
+  "wrong_determinations": 0
+}

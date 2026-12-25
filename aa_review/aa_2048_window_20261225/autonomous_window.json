@@ -1,0 +1,32 @@
+[
+  {
+    "trial": 0,
+    "chosen_scale_digits": 60,
+    "survivors": 2,
+    "center_offset_digits": 307
+  },
+  {
+    "trial": 1,
+    "chosen_scale_digits": 100,
+    "survivors": 4,
+    "center_offset_digits": 305
+  },
+  {
+    "trial": 2,
+    "chosen_scale_digits": 290,
+    "survivors": 3,
+    "center_offset_digits": 306
+  },
+  {
+    "trial": 3,
+    "chosen_scale_digits": 80,
+    "survivors": 3,
+    "center_offset_digits": 307
+  },
+  {
+    "trial": 4,
+    "chosen_scale_digits": 30,
+    "survivors": 4,
+    "center_offset_digits": 307
+  }
+]

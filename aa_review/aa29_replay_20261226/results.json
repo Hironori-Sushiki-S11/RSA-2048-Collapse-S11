@@ -1,0 +1,43 @@
+{
+  "result": "PASS",
+  "tiles": 1000,
+  "digits": 10000000000,
+  "wall_seconds": 61.3639604,
+  "totals": {
+    "wrong": 0,
+    "calls": 4550622500,
+    "joint": 1530450471,
+    "single": 20172029,
+    "dock": 1563346,
+    "docklinks": 142295,
+    "dockprop": 176371,
+    "rel": 85050546
+  },
+  "hashes": {
+    "new_source_sha256": "2c8b1d543fef2be21296d902aa615183010d1d7c06d3e2432eeebfa85308a2c7",
+    "new_recovered_sha256": "2c8b1d543fef2be21296d902aa615183010d1d7c06d3e2432eeebfa85308a2c7",
+    "published_source_sha256": "2c8b1d543fef2be21296d902aa615183010d1d7c06d3e2432eeebfa85308a2c7",
+    "published_recovered_sha256": "2c8b1d543fef2be21296d902aa615183010d1d7c06d3e2432eeebfa85308a2c7"
+  },
+  "field_differences": {
+    "experiment": 50,
+    "mode": 0,
+    "parallel": 50,
+    "rep": 0,
+    "tile": 0,
+    "start": 0,
+    "end": 0,
+    "calls": 0,
+    "joint": 0,
+    "single": 0,
+    "dock": 0,
+    "docklinks": 0,
+    "dockprop": 0,
+    "rel": 0,
+    "wrong": 0,
+    "seconds": 1000,
+    "wall": 1000,
+    "source_sha256": 0,
+    "recovered_sha256": 0
+  }
+}

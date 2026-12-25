@@ -93,6 +93,10 @@ AA29 software archive / ソフトウェア公開記録: [10.5281/zenodo.25300434
 
 AA29 reconstructs 1,000 ordered tiles, covering all ten billion decimal positions. [実測結果・再現条件 / Benchmark record and reproduction conditions](docs/AA29_10B_DOCKING_20261217.md).
 
+**2026-12-26 再実行**　公開版のAA29を使い、Sensorへの照会を含む合成十進系列100億桁の復元を再現しました。全1,000区間で不一致0桁、4スレッドで61.364秒。原系列を別実装で生成した照合でも、全区間のハッシュが一致しました。
+
+[再実行報告と生ログ / Replay report and logs](aa_review/aa29_replay_20261226/README.md) · [証跡ZIP](aa_review/aa29_replay_20261226/AA29_replay_20261226.zip)
+
 ## AAの発想と研究の原点 / Origin and research philosophy
 
 **不規則性は、構造の不在を意味するのか。**  

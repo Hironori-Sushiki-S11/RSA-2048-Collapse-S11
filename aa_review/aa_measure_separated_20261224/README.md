@@ -40,4 +40,4 @@ results.json: OK
 experiment.py: OK
 ```
 
-Automated verification via GitHub Actions (`.github/workflows/verify.yml`) is not yet placed: the GitHub App lacks workflows permission.
+Automated verification on a clean environment runs via GitHub Actions: `.github/workflows/verify.yml`.

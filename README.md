@@ -7,6 +7,8 @@ AAは、数論媒質と空間媒質に通底する「包摂主義・全体調律
 
 AA studies how observations and relationships across elements shape a whole, and how that whole guides further observations. The research spans numerical and spatial systems. Integers provide one experimental setting.
 
+**[三障四魔を越えて、AIたちとたどり着いた100億桁](docs/AA29_RESEARCH_JOURNEY_JA.md)**　2026年12月26日、AA29で合成十進系列100億桁を61.364秒で復元し、全桁一致。蘇 博則がAIたちとの衝突と協力を振り返ります。[再実行報告・生ログ](aa_review/aa29_replay_20261226/README.md)
+
 **[統合媒質フレームワーク：数論媒質・空間媒質・元素ルール媒質](docs/UNIFIED_MEDIUM_FRAMEWORK_JA.md)**　3つの媒質観の統合、実証済み領域と未解決領域（C）の境界、先例との位置づけ、アデール定式化。
 
 **[外部追試に参加する / Run an independent trial](aa_review/aa14_external/)**　選んだ記録を伏せて事前登録し、自分の環境で実行後に結果を公開できます。

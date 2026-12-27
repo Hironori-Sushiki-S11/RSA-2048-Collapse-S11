@@ -56,3 +56,22 @@ next connection point.
 
 - experiment.py / results.json — gate measurement
 - experiment_scale.py / results_scale.json / REPORT_SCALE.md — width scaling
+
+## Collision state in Select
+
+AA's role, fixed 2026-12-27: without computing or scanning everything
+first, autonomously select only the next minimal observation from held
+information (address, history, collision), and carry it non-destructively
+to closure, holding certification while undetermined. Obtaining a centre
+window from general N alone is a separate question of a new observable /
+response itself, not a shortfall of this control function.
+
+Collision groups (signature classes of remaining candidates) were held
+and entered Select together with survival proportion, without collapsing
+to one scalar. All closed, centre matched: balanced 60-bit width
+300,000 proportion 14 axes / collision-only 19 / combined 15; skewed
+ratio about 99 width 60,000: 12 / 18 / 12; balanced 2048-bit width
+3,000,000: 18 / 23 / 18. Combined ranking is rewritten by held collision
+state from the second selection, at the proportion axis count.
+Files: experiment_collision.py / results_collision.json /
+REPORT_COLLISION.md.

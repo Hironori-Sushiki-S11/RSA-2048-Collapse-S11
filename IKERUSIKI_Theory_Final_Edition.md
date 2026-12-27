@@ -6,6 +6,8 @@
 
 Hironori Ikeru
 
+> **Terminology.** In this document, “completed framework” and similar wording refer to the formulation described in the historical v1.0 material. They do not certify that every verification or application was executed. [Verification030](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#verification030-status) is recorded as pending. [Application001](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#application001-status) has no documented outcome in the cited sections.
+
 ---
 
 # Abstract
@@ -680,7 +682,7 @@ The repository contains the following principal components.
 - verification001.py
 - ...
 - Verification030 protocol in [IKERUSIKI_COMPUTATIONAL_VERIFICATION.md](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#verification030-status)
-- application002_large_integer.py
+- [Add Application002 Large Integer.py](./Add%20Application002%20Large%20Integer.py)
 - application003_computational_optimization.py
 - application004_benchmark_analysis.py
 

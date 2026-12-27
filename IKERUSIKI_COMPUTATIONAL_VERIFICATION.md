@@ -1,5 +1,11 @@
 # IKERUSIKI Computational Verification
 
+## Verification030 status
+
+**Pending execution** is the status recorded in the second version of this protocol. Both versions are preserved below. The example outputs contain placeholders, and neither version records a final verdict. The status refers to this document only.
+
+[Summary in the Final Edition](IKERUSIKI_Theory_Final_Edition.md)
+
 ## Verification Roadmap
 
 - [ ] 10,000 digits
@@ -4102,12 +4108,6 @@ Verification029 establishes the algorithmic performance profile of Prime Reconst
 The result serves as the bridge between full reconstruction verification and RSA-oriented demonstration in ---
 
 # Verification030 — RSA Demonstration
-
-## Verification030 status
-
-**Pending execution** is the status recorded in the second version of this protocol. Both versions are preserved below. The example outputs contain placeholders, and neither version records a final verdict. The status refers to this document only.
-
-[Summary in the Final Edition](IKERUSIKI_Theory_Final_Edition.md)
 
 ## Objective
 

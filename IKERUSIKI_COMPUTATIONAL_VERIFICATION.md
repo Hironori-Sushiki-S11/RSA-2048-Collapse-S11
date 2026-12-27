@@ -4103,6 +4103,12 @@ The result serves as the bridge between full reconstruction verification and RSA
 
 # Verification030 — RSA Demonstration
 
+## Verification030 status
+
+**Pending execution** is the status recorded in the second version of this protocol. Both versions are preserved below. The example outputs contain placeholders, and neither version records a final verdict. The status refers to this document only.
+
+[Summary in the Final Edition](IKERUSIKI_Theory_Final_Edition.md)
+
 ## Objective
 
 Evaluate whether Prime Reconstruction can be applied to RSA-oriented integer structures.
@@ -4317,7 +4323,7 @@ PASS / FAIL
 
 ## Interpretation
 
-Verification030 is the first RSA-oriented demonstration of Prime Reconstruction.
+Verification030 proposes an evaluation of Prime Reconstruction.
 
 It investigates whether Boundary Coordinate information can constrain the factor structure of RSA-type composite integers.
 
@@ -4344,13 +4350,15 @@ Verification030 is considered successful if one or more of the following are obs
 
 ## Conclusion
 
-Verification030 evaluates the first RSA-oriented application of Prime Reconstruction.
+The outcome of Verification030 is pending in this record.
 
 If successful, it establishes the foundation for future investigations of larger RSA-class integers.
 
 ---
 
-# Verification030 — RSA Demonstration
+# Verification030 — RSA Demonstration (second version)
+
+See [Verification030 status](#verification030-status) for the evidence available in both versions.
 
 ## Objective
 
@@ -4570,7 +4578,7 @@ PASS / FAIL
 
 ## Interpretation
 
-Verification030 is the first RSA-oriented demonstration of Prime Reconstruction.
+Verification030 proposes an evaluation of Prime Reconstruction.
 
 It investigates whether Boundary Coordinate information can constrain the factor structure of RSA-type composite integers.
 
@@ -4603,7 +4611,7 @@ Pending execution.
 
 ## Conclusion
 
-Verification030 evaluates the first RSA-oriented application of Prime Reconstruction.
+The outcome of Verification030 is pending in this record.
 
 If successful, it establishes the foundation for future investigations of larger RSA-class integers.
 
@@ -4683,7 +4691,7 @@ No additional fundamental concepts are introduced beyond this point.
 
 
 
-## Completed Verifications
+## Verification Status
 
 
 
@@ -4701,11 +4709,13 @@ Completed:
 
 - Verification029
 
-- Verification030
+Pending execution:
+
+- [Verification030](#verification030-status)
 
 
 
-These verifications establish the computational framework supporting Prime Reconstruction.
+These entries describe the computational framework supporting Prime Reconstruction.
 
 
 
@@ -4845,7 +4855,7 @@ No additional fundamental concepts are introduced beyond this point.
 
 ---
 
-## Completed Verifications
+## Verification Status
 
 Completed:
 
@@ -4854,9 +4864,12 @@ Completed:
 - Verification027
 - Verification028
 - Verification029
-- Verification030
 
-These verifications establish the computational framework supporting Prime Reconstruction.
+Pending execution:
+
+- [Verification030](#verification030-status)
+
+These entries describe the computational framework supporting Prime Reconstruction.
 
 ---
 
@@ -5039,7 +5052,10 @@ Completed
 - Verification027
 - Verification028
 - Verification029
-- Verification030
+
+Pending execution:
+
+- [Verification030](#verification030-status)
 
 Current objective
 
@@ -5094,7 +5110,7 @@ They do not modify or extend the mathematical foundation established in the Theo
 ---
 # Theory Completion
 
-Verification001–030 establish the complete mathematical framework of IKERUSIKI Theory.
+Verification001–030 describe the mathematical framework of IKERUSIKI Theory. [Verification030](#verification030-status) is listed as pending execution.
 
 From this point onward, no additional mathematical components are introduced.
 
@@ -5700,7 +5716,7 @@ Application004 completed.
 
 # Applications Summary
 
-Verification001–030 establish the complete mathematical framework of IKERUSIKI Theory.
+Verification001–030 describe the mathematical framework of IKERUSIKI Theory. [Verification030](#verification030-status) is listed as pending execution.
 
 The Application series evaluates the completed framework under progressively more practical computational conditions.
 

@@ -1,0 +1,1603 @@
+{
+  "scope": "supplied centre-containing window; p,q construction/scoring only; responses computed, Select collision-driven vs proportion",
+  "results": [
+    {
+      "case": "balanced_60bit",
+      "mode": "proportion",
+      "status": "closed",
+      "n_axes": 14,
+      "centre_matched": true,
+      "seconds": 0.377,
+      "selected_initial_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        13,
+        62,
+        60,
+        87,
+        64,
+        7,
+        79
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "axis": 13,
+          "selected_initial_rank": 0,
+          "remaining": 138461,
+          "collision_groups": 6,
+          "max_collision_group": 23077,
+          "collision_pairs_subsample_before": 199990000.0
+        },
+        {
+          "t": 1,
+          "axis": 29,
+          "selected_initial_rank": 1,
+          "remaining": 66840,
+          "collision_groups": 84,
+          "max_collision_group": 796,
+          "collision_pairs_subsample_before": 33323669.0
+        },
+        {
+          "t": 2,
+          "axis": 31,
+          "selected_initial_rank": 2,
+          "remaining": 32339,
+          "collision_groups": 1260,
+          "max_collision_group": 26,
+          "collision_pairs_subsample_before": 2371004.0
+        },
+        {
+          "t": 3,
+          "axis": 37,
+          "selected_initial_rank": 3,
+          "remaining": 15710,
+          "collision_groups": 15710,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 148913.0
+        },
+        {
+          "t": 4,
+          "axis": 43,
+          "selected_initial_rank": 4,
+          "remaining": 7667,
+          "collision_groups": 7667,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 5,
+          "axis": 89,
+          "selected_initial_rank": 10,
+          "remaining": 3740,
+          "collision_groups": 3740,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 6,
+          "axis": 107,
+          "selected_initial_rank": 11,
+          "remaining": 1804,
+          "collision_groups": 1804,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 7,
+          "axis": 101,
+          "selected_initial_rank": 13,
+          "remaining": 861,
+          "collision_groups": 861,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 8,
+          "axis": 307,
+          "selected_initial_rank": 62,
+          "remaining": 396,
+          "collision_groups": 396,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 9,
+          "axis": 449,
+          "selected_initial_rank": 60,
+          "remaining": 169,
+          "collision_groups": 169,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 10,
+          "axis": 23,
+          "selected_initial_rank": 87,
+          "remaining": 71,
+          "collision_groups": 71,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 11,
+          "axis": 233,
+          "selected_initial_rank": 64,
+          "remaining": 27,
+          "collision_groups": 27,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 12,
+          "axis": 71,
+          "selected_initial_rank": 7,
+          "remaining": 7,
+          "collision_groups": 7,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 13,
+          "axis": 257,
+          "selected_initial_rank": 79,
+          "remaining": 1,
+          "collision_groups": 1,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "balanced_60bit",
+      "mode": "collision",
+      "status": "closed",
+      "n_axes": 19,
+      "centre_matched": true,
+      "seconds": 0.954,
+      "selected_initial_ranks": [
+        0,
+        70,
+        91,
+        93,
+        92,
+        90,
+        89,
+        88,
+        87,
+        86,
+        85,
+        84,
+        83,
+        82,
+        81,
+        80,
+        79,
+        78,
+        77
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "axis": 499,
+          "selected_initial_rank": 0,
+          "remaining": 150308,
+          "collision_groups": 250,
+          "max_collision_group": 602,
+          "collision_pairs_subsample_before": 199990000.0
+        },
+        {
+          "t": 1,
+          "axis": 97,
+          "selected_initial_rank": 70,
+          "remaining": 75924,
+          "collision_groups": 12250,
+          "max_collision_group": 7,
+          "collision_pairs_subsample_before": 790095.0
+        },
+        {
+          "t": 2,
+          "axis": 7,
+          "selected_initial_rank": 91,
+          "remaining": 43402,
+          "collision_groups": 43402,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 9427.0
+        },
+        {
+          "t": 3,
+          "axis": 3,
+          "selected_initial_rank": 93,
+          "remaining": 28940,
+          "collision_groups": 28940,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 4,
+          "axis": 5,
+          "selected_initial_rank": 92,
+          "remaining": 17380,
+          "collision_groups": 17380,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 5,
+          "axis": 11,
+          "selected_initial_rank": 90,
+          "remaining": 9440,
+          "collision_groups": 9440,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 6,
+          "axis": 13,
+          "selected_initial_rank": 89,
+          "remaining": 4397,
+          "collision_groups": 4397,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 7,
+          "axis": 17,
+          "selected_initial_rank": 88,
+          "remaining": 2306,
+          "collision_groups": 2306,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 8,
+          "axis": 19,
+          "selected_initial_rank": 87,
+          "remaining": 1204,
+          "collision_groups": 1204,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 9,
+          "axis": 23,
+          "selected_initial_rank": 86,
+          "remaining": 646,
+          "collision_groups": 646,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 10,
+          "axis": 29,
+          "selected_initial_rank": 85,
+          "remaining": 319,
+          "collision_groups": 319,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 11,
+          "axis": 31,
+          "selected_initial_rank": 84,
+          "remaining": 140,
+          "collision_groups": 140,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 12,
+          "axis": 37,
+          "selected_initial_rank": 83,
+          "remaining": 55,
+          "collision_groups": 55,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 13,
+          "axis": 41,
+          "selected_initial_rank": 82,
+          "remaining": 25,
+          "collision_groups": 25,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 14,
+          "axis": 43,
+          "selected_initial_rank": 81,
+          "remaining": 10,
+          "collision_groups": 10,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 15,
+          "axis": 47,
+          "selected_initial_rank": 80,
+          "remaining": 4,
+          "collision_groups": 4,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 16,
+          "axis": 53,
+          "selected_initial_rank": 79,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 17,
+          "axis": 59,
+          "selected_initial_rank": 78,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 18,
+          "axis": 61,
+          "selected_initial_rank": 77,
+          "remaining": 1,
+          "collision_groups": 1,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "balanced_60bit",
+      "mode": "combined",
+      "status": "closed",
+      "n_axes": 15,
+      "centre_matched": true,
+      "seconds": 0.875,
+      "selected_initial_ranks": [
+        0,
+        27,
+        40,
+        29,
+        11,
+        24,
+        2,
+        53,
+        63,
+        26,
+        37,
+        85,
+        17,
+        10,
+        92
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "axis": 139,
+          "selected_initial_rank": 0,
+          "remaining": 148924,
+          "collision_groups": 69,
+          "max_collision_group": 2159,
+          "collision_pairs_subsample_before": 199990000.0
+        },
+        {
+          "t": 1,
+          "axis": 13,
+          "selected_initial_rank": 27,
+          "remaining": 68735,
+          "collision_groups": 414,
+          "max_collision_group": 167,
+          "collision_pairs_subsample_before": 2888591.0
+        },
+        {
+          "t": 2,
+          "axis": 37,
+          "selected_initial_rank": 40,
+          "remaining": 33432,
+          "collision_groups": 7452,
+          "max_collision_group": 5,
+          "collision_pairs_subsample_before": 473163.0
+        },
+        {
+          "t": 3,
+          "axis": 31,
+          "selected_initial_rank": 29,
+          "remaining": 16164,
+          "collision_groups": 16164,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 25980.0
+        },
+        {
+          "t": 4,
+          "axis": 29,
+          "selected_initial_rank": 11,
+          "remaining": 7762,
+          "collision_groups": 7762,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 5,
+          "axis": 59,
+          "selected_initial_rank": 24,
+          "remaining": 3772,
+          "collision_groups": 3772,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 6,
+          "axis": 241,
+          "selected_initial_rank": 2,
+          "remaining": 1814,
+          "collision_groups": 1814,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 7,
+          "axis": 463,
+          "selected_initial_rank": 53,
+          "remaining": 869,
+          "collision_groups": 869,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 8,
+          "axis": 263,
+          "selected_initial_rank": 63,
+          "remaining": 403,
+          "collision_groups": 403,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 9,
+          "axis": 359,
+          "selected_initial_rank": 26,
+          "remaining": 181,
+          "collision_groups": 181,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 10,
+          "axis": 101,
+          "selected_initial_rank": 37,
+          "remaining": 77,
+          "collision_groups": 77,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 11,
+          "axis": 53,
+          "selected_initial_rank": 85,
+          "remaining": 31,
+          "collision_groups": 31,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 12,
+          "axis": 47,
+          "selected_initial_rank": 17,
+          "remaining": 11,
+          "collision_groups": 11,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 13,
+          "axis": 281,
+          "selected_initial_rank": 10,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 14,
+          "axis": 5,
+          "selected_initial_rank": 92,
+          "remaining": 1,
+          "collision_groups": 1,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "skewed_ratio99",
+      "mode": "proportion",
+      "status": "closed",
+      "n_axes": 12,
+      "centre_matched": true,
+      "seconds": 0.186,
+      "selected_initial_ranks": [
+        0,
+        47,
+        1,
+        2,
+        36,
+        66,
+        6,
+        75,
+        22,
+        69,
+        19,
+        91
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "axis": 5,
+          "selected_initial_rank": 0,
+          "remaining": 24000,
+          "collision_groups": 2,
+          "max_collision_group": 12000,
+          "collision_pairs_subsample_before": 199990000.0
+        },
+        {
+          "t": 1,
+          "axis": 3,
+          "selected_initial_rank": 47,
+          "remaining": 8000,
+          "collision_groups": 2,
+          "max_collision_group": 4000,
+          "collision_pairs_subsample_before": 103986001.0
+        },
+        {
+          "t": 2,
+          "axis": 13,
+          "selected_initial_rank": 1,
+          "remaining": 3693,
+          "collision_groups": 12,
+          "max_collision_group": 308,
+          "collision_pairs_subsample_before": 15996000.0
+        },
+        {
+          "t": 3,
+          "axis": 19,
+          "selected_initial_rank": 2,
+          "remaining": 1750,
+          "collision_groups": 108,
+          "max_collision_group": 17,
+          "collision_pairs_subsample_before": 566415.0
+        },
+        {
+          "t": 4,
+          "axis": 421,
+          "selected_initial_rank": 36,
+          "remaining": 839,
+          "collision_groups": 839,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 13312.0
+        },
+        {
+          "t": 5,
+          "axis": 349,
+          "selected_initial_rank": 66,
+          "remaining": 393,
+          "collision_groups": 393,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 6,
+          "axis": 59,
+          "selected_initial_rank": 6,
+          "remaining": 173,
+          "collision_groups": 173,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 7,
+          "axis": 173,
+          "selected_initial_rank": 75,
+          "remaining": 71,
+          "collision_groups": 71,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 8,
+          "axis": 193,
+          "selected_initial_rank": 22,
+          "remaining": 25,
+          "collision_groups": 25,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 9,
+          "axis": 271,
+          "selected_initial_rank": 69,
+          "remaining": 8,
+          "collision_groups": 8,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 10,
+          "axis": 163,
+          "selected_initial_rank": 19,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 11,
+          "axis": 17,
+          "selected_initial_rank": 91,
+          "remaining": 1,
+          "collision_groups": 1,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "skewed_ratio99",
+      "mode": "collision",
+      "status": "closed",
+      "n_axes": 18,
+      "centre_matched": true,
+      "seconds": 0.543,
+      "selected_initial_ranks": [
+        0,
+        64,
+        93,
+        91,
+        92,
+        90,
+        89,
+        88,
+        87,
+        86,
+        85,
+        84,
+        83,
+        82,
+        81,
+        80,
+        79,
+        78
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "axis": 499,
+          "selected_initial_rank": 0,
+          "remaining": 29940,
+          "collision_groups": 249,
+          "max_collision_group": 121,
+          "collision_pairs_subsample_before": 199990000.0
+        },
+        {
+          "t": 1,
+          "axis": 127,
+          "selected_initial_rank": 64,
+          "remaining": 14880,
+          "collision_groups": 14880,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 793285.0
+        },
+        {
+          "t": 2,
+          "axis": 3,
+          "selected_initial_rank": 93,
+          "remaining": 4952,
+          "collision_groups": 4952,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 3,
+          "axis": 5,
+          "selected_initial_rank": 91,
+          "remaining": 1982,
+          "collision_groups": 1982,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 4,
+          "axis": 7,
+          "selected_initial_rank": 92,
+          "remaining": 1131,
+          "collision_groups": 1131,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 5,
+          "axis": 11,
+          "selected_initial_rank": 90,
+          "remaining": 621,
+          "collision_groups": 621,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 6,
+          "axis": 13,
+          "selected_initial_rank": 89,
+          "remaining": 288,
+          "collision_groups": 288,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 7,
+          "axis": 17,
+          "selected_initial_rank": 88,
+          "remaining": 148,
+          "collision_groups": 148,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 8,
+          "axis": 19,
+          "selected_initial_rank": 87,
+          "remaining": 62,
+          "collision_groups": 62,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 9,
+          "axis": 23,
+          "selected_initial_rank": 86,
+          "remaining": 32,
+          "collision_groups": 32,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 10,
+          "axis": 29,
+          "selected_initial_rank": 85,
+          "remaining": 16,
+          "collision_groups": 16,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 11,
+          "axis": 31,
+          "selected_initial_rank": 84,
+          "remaining": 9,
+          "collision_groups": 9,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 12,
+          "axis": 37,
+          "selected_initial_rank": 83,
+          "remaining": 6,
+          "collision_groups": 6,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 13,
+          "axis": 41,
+          "selected_initial_rank": 82,
+          "remaining": 4,
+          "collision_groups": 4,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 14,
+          "axis": 43,
+          "selected_initial_rank": 81,
+          "remaining": 3,
+          "collision_groups": 3,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 15,
+          "axis": 47,
+          "selected_initial_rank": 80,
+          "remaining": 3,
+          "collision_groups": 3,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 16,
+          "axis": 53,
+          "selected_initial_rank": 79,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 17,
+          "axis": 59,
+          "selected_initial_rank": 78,
+          "remaining": 1,
+          "collision_groups": 1,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "skewed_ratio99",
+      "mode": "combined",
+      "status": "closed",
+      "n_axes": 12,
+      "centre_matched": true,
+      "seconds": 0.488,
+      "selected_initial_ranks": [
+        0,
+        93,
+        34,
+        10,
+        19,
+        26,
+        74,
+        50,
+        86,
+        80,
+        92,
+        91
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "axis": 461,
+          "selected_initial_rank": 0,
+          "remaining": 29936,
+          "collision_groups": 230,
+          "max_collision_group": 131,
+          "collision_pairs_subsample_before": 199990000.0
+        },
+        {
+          "t": 1,
+          "axis": 3,
+          "selected_initial_rank": 93,
+          "remaining": 9981,
+          "collision_groups": 230,
+          "max_collision_group": 44,
+          "collision_pairs_subsample_before": 859766.0
+        },
+        {
+          "t": 2,
+          "axis": 5,
+          "selected_initial_rank": 34,
+          "remaining": 3993,
+          "collision_groups": 460,
+          "max_collision_group": 9,
+          "collision_pairs_subsample_before": 211603.0
+        },
+        {
+          "t": 3,
+          "axis": 13,
+          "selected_initial_rank": 10,
+          "remaining": 1860,
+          "collision_groups": 1860,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 15384.0
+        },
+        {
+          "t": 4,
+          "axis": 59,
+          "selected_initial_rank": 19,
+          "remaining": 883,
+          "collision_groups": 883,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 5,
+          "axis": 19,
+          "selected_initial_rank": 26,
+          "remaining": 411,
+          "collision_groups": 411,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 6,
+          "axis": 173,
+          "selected_initial_rank": 74,
+          "remaining": 182,
+          "collision_groups": 182,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 7,
+          "axis": 457,
+          "selected_initial_rank": 50,
+          "remaining": 78,
+          "collision_groups": 78,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 8,
+          "axis": 37,
+          "selected_initial_rank": 86,
+          "remaining": 31,
+          "collision_groups": 31,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 9,
+          "axis": 101,
+          "selected_initial_rank": 80,
+          "remaining": 9,
+          "collision_groups": 9,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 10,
+          "axis": 7,
+          "selected_initial_rank": 92,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 11,
+          "axis": 11,
+          "selected_initial_rank": 91,
+          "remaining": 1,
+          "collision_groups": 1,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "balanced_2048bit",
+      "mode": "proportion",
+      "status": "closed",
+      "n_axes": 18,
+      "centre_matched": true,
+      "seconds": 0.8,
+      "selected_initial_ranks": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        21,
+        44,
+        33,
+        32,
+        11,
+        56,
+        75,
+        70,
+        12,
+        30,
+        78,
+        16,
+        93
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "axis": 7,
+          "selected_initial_rank": 0,
+          "remaining": 1285714,
+          "collision_groups": 3,
+          "max_collision_group": 428572,
+          "collision_pairs_subsample_before": 199990000.0
+        },
+        {
+          "t": 1,
+          "axis": 13,
+          "selected_initial_rank": 2,
+          "remaining": 593406,
+          "collision_groups": 18,
+          "max_collision_group": 32967,
+          "collision_pairs_subsample_before": 66656668.0
+        },
+        {
+          "t": 2,
+          "axis": 17,
+          "selected_initial_rank": 3,
+          "remaining": 279248,
+          "collision_groups": 144,
+          "max_collision_group": 1940,
+          "collision_pairs_subsample_before": 11101118.0
+        },
+        {
+          "t": 3,
+          "axis": 23,
+          "selected_initial_rank": 4,
+          "remaining": 133531,
+          "collision_groups": 1584,
+          "max_collision_group": 85,
+          "collision_pairs_subsample_before": 1379055.0
+        },
+        {
+          "t": 4,
+          "axis": 31,
+          "selected_initial_rank": 5,
+          "remaining": 64661,
+          "collision_groups": 23760,
+          "max_collision_group": 3,
+          "collision_pairs_subsample_before": 117193.0
+        },
+        {
+          "t": 5,
+          "axis": 193,
+          "selected_initial_rank": 21,
+          "remaining": 32117,
+          "collision_groups": 32117,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 6269.0
+        },
+        {
+          "t": 6,
+          "axis": 163,
+          "selected_initial_rank": 44,
+          "remaining": 15821,
+          "collision_groups": 15821,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 7,
+          "axis": 257,
+          "selected_initial_rank": 33,
+          "remaining": 7728,
+          "collision_groups": 7728,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 8,
+          "axis": 421,
+          "selected_initial_rank": 32,
+          "remaining": 3735,
+          "collision_groups": 3735,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 9,
+          "axis": 97,
+          "selected_initial_rank": 11,
+          "remaining": 1810,
+          "collision_groups": 1810,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 10,
+          "axis": 401,
+          "selected_initial_rank": 56,
+          "remaining": 845,
+          "collision_groups": 845,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 11,
+          "axis": 107,
+          "selected_initial_rank": 75,
+          "remaining": 399,
+          "collision_groups": 399,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 12,
+          "axis": 223,
+          "selected_initial_rank": 70,
+          "remaining": 180,
+          "collision_groups": 180,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 13,
+          "axis": 127,
+          "selected_initial_rank": 12,
+          "remaining": 74,
+          "collision_groups": 74,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 14,
+          "axis": 251,
+          "selected_initial_rank": 30,
+          "remaining": 29,
+          "collision_groups": 29,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 15,
+          "axis": 79,
+          "selected_initial_rank": 78,
+          "remaining": 10,
+          "collision_groups": 10,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 16,
+          "axis": 181,
+          "selected_initial_rank": 16,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 17,
+          "axis": 3,
+          "selected_initial_rank": 93,
+          "remaining": 1,
+          "collision_groups": 1,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "balanced_2048bit",
+      "mode": "collision",
+      "status": "closed",
+      "n_axes": 23,
+      "centre_matched": true,
+      "seconds": 1.675,
+      "selected_initial_ranks": [
+        0,
+        70,
+        91,
+        93,
+        92,
+        90,
+        89,
+        87,
+        88,
+        86,
+        85,
+        84,
+        83,
+        82,
+        81,
+        80,
+        79,
+        78,
+        77,
+        76,
+        75,
+        74,
+        73
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "axis": 499,
+          "selected_initial_rank": 0,
+          "remaining": 1496991,
+          "collision_groups": 249,
+          "max_collision_group": 6013,
+          "collision_pairs_subsample_before": 199990000.0
+        },
+        {
+          "t": 1,
+          "axis": 97,
+          "selected_initial_rank": 70,
+          "remaining": 740777,
+          "collision_groups": 11952,
+          "max_collision_group": 62,
+          "collision_pairs_subsample_before": 794002.0
+        },
+        {
+          "t": 2,
+          "axis": 7,
+          "selected_initial_rank": 91,
+          "remaining": 317462,
+          "collision_groups": 35856,
+          "max_collision_group": 9,
+          "collision_pairs_subsample_before": 8990.0
+        },
+        {
+          "t": 3,
+          "axis": 3,
+          "selected_initial_rank": 93,
+          "remaining": 211644,
+          "collision_groups": 71712,
+          "max_collision_group": 3,
+          "collision_pairs_subsample_before": 1663.0
+        },
+        {
+          "t": 4,
+          "axis": 5,
+          "selected_initial_rank": 92,
+          "remaining": 126960,
+          "collision_groups": 126960,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 5,
+          "axis": 11,
+          "selected_initial_rank": 90,
+          "remaining": 69243,
+          "collision_groups": 69243,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 6,
+          "axis": 13,
+          "selected_initial_rank": 89,
+          "remaining": 31916,
+          "collision_groups": 31916,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 7,
+          "axis": 17,
+          "selected_initial_rank": 87,
+          "remaining": 14933,
+          "collision_groups": 14933,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 8,
+          "axis": 19,
+          "selected_initial_rank": 88,
+          "remaining": 7852,
+          "collision_groups": 7852,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 9,
+          "axis": 23,
+          "selected_initial_rank": 86,
+          "remaining": 3739,
+          "collision_groups": 3739,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 10,
+          "axis": 29,
+          "selected_initial_rank": 85,
+          "remaining": 1891,
+          "collision_groups": 1891,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 11,
+          "axis": 31,
+          "selected_initial_rank": 84,
+          "remaining": 925,
+          "collision_groups": 925,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 12,
+          "axis": 37,
+          "selected_initial_rank": 83,
+          "remaining": 473,
+          "collision_groups": 473,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 13,
+          "axis": 41,
+          "selected_initial_rank": 82,
+          "remaining": 237,
+          "collision_groups": 237,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 14,
+          "axis": 43,
+          "selected_initial_rank": 81,
+          "remaining": 116,
+          "collision_groups": 116,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 15,
+          "axis": 47,
+          "selected_initial_rank": 80,
+          "remaining": 64,
+          "collision_groups": 64,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 16,
+          "axis": 53,
+          "selected_initial_rank": 79,
+          "remaining": 31,
+          "collision_groups": 31,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 17,
+          "axis": 59,
+          "selected_initial_rank": 78,
+          "remaining": 10,
+          "collision_groups": 10,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 18,
+          "axis": 61,
+          "selected_initial_rank": 77,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 19,
+          "axis": 67,
+          "selected_initial_rank": 76,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 20,
+          "axis": 71,
+          "selected_initial_rank": 75,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 21,
+          "axis": 73,
+          "selected_initial_rank": 74,
+          "remaining": 2,
+          "collision_groups": 2,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 22,
+          "axis": 79,
+          "selected_initial_rank": 73,
+          "remaining": 1,
+          "collision_groups": 1,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "balanced_2048bit",
+      "mode": "combined",
+      "status": "closed",
+      "n_axes": 18,
+      "centre_matched": true,
+      "seconds": 1.627,
+      "selected_initial_ranks": [
+        0,
+        32,
+        28,
+        13,
+        14,
+        26,
+        36,
+        17,
+        57,
+        51,
+        10,
+        58,
+        3,
+        47,
+        73,
+        29,
+        6,
+        76
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "axis": 263,
+          "selected_initial_rank": 0,
+          "remaining": 1505709,
+          "collision_groups": 132,
+          "max_collision_group": 11407,
+          "collision_pairs_subsample_before": 199990000.0
+        },
+        {
+          "t": 1,
+          "axis": 7,
+          "selected_initial_rank": 32,
+          "remaining": 645302,
+          "collision_groups": 396,
+          "max_collision_group": 1630,
+          "collision_pairs_subsample_before": 1505197.0
+        },
+        {
+          "t": 2,
+          "axis": 13,
+          "selected_initial_rank": 28,
+          "remaining": 297824,
+          "collision_groups": 2376,
+          "max_collision_group": 126,
+          "collision_pairs_subsample_before": 1471342.0
+        },
+        {
+          "t": 3,
+          "axis": 17,
+          "selected_initial_rank": 13,
+          "remaining": 140174,
+          "collision_groups": 19008,
+          "max_collision_group": 8,
+          "collision_pairs_subsample_before": 80615.0
+        },
+        {
+          "t": 4,
+          "axis": 31,
+          "selected_initial_rank": 14,
+          "remaining": 67821,
+          "collision_groups": 67821,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 12898.0
+        },
+        {
+          "t": 5,
+          "axis": 23,
+          "selected_initial_rank": 26,
+          "remaining": 32666,
+          "collision_groups": 32666,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 6,
+          "axis": 157,
+          "selected_initial_rank": 36,
+          "remaining": 16036,
+          "collision_groups": 16036,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 7,
+          "axis": 89,
+          "selected_initial_rank": 17,
+          "remaining": 7856,
+          "collision_groups": 7856,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 8,
+          "axis": 367,
+          "selected_initial_rank": 57,
+          "remaining": 3826,
+          "collision_groups": 3826,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 9,
+          "axis": 491,
+          "selected_initial_rank": 51,
+          "remaining": 1860,
+          "collision_groups": 1860,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 10,
+          "axis": 421,
+          "selected_initial_rank": 10,
+          "remaining": 887,
+          "collision_groups": 887,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 11,
+          "axis": 479,
+          "selected_initial_rank": 58,
+          "remaining": 412,
+          "collision_groups": 412,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 12,
+          "axis": 499,
+          "selected_initial_rank": 3,
+          "remaining": 185,
+          "collision_groups": 185,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 13,
+          "axis": 439,
+          "selected_initial_rank": 47,
+          "remaining": 83,
+          "collision_groups": 83,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 14,
+          "axis": 137,
+          "selected_initial_rank": 73,
+          "remaining": 34,
+          "collision_groups": 34,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 15,
+          "axis": 307,
+          "selected_initial_rank": 29,
+          "remaining": 13,
+          "collision_groups": 13,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 16,
+          "axis": 229,
+          "selected_initial_rank": 6,
+          "remaining": 4,
+          "collision_groups": 4,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        },
+        {
+          "t": 17,
+          "axis": 109,
+          "selected_initial_rank": 76,
+          "remaining": 1,
+          "collision_groups": 1,
+          "max_collision_group": 1,
+          "collision_pairs_subsample_before": 0.0
+        }
+      ]
+    }
+  ]
+}

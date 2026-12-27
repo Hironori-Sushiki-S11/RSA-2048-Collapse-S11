@@ -14,7 +14,7 @@ IKERUSIKI Theory proposes a structural framework for representing integers throu
 
 Verification001–030 describe the mathematical framework. [Verification030](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#verification030-status) is marked pending execution. The four applications are reported separately.
 
-Application001 demonstrated structural reconstruction on RSA2048.
+Application001 describes a proposed RSA2048 study. Section 5.1 provides no documented outcome.
 
 Application002 extended the framework to large integers up to 4096 bits.
 
@@ -61,7 +61,7 @@ Traditional computational number theory primarily represents integers by their n
 
 The verification documents introduce Boundary Distance, Boundary Coordinates, Candidate Reconstruction, and the Core Mathematical Equation.
 
-Following completion of the theoretical framework, four computational applications were conducted. Application001 demonstrated structural reconstruction for RSA2048. Application002 extended the framework to integers up to 4096 bits. Application003 evaluated computational optimization without modifying the mathematical framework. Application004 compared the baseline and optimized implementations through benchmark analysis.
+Section 5 separates the Application001 proposal from the reports for Applications002–004.
 
 The purpose of this paper is to present the completed mathematical framework, summarize its computational verification, and provide a reproducible structural representation of integers based on Boundary Coordinates.
 
@@ -255,19 +255,19 @@ These components form the theoretical basis for the computational applications p
 
 # 5. Applications
 
-## 5.1 Application001: RSA2048 Structural Demonstration
+## 5.1 Application001: Proposed RSA2048 study
 
 ### Objective
 
-Application001 evaluates the completed mathematical framework on RSA2048-oriented composite integers.
+Application001 proposes an evaluation of the framework on RSA2048-oriented composite integers.
 
 The objective is not to factor RSA2048 through a new cryptographic algorithm, but to demonstrate that Boundary Coordinates preserve sufficient structural information for candidate reconstruction.
 
 ---
 
-### Experimental Configuration
+### Proposed configuration
 
-The experiment uses the mathematical framework described in this document.
+The following description records the proposed procedure.
 
 The computational procedure consists of
 
@@ -281,23 +281,9 @@ No mathematical definitions were altered during the application stage.
 
 ---
 
-### Structural Reconstruction
+### Evidence status
 
-Boundary Coordinates generated from RSA-oriented integers were transformed into finite candidate reconstruction sets.
-
-The reconstruction process confirmed that structural constraints derived from multiple radix systems significantly reduced the candidate space while preserving reconstruction consistency.
-
-The experiment therefore demonstrated that the proposed mathematical framework remains applicable to practical large composite integers.
-
----
-
-### Experimental Results
-
-Application001 confirmed that the completed IKERUSIKI mathematical framework successfully reconstructs structural candidates for RSA-oriented integers.
-
-The experiment serves as the first computational validation beyond the theoretical verification stages.
-
-Rather than extending the theory, Application001 demonstrates the applicability of the completed framework.
+The [verification document](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#application001-status) lists Application001 as planned in its comparison table. This section supplies no run-specific input, candidate count, output, implementation reference or execution log. The outcome remains undocumented here.
 
 ---
 
@@ -330,6 +316,8 @@ The application uses the same mathematical framework described above.
 
 ---
 **Table 1. Experimental Results for Large Integer Demonstration**
+
+> **Source note.** Table 1 and the baseline columns in the Application003 comparison differ from the [README record](README.md#differences-between-records). The original numbers are preserved. No common run identifier has been established.
 
 | Integer Size | Candidate Count | Reduction Ratio | Reconstruction | Peak Memory | Execution Time |
 |--------------|----------------:|----------------:|:--------------:|------------:|---------------:|
@@ -473,7 +461,7 @@ This separation between mathematical structure and implementation strategy repre
 
 Application004 completes the computational evaluation of IKERUSIKI Theory.
 
-Together, Applications001–4 demonstrate the applicability, scalability, optimization, and reproducibility of the completed mathematical framework.
+Applications002–004 report measurements and comparisons. Application001 remains a proposal in this account.
 
 ---
 # 6. Discussion
@@ -496,7 +484,7 @@ Unlike conventional computational number theory, which primarily analyzes numeri
 
 
 
-Verification001–030 describe the mathematical framework. Applications001–004 report separate evaluations of its computational applicability.
+Verification001–030 describe the mathematical framework. Applications002–004 report separate evaluations.
 
 
 
@@ -574,7 +562,7 @@ This paper presented IKERUSIKI Theory as a structural mathematical framework for
 
 Verification001–030 document the development of Boundary Distance, Boundary Coordinates, Candidate Reconstruction, and the Core Mathematical Equation. Verification030 is listed as pending execution.
 
-Application001 demonstrated that the completed framework reconstructs structural candidates for RSA-oriented composite integers without modifying the mathematical formulation.
+Application001 describes a proposed study. Its outcome remains undocumented in the cited records.
 
 Application002 extended the computational evaluation to randomly generated integers from 512 bits to 4096 bits, demonstrating that the framework scales to substantially larger integer sizes while preserving structural consistency.
 
@@ -584,9 +572,9 @@ Application004 benchmarked the baseline and optimized implementations, confirmin
 
 The verification documents and application reports describe a common mathematical structure across implementation strategies.
 
-These results indicate that Boundary Coordinates provide a reproducible structural representation of integers suitable for computational reconstruction across multiple computational settings.
+The tables preserve the reported observations. The discrepancies identified in the README remain unresolved.
 
-The completed framework therefore provides a reproducible mathematical foundation for future computational investigations based on Boundary Coordinates, including larger computational experiments, independent verification, and further mathematical applications.
+
 ## References
 
 [1] R. Crandall and C. Pomerance,
@@ -665,7 +653,7 @@ RSA-oriented Structural Reconstruction (protocol, pending execution in the verif
 ## Applications Summary
 
 Application001:
-RSA2048 Structural Demonstration.
+Proposed RSA2048 study (outcome undocumented).
 
 Application002:
 Large Integer Demonstration (512–4096 bits).
@@ -700,8 +688,8 @@ The repository contains the following principal components.
 
 # Reproducibility
 
-All computational experiments reported in this paper were performed using the public implementation contained in the IKERUSIKI Theory GitHub repository.
+The repository contains descriptions of procedures and reported measurements. Verification030 is marked pending execution. Section 5.1 provides no run record for Application001.
 
-The mathematical framework remained unchanged throughout Verification001–030 and Applications001–004.
+The [README comparison](README.md#differences-between-records) identifies conflicting baseline values in Applications002–003.
 
-All reported computational results were obtained using the same mathematical definitions presented in this paper, ensuring complete reproducibility of the structural framework.
+These documents do not establish that every experiment used a public implementation or that every result has been independently reproduced.

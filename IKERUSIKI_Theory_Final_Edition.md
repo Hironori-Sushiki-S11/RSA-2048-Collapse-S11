@@ -12,7 +12,7 @@ Hironori Ikeru
 
 IKERUSIKI Theory proposes a structural framework for representing integers through Boundary Coordinates rather than exhaustive numerical enumeration.
 
-The mathematical framework was established through Verification001–030 and subsequently evaluated through four computational applications.
+Verification001–030 describe the mathematical framework. [Verification030](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#verification030-status) is marked pending execution. The four applications are reported separately.
 
 Application001 demonstrated structural reconstruction on RSA2048.
 
@@ -59,7 +59,7 @@ These results indicate that the proposed framework can reconstruct structural ca
 
 Traditional computational number theory primarily represents integers by their numerical values. IKERUSIKI Theory instead represents integers through structural information derived from Boundary Coordinates.
 
-The mathematical framework was established through Verification001–030. These verification stages introduced Boundary Distance, Boundary Coordinates, Candidate Reconstruction, and the Core Mathematical Equation.
+The verification documents introduce Boundary Distance, Boundary Coordinates, Candidate Reconstruction, and the Core Mathematical Equation.
 
 Following completion of the theoretical framework, four computational applications were conducted. Application001 demonstrated structural reconstruction for RSA2048. Application002 extended the framework to integers up to 4096 bits. Application003 evaluated computational optimization without modifying the mathematical framework. Application004 compared the baseline and optimized implementations through benchmark analysis.
 
@@ -228,21 +228,19 @@ This stage introduced the computational reconstruction procedure used throughout
 
 ---
 
-## 4.5 Phase IV — Uniqueness Verification
-
-Verification029–030 evaluated structural uniqueness and practical reconstruction.
+## 4.5 Phase IV — Benchmark Methodology and Proposed Evaluation
 
 Verification029 introduced benchmark methodology for evaluating computational performance.
 
-Verification030 demonstrated structural reconstruction for RSA-oriented composite integers using the completed mathematical framework.
+Verification030 describes a proposed evaluation. The [verification record](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#verification030-status) lists its status as **Pending execution**.
 
-The reconstruction process verified that Boundary Coordinates preserved sufficient structural information for candidate recovery without altering the mathematical formulation.
+The examples contain blank result fields and an unselected PASS / FAIL entry. They provide no recorded outcome for Verification030.
 
 ---
 
 ## 4.6 Summary
 
-Verification001–030 collectively established the complete mathematical framework of IKERUSIKI Theory.
+Verification001–030 describe the mathematical framework of IKERUSIKI Theory. The series includes the pending Verification030 protocol.
 
 The resulting framework consists of:
 
@@ -269,7 +267,7 @@ The objective is not to factor RSA2048 through a new cryptographic algorithm, bu
 
 ### Experimental Configuration
 
-The experiment applies the mathematical framework established through Verification001–030 without modification.
+The experiment uses the mathematical framework described in this document.
 
 The computational procedure consists of
 
@@ -328,7 +326,7 @@ For each integer, the following quantities were measured.
 - Peak Memory Usage
 - Execution Time
 
-The mathematical framework remained identical to the framework established through Verification001–030.
+The application uses the same mathematical framework described above.
 
 ---
 **Table 1. Experimental Results for Large Integer Demonstration**
@@ -498,7 +496,7 @@ Unlike conventional computational number theory, which primarily analyzes numeri
 
 
 
-Verification001–030 established the mathematical framework, while Applications001–004 evaluated its computational applicability without modifying any mathematical definitions.
+Verification001–030 describe the mathematical framework. Applications001–004 report separate evaluations of its computational applicability.
 
 
 
@@ -574,7 +572,7 @@ Future work includes
 
 This paper presented IKERUSIKI Theory as a structural mathematical framework for representing integers through Boundary Coordinates.
 
-The mathematical framework was established through Verification001–030, during which Boundary Distance, Boundary Coordinates, Candidate Reconstruction, and the Core Mathematical Equation were progressively constructed and computationally verified.
+Verification001–030 document the development of Boundary Distance, Boundary Coordinates, Candidate Reconstruction, and the Core Mathematical Equation. Verification030 is listed as pending execution.
 
 Application001 demonstrated that the completed framework reconstructs structural candidates for RSA-oriented composite integers without modifying the mathematical formulation.
 
@@ -584,7 +582,7 @@ Application003 showed that implementation-level optimization improves computatio
 
 Application004 benchmarked the baseline and optimized implementations, confirming that computational improvements can be achieved without altering reconstruction consistency, reduction ratios, or the underlying mathematical formulation.
 
-Collectively, Verification001–030 and Applications001–004 establish a unified computational framework in which mathematical structure remains invariant while implementation strategy can evolve independently.
+The verification documents and application reports describe a common mathematical structure across implementation strategies.
 
 These results indicate that Boundary Coordinates provide a reproducible structural representation of integers suitable for computational reconstruction across multiple computational settings.
 
@@ -659,7 +657,7 @@ Verification029:
 Benchmark Framework.
 
 Verification030:
-RSA-oriented Structural Reconstruction.
+RSA-oriented Structural Reconstruction (protocol, pending execution in the verification record).
 
 ---
 
@@ -693,7 +691,7 @@ The repository contains the following principal components.
 - IKERUSIKI_Theory_Final_Edition.md
 - verification001.py
 - ...
-- verification030.py
+- Verification030 protocol in [IKERUSIKI_COMPUTATIONAL_VERIFICATION.md](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#verification030-status)
 - application002_large_integer.py
 - application003_computational_optimization.py
 - application004_benchmark_analysis.py

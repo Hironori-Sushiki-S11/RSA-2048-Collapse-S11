@@ -10,6 +10,56 @@ The original narrative called Application001 complete, but the comparison table 
 
 [Summary in the Final Edition](IKERUSIKI_Theory_Final_Edition.md)
 
+## Record index
+
+Links point to the [PR #63 snapshot](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/tree/6a95c38d08b12839187d382f93cb621be5d4f494) so later edits cannot shift the line references. The index follows the source text, including headings with a space before the number. An entry identifies a location only. It does not certify execution or reproduction.
+
+| Verification | Archived lines | Record type |
+| --- | --- | --- |
+| 001 | [L38](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L38), [L55](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L55) | Two headings at different levels |
+| 002 | [L77](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L77) | Heading in source |
+| 003 | [L202](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L202) | Heading in source |
+| 004 | [L270](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L270) | Heading in source |
+| 005 | [L307](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L307) | Heading in source |
+| 006 | [L345](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L345) | Heading in source |
+| 007 | [L418](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L418) | Heading in source |
+| 008 | [L456](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L456) | Heading in source |
+| 009 | [L517](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L517) | Heading in source |
+| 010 | [L587](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L587) | Heading in source |
+| 011 | [L707](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L707) | Heading in source |
+| 012 | [L799](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L799) | Heading in source |
+| 013 | [L886](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L886) | Heading in source |
+| 014 | [L1023](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L1023) | Heading in source |
+| 015 | [L1073](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L1073) | Heading in source |
+| 016 | [L1364](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L1364), [L1505](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L1505) | Critical Boundary Correspondence, then Trajectory Inversion Test |
+| 017 | [L1551](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L1551) | Heading in source |
+| 018 | [L1600](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L1600) | Heading in source |
+| 019 | [L1715](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L1715) | Heading in source |
+| 020 | [L1805](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L1805) | Heading in source |
+| 021 | [L1896](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L1896) | Heading in source |
+| 022 | [L1980](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L1980) | Heading in source |
+| 023 | [L2019](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L2019) | Heading in source |
+| 024 | [L2649](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L2649) | Heading in source |
+| 025 | [L3267](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L3267) | Cross-reference only. No standalone heading located |
+| 026 | [L3432](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L3432) | Heading in source |
+| 027 | [L3956](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L3956) | Mention in Verification028. No standalone heading located |
+| 028 | [L3785](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L3785) | Heading in source |
+| 029 | [L4010](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L4010) | Title preceded by a quotation mark in the archived text |
+| 030 | [L4114](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L4114), [L4363](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L4363) | First version archived. Second version supplies the status |
+
+| Application | Archived lines | Record type |
+| --- | --- | --- |
+| 001 | [L5128](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L5128) | Proposal. See [status](#application001-status). |
+| 002 | [L5263](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L5263) | Section title originally in plain text. See [source records](#application002-source-records). |
+| 003 | [L5494](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L5494) | Optimization section |
+| 004 | [L5637](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#L5637) | Comparison section |
+
+### Application002 source records
+
+- The repository file is [Add Application002 Large Integer.py](./Add%20Application002%20Large%20Integer.py). The filename alone does not identify the version used for a particular run.
+- The [README](README.md#differences-between-records) compares its table ([L444](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/README.md#L444)) with the Final Edition baseline ([L325](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_Theory_Final_Edition.md#L325)) and the Application003 comparison ([L386](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/6a95c38d08b12839187d382f93cb621be5d4f494/IKERUSIKI_Theory_Final_Edition.md#L386)).
+- **Run provenance unresolved.** These tables do not link their conflicting entries to a shared run ID or a specific execution log. The original values are preserved.
+
 ## Verification Roadmap
 
 - [ ] 10,000 digits
@@ -4007,7 +4057,7 @@ Verification028 provides exhaustive empirical validation of Prime Reconstruction
 The verified reconstruction framework serves as the basis for the algorithmic performance evaluation presented in Verification029.
 
 ---
-「# Verification029 — Algorithm Benchmark
+# Verification029 — Algorithm Benchmark
 
 
 
@@ -5260,7 +5310,9 @@ Application004
 
 Benchmark Analysis
 
-Application002
+# Application002 — Large Integer Demonstration
+
+See [Application002 source records](#application002-source-records) for the script, tables and unresolved provenance.
 
 Purpose
 

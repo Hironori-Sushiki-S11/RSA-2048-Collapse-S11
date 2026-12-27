@@ -354,18 +354,18 @@ It includes
 - Prime Reconstruction
 - Structural Verification
 
-The mathematical foundation is completed through Verification001–030.
+Verification001–030 describe the framework. The series includes a pending protocol.
 
 ---
 
 ## Applications
 
-The Applications section evaluates the completed framework on practical computational problems.
+The applications section contains proposals and reported measurements.
 
 Applications include
 
 - Application001
-  - RSA2048 Structural Demonstration
+  - RSA2048 structural study (outcome undocumented here)
 
 - Application002
   - Large Integer Demonstration
@@ -403,13 +403,12 @@ verification001.py
 
 # Current Status
 
-- Theory Completion ✅
-- Verification001–030 Completed ✅
-- Core Mathematical Equation Established ✅
-- Application001 (RSA2048 Structural Demonstration) Completed ✅
-- Application002 (Large Integer Demonstration) Completed ✅
-- Application003 (Computational Optimization) Completed ✅
-- Application004 (Benchmark Analysis) Completed ✅
+The v1.0 milestone below preserves the original completion labels. Current evidence is summarized here.
+
+- [Verification030](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#verification030-status) — **pending execution** in the second version. The series cannot be listed as fully complete.
+- [Application001](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#application001-status) — **outcome undocumented**. The comparison table lists it as planned.
+- Applications002–004 — published tables and comparisons. See [differences between records](#differences-between-records).
+
 # Research direction
 
 Published v1.0 material, completed historical Applications, the DOI, and externally reported reproduction records are retained as historical milestones. Current work prioritizes independent reproducibility, precise evidence accounting, adaptive Address and EXPAND behavior, and new huge-integer / AI-context applications.
@@ -429,6 +428,18 @@ The aim is to establish and evaluate AA's structural-identification mechanism on
 # License
 
 MIT License
+
+## Differences between records
+
+The tables below preserve the README values. The [Final Edition](IKERUSIKI_Theory_Final_Edition.md) gives different Application002 baseline values. The documents do not establish whether these rows came from the same run.
+
+| Application002 field | README | Final Edition, Table 1 |
+| --- | ---: | ---: |
+| 1024-bit time (s) | 0.006553 | 0.060700 |
+| 1024-bit peak memory (KB) | 8.270 | 4.480 |
+| 4096-bit reduction ratio | 1673196525.000000 | 836598262.500000 |
+
+Application003 uses the Final Edition baseline in its comparison table. Its optimized time and memory entries agree with the README at all four sizes. Treat comparisons as specific to each table until the source runs are identified.
 
 ## Application002: Large Integer Demonstration
 
@@ -463,8 +474,6 @@ Cache optimization was applied without modifying IKERUSIKI Theory.
 Reconstruction consistency remained **True** for all tested integer sizes.
 
 The Core Mathematical Equation was not modified.
-
-The structural modulus remained constant:
 
 ## Application004: Benchmark Analysis
 
@@ -502,8 +511,6 @@ Theory completion, the core equation, Verification001–030, and Applications001
 ## Philosophical Background
 
 - [Open Finitude and Situated Responsiveness — Writing at the Shore (Japanese)](PHILOSOPHICAL_BACKGROUND_OPEN_FINITE.md)
-
-Remove duplicate Japanese link from README
 
 ## Huge-Integer Identification (2026-09-09)
 

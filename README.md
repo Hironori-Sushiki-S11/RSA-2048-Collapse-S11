@@ -411,7 +411,7 @@ The v1.0 milestone below preserves the original completion labels. Current evide
 
 # Research direction
 
-Published v1.0 material, completed historical Applications, the DOI, and externally reported reproduction records are retained as historical milestones. Current work prioritizes independent reproducibility, precise evidence accounting, adaptive Address and EXPAND behavior, and new huge-integer / AI-context applications.
+Published v1.0 material, historical reports for Applications001–004, the DOI, and externally reported reproduction records are retained as historical milestones. Current work prioritizes independent reproducibility, precise evidence accounting, adaptive Address and EXPAND behavior, and new huge-integer / AI-context applications.
 
 The long-term objective is an extensible framework for structural identification, rather than optimization toward a fixed RSA benchmark.
 
@@ -428,6 +428,8 @@ The aim is to establish and evaluate AA's structural-identification mechanism on
 # License
 
 MIT License
+
+See the [Verification and Application index](IKERUSIKI_COMPUTATIONAL_VERIFICATION.md#record-index) for the source locations and gaps in the record.
 
 ## Differences between records
 

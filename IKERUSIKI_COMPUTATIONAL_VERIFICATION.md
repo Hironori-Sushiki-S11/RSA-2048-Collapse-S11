@@ -2,7 +2,11 @@
 
 ## Verification030 status
 
-**Pending execution** is the status recorded in the second version of this protocol. Both versions are preserved below. The example outputs contain placeholders, and neither version records a final verdict. The status refers to this document only.
+Use the second version for the recorded status of Verification030 because it contains an explicit **Pending execution** entry. The first version is retained for comparison and historical traceability. Both contain example output with unfilled fields. Neither supplies a verdict.
+
+## Application001 status
+
+The original narrative called Application001 complete, but the comparison table labels it **Planned** with pending measurements. No linked run record in these sections resolves the discrepancy. The outcome is undocumented here. This designation makes no claim about work outside these records.
 
 [Summary in the Final Edition](IKERUSIKI_Theory_Final_Edition.md)
 
@@ -4107,7 +4111,7 @@ The purpose is to clarify its computational characteristics:
 Verification029 establishes the algorithmic performance profile of Prime Reconstruction.
 The result serves as the bridge between full reconstruction verification and RSA-oriented demonstration in ---
 
-# Verification030 — RSA Demonstration
+# Verification030 — RSA Demonstration (first version, archived)
 
 ## Objective
 
@@ -4356,7 +4360,7 @@ If successful, it establishes the foundation for future investigations of larger
 
 ---
 
-# Verification030 — RSA Demonstration (second version)
+# Verification030 — RSA Demonstration (second version, status reference)
 
 See [Verification030 status](#verification030-status) for the evidence available in both versions.
 
@@ -5067,6 +5071,7 @@ Independent verification
 Mathematical proof refinement
 
 ↓
+```
 
 ## Application Scope
 
@@ -5120,7 +5125,7 @@ The purpose is not to extend the theory, but to evaluate its behavior under larg
 
 ---
 
-# Applications — RSA2048 Structural Demonstration
+# Application001 — Proposed RSA2048 study
 
 ## Purpose
 
@@ -5196,7 +5201,7 @@ Stage 5
 
 RSA2048-oriented investigation
 
-RSA2048 structural application established.
+The following statements are expectations from the original proposal. This section provides no measured outcome.
 
 Candidate space < naive search space
 
@@ -5206,11 +5211,11 @@ Candidate factor count remains small.
 
 RSA-type N shows nontrivial coordinate constraints.
 
-RSA2048 structural demonstration completed.
+
 
 ---
 
-The following summary highlights the principal computational trade-offs observed during Application001.
+The table summarizes expected trade-offs for Application001.
 
 ## Trade-off Summary
 
@@ -5226,14 +5231,14 @@ Application001 evaluates the trade-off among time, candidate count, and radix ra
 
 This table does not introduce a new theoretical component.
 
-It summarizes the computational behavior of the completed IKERUSIKI Theory when applied to RSA2048-class integer structures.
+The entries describe expectations only.
 
 
 # Applications
 
 The following applications extend the practical evaluation of the completed IKERUSIKI Theory beyond Application001.
 
-Application001 established the RSA2048 structural demonstration.
+The comparison table lists Application001 as planned.
 
 The following sections investigate scalability, optimization, and benchmark performance of the completed framework.
 
@@ -5721,7 +5726,7 @@ Verification001–030 describe the mathematical framework of IKERUSIKI Theory. [
 The Application series evaluates the completed framework under progressively more practical computational conditions.
 
 Application001
-- RSA2048 Structural Demonstration
+- Proposed RSA2048 study (outcome undocumented)
 
 Application002
 - Large Integer Demonstration
@@ -5760,7 +5765,7 @@ This repository follows a staged workflow.
 
 Applications include:
 
-- RSA2048 Structural Demonstration
+- Proposed RSA2048 study (outcome undocumented)
 - Large Integer Demonstration
 - Computational Optimization
 - Benchmark Analysis

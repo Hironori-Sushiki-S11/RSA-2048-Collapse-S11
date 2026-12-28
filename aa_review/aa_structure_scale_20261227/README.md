@@ -27,3 +27,11 @@ AAにおける一般固定 \(N\) からの素因子復元は、全グラデー�
 AAでは、対象の構造的な特定と、その中間数値の明示的な取得・保持・出力を区別する。中間数値の取得自体を研究の目的とはせず、対象間の相互連関と保有情報による識別を重視する。設計原則と実証済みの到達範囲は、それぞれ独立して記録する。
 
 **数値取得を当然の前提としてAAを評価しない。**
+
+## 折り紙の原理（中間座標を用いない全体調律）
+
+折り紙を半分に折るのに、中心の座標を測る必要はない。両端を合わせて全体の釣り合いが成立すれば、紙そのものが媒質として働き、折り目は構造的な結果として自然に現れる。同様に、AAでは巨大な中間値である中心 \(A_N\) を事前に計算・保持する必要がない。\(N\) の全グラデーション構造を合わせていくことで、\((a^2-N\mid l)=-1\) となる証人素数 \(l\) が存在しない位置が折り目として直接現れ、バランスと素因子 \(p,q\) が一意に定まる。
+
+### The Origami Principle (Holistic Tuning without Intermediate Coordinates)
+
+You do not need to measure the center coordinate to fold a sheet of origami paper in half. When the two ends are aligned and overall balance is established, the paper itself acts as a medium, and the crease naturally emerges as a structural result. Similarly, AA does not require pre-computing or storing the massive intermediate center value \(A_N\); by aligning the full gradation structure of \(N\), the position where \((a^2-N\mid l)=-1\) has no witness prime \(l\) emerges directly as the crease—uniquely determining the balance and factors \(p,q\).

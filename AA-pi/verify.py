@@ -1,5 +1,6 @@
-"""Reproduce two AA-pi experiments in isolated directories, without changing records."""
+"""Reproduce three AA-pi experiments in isolated directories, without changing records."""
 import csv
+from fractions import Fraction as F
 import hashlib
 import itertools
 import json
@@ -79,6 +80,42 @@ def main():
                                (1,"exact"):[0,0,240]}[key], "Round 2 controls")
     require(not keys, "Missing second-round conditions")
     print("Round 2: 63 conditions x 240 trajectories; expected failures retained")
+
+
+    third = reproduce(ROOT / "round-03", ["trace.csv", "results.json"])
+    require([r["base"] for r in third] == [2, 7, 10, 16], "Round 3 bases")
+    with (ROOT / "round-03/trace.csv").open(newline="") as f:
+        rows = list(csv.DictReader(f))
+    require(len(rows) == 160, "Round 3 row count")
+    # Separate decimal reference for checking all prefixes, not used by experiment.py.
+    pi_lo = F("3.141592653589793238462643383279502884197169399375105820974944")
+    pi_hi = pi_lo + F(1, 10**60)
+    for result in third:
+        base = result["base"]
+        block = [r for r in rows if int(r["base"]) == base]
+        require(len(block) == 40, "Round 3 base coverage")
+        prev = F(3)
+        total = 0
+        for n, r in enumerate(block, 1):
+            width = F(1, base**n)
+            p = F(r["prefix"])
+            require(int(r["n"]) == n and p <= pi_lo < pi_hi <= p+width, "prefix")
+            require(F(r["width"]) == width and F(r["pitch"]) == p-prev
+                    and p-prev == int(r["digit"])*width, "pitch")
+            require(F(r["turns_per_s_uniform"]) == 1
+                    and F(r["turns_per_s_slow"]) == F(1,2*n-1), "clock")
+            total += p
+            for key, mult, value in [("step_gap",1,p), ("cumulative_gap",n,total),
+                                     ("revised",n,n*p)]:
+                low = F(r[key+"_low"])
+                high = F(r[key+"_high"])
+                require(0 < low <= 2*(mult*pi_hi-value) and
+                        high >= 2*(mult*pi_lo-value) and
+                        0 < high-low <= F(2,10**55), key)
+            prev = p
+    require(third[2]["zero_steps"] == [32] and
+            third[2]["rising_pitch_steps"] == [33], "Decimal control")
+    print("Round 3: 4 bases x 40 digits, clocks, prefixes and phase bounds OK")
 
 
 if __name__ == "__main__":

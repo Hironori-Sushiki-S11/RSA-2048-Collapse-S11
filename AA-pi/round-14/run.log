@@ -1,0 +1,36 @@
+CPython 3.12.16 SymPy 1.14.0
+{'past': 2519, 'extra11': 35, 'A': 175, 'B': 84}
+prior identical 2554
+term limit 1 new passed 0
+term limit 2 new passed 175
+term limit 3 new passed 175
+term limit 4 new passed 259
+total 2813 outputs 8439 mismatches 0
+round 13
+12B 84 hit 63 linked hit 63
+same 21 hit 21 linked hit 21
+axis 42 hit 0 linked hit 42
+control 7 hit 0 linked hit 0
+fresh gcd 154 retained gcd 70 lookups 154
+linked gcd 28 linked entries 84
+prior identical 2813 total 2883 outputs 8649 mismatches 0
+round 14 Linux x86_64 3.12.16
+areas identical per mode 2883
+pairs1 direct us 18.861 wins_vs_direct 0
+pairs1 pair us 30.373 wins_vs_direct 0
+pairs1 linked us 39.627 wins_vs_direct 0
+pairs10 direct us 193.582 wins_vs_direct 0
+pairs10 pair us 193.487 wins_vs_direct 10
+pairs10 linked us 207.302 wins_vs_direct 2
+pairs100 direct us 1925.386 wins_vs_direct 0
+pairs100 pair us 1823.564 wins_vs_direct 14
+pairs100 linked us 1927.329 wins_vs_direct 9
+area direct us 17406.18 wins_vs_direct 0
+area pair us 17855.892 wins_vs_direct 8
+area linked us 17186.266 wins_vs_direct 10
+pairs1 direct retained peak bytes 56 208
+pairs1 pair retained peak bytes 11064 11096
+pairs1 linked retained peak bytes 12584 12768
+area direct retained peak bytes 448 1272
+area pair retained peak bytes 11400 12016
+area linked retained peak bytes 12976 13528

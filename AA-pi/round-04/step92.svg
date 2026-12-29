@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 384" width="1000" height="384">
+<rect width="1000" height="384" fill="#f7fafc"/>
+<g font-family="sans-serif" fill="#17314b" font-size="21">
+<text x="38" y="42" font-size="25" font-weight="bold">AA-π  /  04     •     Step 92</text>
+<rect x="310" y="62" width="360" height="267" fill="#d9f2e9"/>
+<text x="490" y="92" text-anchor="middle">55th decimal digit = 9</text>
+<path d="M310 62v267" stroke="#226150" stroke-dasharray="5 4" stroke-width="2"/>
+<text x="310" y="358" text-anchor="middle">0</text>
+<path d="M670 62v267" stroke="#226150" stroke-dasharray="5 4" stroke-width="2"/>
+<text x="670" y="358" text-anchor="middle">1</text>
+<text x="38" y="137">Base 2</text>
+<path d="M313.6721 130H900.9495" stroke="#2a63ab" stroke-width="10"/>
+<circle cx="313.6721" cy="130" r="6" fill="white" stroke="#2a63ab" stroke-width="3"/>
+<circle cx="900.9495" cy="130" r="6" fill="white" stroke="#2a63ab" stroke-width="3"/>
+<text x="38" y="193">Base 7</text>
+<path d="M207.5711 186H629.1995" stroke="#b04620" stroke-width="10"/>
+<circle cx="207.5711" cy="186" r="6" fill="white" stroke="#b04620" stroke-width="3"/>
+<circle cx="629.1995" cy="186" r="6" fill="white" stroke="#b04620" stroke-width="3"/>
+<text x="38" y="249">Intersection</text>
+<path d="M313.6721 242H629.1995" stroke="#006657" stroke-width="10"/>
+<circle cx="313.6721" cy="242" r="6" fill="white" stroke="#006657" stroke-width="3"/>
+<circle cx="629.1995" cy="242" r="6" fill="white" stroke="#006657" stroke-width="3"/>
+<text x="38" y="305">Polygon</text>
+<path d="M558.7250 298H621.9517" stroke="#412c61" stroke-width="10"/>
+<circle cx="558.7250" cy="298" r="6" fill="white" stroke="#412c61" stroke-width="3"/>
+<circle cx="621.9517" cy="298" r="6" fill="white" stroke="#412c61" stroke-width="3"/>
+</g>
+</svg>

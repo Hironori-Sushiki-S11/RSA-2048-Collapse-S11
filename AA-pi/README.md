@@ -1,9 +1,31 @@
-# AA-π ｜ 円周率・位相・周回の観測
+# AA-π ｜ 円周と直径の比を究明する
 
-- [第1回　有限桁の π と巻き数](REPORT.md) — 2,640件の入力、70条件
-- [第2回　円運動と時間軸](round-02/README.md) — 240軌道、63条件、時刻付き観測の限界
-- [第3回　螺旋の何が減速するのか](round-03/README.md) — 4基数×40桁、回転速度と履歴更新の比較
-- [第4回　円からπを挟み、多基数の情報を照合する](round-04/README.md) — 101段階、4基数、10進小数60桁
+**研究対象は、ユークリッド平面の円周 C と直径 D の比 π = C / D です。** AA（Adaptive Address）を観測の道具として使い、円の幾何学からどこまでこの比を確定できるか、基数や観測条件によって何が変わるかを調べます。
+
+## 円から π を求める
+
+[第4回の正多角形による計算](round-04/README.md)では、直径1の円を内接・外接する正六角形で挟み、辺数を100回倍増しました。生成側に既知の π の桁を与えず、内外の周長が共通して示す小数60桁を確定しました。
+
+```text
+3.141592653589793238462643383279502884197169399375105820974944…
+```
+
+この60桁は切り捨てた値です。基数を変えても円周と直径の比は同じです。整数基数の有限桁から得る区間を有限個重ねても、上下端は有理数であり、無理数 π との間に幅が残ります。円が一周で閉じることと、π の小数展開が終わることは別の問いです。
+
+## 検証記録と扱う範囲
+
+| 回 | 問い | 結果の範囲 |
+| --- | --- | --- |
+| [第1回](REPORT.md) | π の有限桁から巻き数を決められるか | 短い弧でつないだ12点の環について、巻き数が一つに決まる条件を調べた |
+| [第2回](round-02/README.md) | 同じ位置に戻れば同じ状態か | 等速円運動に時刻を加えると軌跡は螺旋になる。離散的な観測だけでは周回数を区別できない例もある |
+| [第3回](round-03/README.md) | 小数展開の進行は減速を意味するか | 桁を増やすと未確定幅が縮む。モデルの回転速度は時間の割り当て方で変わる |
+| [第4回](round-04/README.md) | 幾何学と多基数の観測で π をどこまで読めるか | 正多角形の周長で上下限を計算し、4基数の表現を別の公式で検算した |
+
+第2・3回は、時間軸を加えたときの表現を扱うモデル実験です。π 自体に速度や減速が備わるという結論は導いていません。
+
+### Research scope
+
+AA-π studies the Euclidean circumference-to-diameter ratio. Adaptive Address is the observation method. [Round 4](round-04/README.md) derives 60 decimal places from polygon bounds. Rounds 2 and 3 examine how the choice of time and representation affects an observed trajectory.
 
 ## 全4回の自動照合
 
@@ -13,7 +35,7 @@
 
 ---
 
-# AA-π 第1回　円周率の有限桁で巻き数はどこまで決まるか
+## 第1回　円周率の有限桁で巻き数はどこまで決まるか
 
 **IKERUSIKI Theory · Adaptive Address · 2026-12-29**  
 研究構想　Ikeru Hironori（蘇 博則）
@@ -24,7 +46,7 @@
 
 [検証報告](REPORT.md) · [実験コード](experiment.py) · [共同観測の例](example.json) · [入力と基準値](cases.csv) · [全70条件の結果](results.json) · [実行ログ](run.log) · [SHA-256](SHA256SUMS)
 
-## 二つの観測が補い合う例
+### 二つの観測が補い合う例
 
 最初の2辺の角度差を 3.130 と 3.145 にし、残り10辺で等分して戻ります。どの辺が半回転を超えるかが判定の鍵です。
 
@@ -37,7 +59,7 @@
 
 10進の下限から最初の辺は半回転より短く、7進の上限から2辺目だけが半回転を超えると分かります。短い弧を選ぶと2辺目が逆向きになり、合計は時計回りに1周です。この説明例は以下の集計から除いています。
 
-## 2,640件の合成データによる検証
+### 2,640件の合成データによる検証
 
 | π の読み取り | 無作為群で確定 | 半回転に近い群で確定 |
 | --- | ---: | ---: |
@@ -51,7 +73,7 @@
 
 この実験は有限の観測から確定できる性質を調べたものです。π の厳密な有限桁表現、連続運動の復元、時間軸上での螺旋の減速は検証対象に含めていません。
 
-## Reproduce / 再現手順
+### Reproduce / 再現手順
 
 Python 3.12.16、標準ライブラリのみ。AA-pi フォルダで次を実行すると、一時ディレクトリで再計算し、元のデータを変更せずに比較できます。Linux 用の手順です。
 
@@ -68,7 +90,7 @@ done
 echo "All four outputs match."
 ```
 
-## English summary
+### English summary
 
 How many digits of π are enough to determine a winding number? The experiment connects 12 exact rational angles in order along the shorter arcs, including the return to the first point. It reports a winding number only when the entire admissible interval for π gives the same answer.
 

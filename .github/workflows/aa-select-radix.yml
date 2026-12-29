@@ -1,0 +1,29 @@
+name: AA Select radix reproduction
+on:
+  push:
+    branches: [main]
+    paths: ['aa_review/aa_select_radix_20261229/**', '.github/workflows/aa-select-radix.yml']
+  pull_request:
+    paths: ['aa_review/aa_select_radix_20261229/**', '.github/workflows/aa-select-radix.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - name: Record environment and verify the standalone AA Select experiment
+        run: |
+          uname -a
+          python -VV
+          git rev-parse HEAD
+          time python aa_review/aa_select_radix_20261229/verify.py

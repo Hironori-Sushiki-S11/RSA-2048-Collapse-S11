@@ -1,20 +1,41 @@
-# AA-π ｜ 円周と直径の比を究明する
+# AA-π ｜ どの基数軸で円周率は閉じるか
 
-**研究対象は、ユークリッド平面の円周 C と直径 D の比 π = C / D です。** AA（Adaptive Address）を観測の道具として使い、円の幾何学からどこまでこの比を確定できるか、基数や観測条件によって何が変わるかを調べます。
+**一つの基数軸、または複数の軸の組み合わせで、円周率 π そのものを有限桁で正確に表せるか。その表現から、与えた直径の円周と面積を正確に算出できるか。**
 
-## 円から π を求める
+研究対象はユークリッド平面の円周と直径の比 $\pi=C/D$ です。AA（Adaptive Address）で複数の観測を保持するとき、どの情報がそろえば値が一つに決まるかを調べます。ここで「閉じる」とは、指定した表現規則で有限桁が厳密に π を表すことです。
 
-[第4回の正多角形による計算](round-04/README.md)では、直径1の円を内接・外接する正六角形で挟み、辺数を100回倍増しました。生成側に既知の π の桁を与えず、内外の周長が共通して示す小数60桁を確定しました。
+## 整数基数とその組み合わせで分かること
 
-```text
-3.141592653589793238462643383279502884197169399375105820974944…
-```
+**通常の整数基数では、π は有限桁で閉じません。** 次の二つは桁数を増やして試すまでもなく、数学的に判定できます。
 
-この60桁は切り捨てた値です。基数を変えても円周と直径の比は同じです。整数基数の有限桁から得る区間を有限個重ねても、上下端は有理数であり、無理数 π との間に幅が残ります。円が一周で閉じることと、π の小数展開が終わることは別の問いです。
+- **一つの軸と混合基数**　基数 $b$ で小数 $k$ 桁までの数は整数 $m$ を使って $m/b^k$ と書けます。桁ごとに整数基数を変えても分母は有限個の基数の積です。いずれも有理数で、無理数 π とは一致しません。
+- **複数の軸の照合**　各軸から有限桁の切り捨て区間を得ると、どの下端も π より小さく、どの上端も π より大きくなります。端点はすべて有理数だからです。有限個の下端の最大値と上端の最小値を採っても、間に π を含む正の幅が残ります。
 
-[第5回](round-05-geometry/README.md)では、同じ内接・外接周長を組み合わせ、同じ100回の倍増と内部精度で **小数97桁** まで確定しました。内部精度を小数100桁から160桁へ上げると、**小数122桁** まで確定しました。
+## 7進法の 3.1 で円を測るとどうなるか
 
-## 検証記録と扱う範囲
+7進法の $3.1_7$ は $3+1/7=22/7$ です。π を7進小数1桁で切り捨てると $3.0_7$、上側の境界が $3.1_7$ です。ここに10進小数2桁の観測を重ねます。
+
+| 保持した情報 | π の範囲 | 幅 |
+| --- | --- | --- |
+| 7進1桁 | 3 < π < 22/7 | 1/7 |
+| 10進2桁 | 3.14 < π < 3.15 | 1/100 |
+| 両方 | 3.14 < π < 22/7 | **1/350** |
+
+直径14の円なら、円周は $C=14\pi$、面積は $S=49\pi$ です。両方の観測から **43.96 < C < 44、153.86 < S < 154** まで絞れます。7進法の 3.1 を代入して得る44と154はどちらも上限です。π を記号で保持すれば厳密な式を書けますが、観測した桁だけからはこの範囲が残ります。
+
+## 整数基数の外まで考える場合
+
+例えば基数自体を π にすれば $10_{\pi}=\pi$ と書けます。この場合は基数の定義にすでに π が入っています。別の軸を検討するときは、次の三点を記録します。
+
+1. 軸と読み取り規則をどう定義したか。π や求める円周をどこで使ったか。
+2. 有限の表現が円周と直径の比に厳密に一致することをどう証明したか。
+3. その表現から直径 $D$ に対して $C=\pi D$ と $S=\pi D^2/4$ をどう求めたか。
+
+これまでの実験で、π をあらかじめ軸に含めずにこの三点を満たす有限桁表現は得ていません。円が一周して始点に戻ること、巻き数が決まること、π の表現が有限桁で終わることは、それぞれ別に判定します。
+
+## 補助研究と再現記録
+
+第1〜3回は円運動の観測、第4・5回は π の近似区間を扱います。第5回の小数122桁は、区間内で共通する先頭の桁数です。
 
 | 回 | 問い | 結果の範囲 |
 | --- | --- | --- |
@@ -28,7 +49,7 @@
 
 ### Research scope
 
-AA-π studies the Euclidean circumference-to-diameter ratio. Adaptive Address is the observation method. [Round 4](round-04/README.md) derives 60 decimal places from polygon bounds. [Round 5](round-05-geometry/README.md) combines the same perimeters to certify 97 places, or 122 with increased internal precision. Rounds 2 and 3 examine how the choice of time and representation affects an observed trajectory.
+Can one radix or a combination of radices represent the exact circumference-to-diameter ratio in finitely many digits? Can that representation give the exact circumference and area for a given diameter? Finite integer-radix expansions, including mixed radices, are rational. Intersecting finitely many digit intervals still leaves positive width around π. Using π itself as the radix assumes the value in advance. The five supporting studies examine motion and approximation bounds.
 
 ## 全5回の自動照合
 

@@ -1,0 +1,58 @@
+CPython 3.12.16 SymPy 1.14.0
+{'past': 2519, 'extra11': 35, 'A': 175, 'B': 84}
+prior identical 2554
+term limit 1 new passed 0
+term limit 2 new passed 175
+term limit 3 new passed 175
+term limit 4 new passed 259
+total 2813 outputs 8439 mismatches 0
+round 13
+12B 84 hit 63 linked hit 63
+same 21 hit 21 linked hit 21
+axis 42 hit 0 linked hit 42
+control 7 hit 0 linked hit 0
+fresh gcd 154 retained gcd 70 lookups 154
+linked gcd 28 linked entries 84
+prior identical 2813 total 2883 outputs 8649 mismatches 0
+round 14 Linux x86_64 3.12.16
+areas identical per mode 2883
+pairs1 direct us 18.982 wins_vs_direct 0
+pairs1 pair us 33.074 wins_vs_direct 1
+pairs1 linked us 47.94 wins_vs_direct 0
+pairs10 direct us 189.133 wins_vs_direct 0
+pairs10 pair us 223.558 wins_vs_direct 8
+pairs10 linked us 238.291 wins_vs_direct 4
+pairs100 direct us 1960.646 wins_vs_direct 0
+pairs100 pair us 1989.43 wins_vs_direct 11
+pairs100 linked us 2042.124 wins_vs_direct 6
+area direct us 18327.256 wins_vs_direct 0
+area pair us 16545.499 wins_vs_direct 13
+area linked us 15935.081 wins_vs_direct 14
+pairs1 direct retained peak bytes 56 208
+pairs1 pair retained peak bytes 11064 11096
+pairs1 linked retained peak bytes 12584 12768
+area direct retained peak bytes 448 1272
+area pair retained peak bytes 11400 12016
+area linked retained peak bytes 12976 13528
+round 15 3.12.16 {1: 'direct', 10: 'direct', 100: 'pair'} switch 32
+short decisions {'direct': 5}
+short direct 85.522 1.0 0
+short pair 87.934 1.0925 10
+short linked 103.325 1.2591 8
+short select 97.681 1.0657 12
+long decisions {'direct': 31, 'pair': 49}
+long direct 1577.68 1.0 0
+long pair 1350.93 0.8804 23
+long linked 1432.625 0.9133 21
+long select 1422.153 0.9217 18
+alternate decisions {'direct': 80}
+alternate direct 1511.603 1.0 0
+alternate pair 1424.889 0.968 18
+alternate linked 1583.884 1.019 13
+alternate select 1558.792 0.9985 16
+change decisions {'direct': 82, 'pair': 18}
+change direct 1954.976 1.0 0
+change pair 1600.956 0.8483 22
+change linked 1846.303 0.9492 19
+change select 2041.793 1.0735 15
+prior 2883 new 308 total 3191 outputs 9573 mismatches 0

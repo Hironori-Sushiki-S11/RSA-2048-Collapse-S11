@@ -1,0 +1,5 @@
+states, cached updates, restart updates: 101 100 5050
+base, fractional digits: [(2, 201), (7, 70), (10, 60), (16, 50)]
+decimal: 3.141592653589793238462643383279502884197169399375105820974944
+joint gain steps: [92]
+max gain: 1

@@ -1,0 +1,459 @@
+{
+  "samples": 61,
+  "spatial_states": 12,
+  "timestamped_states": 61,
+  "history_states": 61,
+  "returns": 5,
+  "signed_crossings": 5,
+  "alias": {
+    "samples": 21,
+    "turns": [
+      5,
+      -15
+    ],
+    "identical": true
+  },
+  "grid": [
+    {
+      "samples_per_turn": 1,
+      "precision": "exact",
+      "correct": 0,
+      "abstained": 0,
+      "wrong": 240
+    },
+    {
+      "samples_per_turn": 1,
+      "precision": "2",
+      "correct": 0,
+      "abstained": 0,
+      "wrong": 240
+    },
+    {
+      "samples_per_turn": 1,
+      "precision": "3",
+      "correct": 0,
+      "abstained": 0,
+      "wrong": 240
+    },
+    {
+      "samples_per_turn": 1,
+      "precision": "4",
+      "correct": 0,
+      "abstained": 0,
+      "wrong": 240
+    },
+    {
+      "samples_per_turn": 1,
+      "precision": "6",
+      "correct": 0,
+      "abstained": 0,
+      "wrong": 240
+    },
+    {
+      "samples_per_turn": 1,
+      "precision": "12",
+      "correct": 0,
+      "abstained": 0,
+      "wrong": 240
+    },
+    {
+      "samples_per_turn": 1,
+      "precision": "24",
+      "correct": 0,
+      "abstained": 0,
+      "wrong": 240
+    },
+    {
+      "samples_per_turn": 1,
+      "precision": "48",
+      "correct": 0,
+      "abstained": 0,
+      "wrong": 240
+    },
+    {
+      "samples_per_turn": 1,
+      "precision": "refine",
+      "correct": 0,
+      "abstained": 0,
+      "wrong": 240
+    },
+    {
+      "samples_per_turn": 2,
+      "precision": "exact",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 2,
+      "precision": "2",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 2,
+      "precision": "3",
+      "correct": 0,
+      "abstained": 0,
+      "wrong": 240
+    },
+    {
+      "samples_per_turn": 2,
+      "precision": "4",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 2,
+      "precision": "6",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 2,
+      "precision": "12",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 2,
+      "precision": "24",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 2,
+      "precision": "48",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 2,
+      "precision": "refine",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 3,
+      "precision": "exact",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 3,
+      "precision": "2",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 3,
+      "precision": "3",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 3,
+      "precision": "4",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 3,
+      "precision": "6",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 3,
+      "precision": "12",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 3,
+      "precision": "24",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 3,
+      "precision": "48",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 3,
+      "precision": "refine",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 4,
+      "precision": "exact",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 4,
+      "precision": "2",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 4,
+      "precision": "3",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 4,
+      "precision": "4",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 4,
+      "precision": "6",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 4,
+      "precision": "12",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 4,
+      "precision": "24",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 4,
+      "precision": "48",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 4,
+      "precision": "refine",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 6,
+      "precision": "exact",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 6,
+      "precision": "2",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 6,
+      "precision": "3",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 6,
+      "precision": "4",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 6,
+      "precision": "6",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 6,
+      "precision": "12",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 6,
+      "precision": "24",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 6,
+      "precision": "48",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 6,
+      "precision": "refine",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 12,
+      "precision": "exact",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 12,
+      "precision": "2",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 12,
+      "precision": "3",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 12,
+      "precision": "4",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 12,
+      "precision": "6",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 12,
+      "precision": "12",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 12,
+      "precision": "24",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 12,
+      "precision": "48",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 12,
+      "precision": "refine",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 24,
+      "precision": "exact",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 24,
+      "precision": "2",
+      "correct": 0,
+      "abstained": 240,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 24,
+      "precision": "3",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 24,
+      "precision": "4",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 24,
+      "precision": "6",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 24,
+      "precision": "12",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 24,
+      "precision": "24",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 24,
+      "precision": "48",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    },
+    {
+      "samples_per_turn": 24,
+      "precision": "refine",
+      "correct": 240,
+      "abstained": 0,
+      "wrong": 0
+    }
+  ]
+}

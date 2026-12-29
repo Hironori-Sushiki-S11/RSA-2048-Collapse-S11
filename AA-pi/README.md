@@ -12,6 +12,8 @@
 
 この60桁は切り捨てた値です。基数を変えても円周と直径の比は同じです。整数基数の有限桁から得る区間を有限個重ねても、上下端は有理数であり、無理数 π との間に幅が残ります。円が一周で閉じることと、π の小数展開が終わることは別の問いです。
 
+[第5回](round-05-geometry/README.md)では、同じ内接・外接周長を組み合わせ、同じ100回の倍増と内部精度で **小数97桁** まで確定しました。内部精度を小数100桁から160桁へ上げると、**小数122桁** まで確定しました。
+
 ## 検証記録と扱う範囲
 
 | 回 | 問い | 結果の範囲 |
@@ -20,18 +22,19 @@
 | [第2回](round-02/README.md) | 同じ位置に戻れば同じ状態か | 等速円運動に時刻を加えると軌跡は螺旋になる。離散的な観測だけでは周回数を区別できない例もある |
 | [第3回](round-03/README.md) | 小数展開の進行は減速を意味するか | 桁を増やすと未確定幅が縮む。モデルの回転速度は時間の割り当て方で変わる |
 | [第4回](round-04/README.md) | 幾何学と多基数の観測で π をどこまで読めるか | 正多角形の周長で上下限を計算し、4基数の表現を別の公式で検算した |
+| [第5回](round-05-geometry/README.md) | 同じ辺数で π の上下限をさらに絞れるか | 小数60桁の確定に必要な辺数の倍増が100回から49回に減った |
 
 第2・3回は、時間軸を加えたときの表現を扱うモデル実験です。π 自体に速度や減速が備わるという結論は導いていません。
 
 ### Research scope
 
-AA-π studies the Euclidean circumference-to-diameter ratio. Adaptive Address is the observation method. [Round 4](round-04/README.md) derives 60 decimal places from polygon bounds. Rounds 2 and 3 examine how the choice of time and representation affects an observed trajectory.
+AA-π studies the Euclidean circumference-to-diameter ratio. Adaptive Address is the observation method. [Round 4](round-04/README.md) derives 60 decimal places from polygon bounds. [Round 5](round-05-geometry/README.md) combines the same perimeters to certify 97 places, or 122 with increased internal precision. Rounds 2 and 3 examine how the choice of time and representation affects an observed trajectory.
 
-## 全4回の自動照合
+## 全5回の自動照合
 
 このフォルダで Python 3.12.16 を使い `python3 verify.py` を実行します。[GitHub Actions](../.github/workflows/aa-pi.yml) でも同じ照合を行う設定です。[実行履歴](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/actions/workflows/aa-pi.yml)
 
-各回のSHA-256を照合し、一時フォルダで再実行して出力とログを比較します。第2回では誤判定も観測条件の限界を示す結果として保存しています。この照合で確認するのは同じ実装での再現性です。
+各回のSHA-256を照合し、一時フォルダで再実行して出力とログを比較します。第2回では誤判定も観測条件の限界を示す結果として保存しています。第4・5回では、別の公式でも π の範囲を検算します。
 
 ---
 

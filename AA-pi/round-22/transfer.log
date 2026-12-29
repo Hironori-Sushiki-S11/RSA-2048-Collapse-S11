@@ -1,0 +1,24 @@
+3.12.16 Linux x86_64
+diameters 3192 outputs 12768
+13.5 1:27/2 1:729/16 1:729/4 1:6561/16
+pi UTF-8 bytes 165330
+110 UTF-8 bytes 165378
+pi direct 6.5779 3.957 10.7919 (0, 0)
+110 multi ratio 1 0.5731 31
+110 multi ratio 2 0.8071 27
+pi multi 6.2484 2.0907 8.4099 (609, 609)
+110 multi ratio 1 1.0782 13
+110 multi ratio 2 1.0084 15
+pi answers 7.0481 4.0219 11.0247 (3192, 3829)
+110 multi ratio 1 0.5375 30
+110 multi ratio 2 0.7728 28
+110 direct 6.5248 3.8682 10.4881 (0, 0)
+110 multi ratio 1 0.5819 30
+110 multi ratio 2 0.8162 26
+110 multi 6.3419 2.3281 8.7992 (609, 609)
+110 multi ratio 1 1.0 0
+110 multi ratio 2 1.0 0
+110 answers 6.7475 4.0777 11.3108 (3192, 3829)
+110 multi ratio 1 0.565 30
+110 multi ratio 2 0.7743 27
+new 637 outputs 2548 mismatches 0

@@ -4,6 +4,12 @@
 
 研究対象はユークリッド平面の円周と直径の比 $\pi=C/D$ です。AA（Adaptive Address）で複数の観測を保持するとき、どの情報がそろえば値が一つに決まるかを調べます。ここで「閉じる」とは、指定した表現規則で有限桁が厳密に π を表すことです。
 
+## 第6回の回答　基数の選び方で変わること
+
+[ガウス積分の軸と10進法を組み合わせた検証](round-06/README.md)では、ガウス積分を厳密な基数 β とし、右から順に 1、β、β²、10β²、100β²、… を各桁の重みにしました。β² = π なので、この表記では **π は 100、直径14の円周は 1400、面積は 4900** です。上の桁は π が何個分あるかを十進法で示します。
+
+この規則では、正の有理数の直径について円周と面積がともに有限桁になるのは、直径が偶数のときに限ります。基数 β の定義に π の桁は使いませんが、β そのものは √π と等しく、厳密な値を必要とします。有限桁の観測だけで π の全情報を得る方法は示していません。
+
 ## 整数基数とその組み合わせで分かること
 
 **通常の整数基数では、π は有限桁で閉じません。** 次の二つは桁数を増やして試すまでもなく、数学的に判定できます。
@@ -31,7 +37,7 @@
 2. 有限の表現が円周と直径の比に厳密に一致することをどう証明したか。
 3. その表現から直径 $D$ に対して $C=\pi D$ と $S=\pi D^2/4$ をどう求めたか。
 
-これまでの実験で、π をあらかじめ軸に含めずにこの三点を満たす有限桁表現は得ていません。円が一周して始点に戻ること、巻き数が決まること、π の表現が有限桁で終わることは、それぞれ別に判定します。
+第6回ではこの三点を[定義・証明・検算](round-06/README.md)にまとめました。円が一周して始点に戻ること、巻き数が決まること、π の表現が有限桁で終わることは、それぞれ別に判定します。
 
 ## 補助研究と再現記録
 
@@ -49,9 +55,9 @@
 
 ### Research scope
 
-Can one radix or a combination of radices represent the exact circumference-to-diameter ratio in finitely many digits? Can that representation give the exact circumference and area for a given diameter? Finite integer-radix expansions, including mixed radices, are rational. Intersecting finitely many digit intervals still leaves positive width around π. Using π itself as the radix assumes the value in advance. The five supporting studies examine motion and approximation bounds.
+Can one radix or a combination of radices represent the exact circumference-to-diameter ratio in finitely many digits? Can that representation give the exact circumference and area for a given diameter? Finite integer-radix expansions, including mixed radices, are rational. Intersecting finitely many digit intervals still leaves positive width around π. Using π itself as the radix assumes the value in advance. [Round 6](round-06/README.md) uses the Gaussian integral as an exact radix. The finite notation relies on an exact value equivalent to √π. The five supporting studies examine motion and approximation bounds.
 
-## 全5回の自動照合
+## 全6回の自動照合
 
 このフォルダで Python 3.12.16 を使い `python3 verify.py` を実行します。[GitHub Actions](../.github/workflows/aa-pi.yml) でも同じ照合を行う設定です。[実行履歴](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/actions/workflows/aa-pi.yml)
 

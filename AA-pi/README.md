@@ -1,3 +1,16 @@
+# AA-π ｜ 円周率・位相・周回の観測
+
+- [第1回　有限桁の π と巻き数](REPORT.md) — 2,640件の入力、70条件
+- [第2回　円運動と時間軸](round-02/README.md) — 240軌道、63条件、時刻付き観測の限界
+
+## 両回の自動照合
+
+このフォルダで Python 3.12.16 を使い `python3 verify.py` を実行します。[GitHub Actions](../.github/workflows/aa-pi.yml) でも同じ照合を行う設定です。[実行履歴](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/actions/workflows/aa-pi.yml)
+
+各回のSHA-256を照合し、一時フォルダで再実行して出力とログを比較します。第2回では誤判定も観測条件の限界を示す結果として保存しています。この照合で確認するのは同じ実装での再現性です。
+
+---
+
 # AA-π 第1回　円周率の有限桁で巻き数はどこまで決まるか
 
 **IKERUSIKI Theory · Adaptive Address · 2026-12-29**  

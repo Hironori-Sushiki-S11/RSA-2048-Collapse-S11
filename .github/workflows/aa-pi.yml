@@ -1,0 +1,29 @@
+name: AA-pi reproduction
+on:
+  push:
+    branches: [main]
+    paths: ['AA-pi/**', '.github/workflows/aa-pi.yml']
+  pull_request:
+    paths: ['AA-pi/**', '.github/workflows/aa-pi.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - name: Record environment and verify both rounds
+        run: |
+          uname -a
+          python -VV
+          git rev-parse HEAD
+          time python AA-pi/verify.py

@@ -1,4 +1,4 @@
-"""Reproduce five AA-pi experiments in isolated directories, without changing records."""
+"""Reproduce six AA-pi experiments in isolated directories, without changing records."""
 import csv
 from fractions import Fraction as F
 import hashlib
@@ -27,7 +27,7 @@ def reproduce(source, outputs):
     expected = {"experiment.py", "run.log", *outputs}
     if source == ROOT:
         expected.add("REPORT.md")
-    if source.name in {"round-04", "round-05-geometry"}:
+    if source.name in {"round-04", "round-05-geometry", "round-06"}:
         expected.add("crosscheck.py")
     require(set(manifest) == expected, "Manifest entries changed")
     for name, digest in manifest.items():
@@ -118,8 +118,9 @@ def main():
     require(third[2]["zero_steps"] == [32] and
             third[2]["rising_pitch_steps"] == [33], "Decimal control")
     print("Round 3: 4 bases x 40 digits, clocks, prefixes and phase bounds OK")
-    for folder in ("round-04", "round-05-geometry"):
-        reproduce(ROOT / folder, ["trace.csv", "results.json"])
+    for folder in ("round-04", "round-05-geometry", "round-06"):
+        outputs = ["results.json"] if folder == "round-06" else ["trace.csv", "results.json"]
+        reproduce(ROOT / folder, outputs)
         sys.stdout.flush()
         subprocess.run([sys.executable, "-I", str(ROOT / folder / "crosscheck.py")],
                        check=True, timeout=60)

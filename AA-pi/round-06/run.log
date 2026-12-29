@@ -1,0 +1,7 @@
+R=3 beta^2 in (314145385, 314376212) / 10^8
+R=5 beta^2 in (314159265, 314159268) / 10^8
+R=7 beta^2 in (314159265, 314159266) / 10^8
+D=1 C=1*beta^2 S=1/4*beta^2 mixed=100,None
+D=2 C=2*beta^2 S=1*beta^2 mixed=200,100
+D=4 C=4*beta^2 S=4*beta^2 mixed=400,400
+D=14 C=14*beta^2 S=49*beta^2 mixed=1400,4900

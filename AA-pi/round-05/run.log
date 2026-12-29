@@ -1,0 +1,3 @@
+known select {'hits': 59, 'added': 80} fixed 5 {'hits': 25, 'added': 50} best 5 possible 75
+new select {'hits': 52, 'added': 72} fixed 5 {'hits': 16, 'added': 40} best 6 possible 64
+primary criterion: True

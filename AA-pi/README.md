@@ -4,8 +4,9 @@
 - [第2回　円運動と時間軸](round-02/README.md) — 240軌道、63条件、時刻付き観測の限界
 - [第3回　螺旋の何が減速するのか](round-03/README.md) — 4基数×40桁、回転速度と履歴更新の比較
 - [第4回　円からπを挟み、多基数の情報を照合する](round-04/README.md) — 101段階、4基数、10進小数60桁
+- [第5回　次に読む基数を選ぶ](round-05/README.md) — 13候補、401段階、事前基準と固定選択の比較
 
-## 全4回の自動照合
+## 全5回の自動照合
 
 このフォルダで Python 3.12.16 を使い `python3 verify.py` を実行します。[GitHub Actions](../.github/workflows/aa-pi.yml) でも同じ照合を行う設定です。[実行履歴](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/actions/workflows/aa-pi.yml)
 

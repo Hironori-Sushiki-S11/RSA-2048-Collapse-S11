@@ -1,0 +1,33 @@
+3.12.16 Linux x86_64
+diameters 3192 outputs 12768
+13.5 1:27/2 1:729/16 1:729/4 1:6561/16
+pi UTF-8 bytes 165330
+110 UTF-8 bytes 165378
+kind mode first_ms repeat_ms sum_ms peak_B kept_B entries
+pi direct 6.898 6.4792 13.5546 1976912 424 0
+pi answers 6.8845 0.4292 7.358 2124392 2097592 3192
+pi all 7.5784 5.4588 13.4655 2545992 591120 767
+pi multi 6.5422 4.8509 11.5217 2469416 514440 609
+110 direct 6.509 6.3462 13.063 1976912 424 0
+110 answers 7.2767 0.4527 7.7684 2124392 2097592 3192
+110 all 7.3763 5.1669 12.6876 2545992 591120 767
+110 multi 6.9112 4.717 11.9613 2469416 514440 609
+110 direct / pi direct first 0.9763 18
+110 direct / pi direct repeat 0.9536 18
+110 direct / pi direct total 0.9438 20
+110 multi / pi direct first 1.0391 12
+110 multi / pi direct repeat 0.7488 30
+110 multi / pi direct total 0.8851 25
+110 multi / 110 direct first 1.0145 14
+110 multi / 110 direct repeat 0.735 31
+110 multi / 110 direct total 0.8885 24
+110 multi / pi multi first 1.0898 12
+110 multi / pi multi repeat 0.9854 17
+110 multi / pi multi total 1.0589 12
+110 multi / pi answers first 1.0068 15
+110 multi / pi answers repeat 10.7659 0
+110 multi / pi answers total 1.5902 0
+110 all / pi direct first 1.103 9
+110 all / pi direct repeat 0.8066 26
+110 all / pi direct total 0.9743 18
+mismatches 0

@@ -25,3 +25,41 @@ PR #81 はマージ済み（f64024b1052c0a97650c1184838ee1972f370be9）。確認
 
 ## English summary
 Decimal truncation of π necessarily introduces nonzero error under finite numerical precision. The exact Gaussian-integral axis combined with decimal place weights permits finite numeral strings for π and integer multiples of π without decimal truncation during exact coefficient arithmetic. This preserves the same circle constant; it does not change its irrationality. Exact symbolic decimal-coefficient arithmetic is also possible. Physical measurement and numerical evaluation remain subject to finite precision.
+
+
+## 独立再実行（2026-12-29）
+上記の過去報告とは別に、Python で実際に以下のコードを実行した。PR #81 の全コードの再実行ではなく、分数演算と混合位取りの独立実装である。
+
+標準出力:
+```text
+3 0.0023082596701365647
+5 2.1129296468322765e-08
+7 8.995744344506644e-16
+[1000, 500] 0 0.011204514999917592
+```
+円周1000件、面積500件、計1500件の係数復号で不一致0件。総実行時間約0.0112秒（環境依存）。奇数直径の面積500件は現行有限表記の対象外。区間幅の表示のみ浮動小数点に変換し、内部演算は厳密な分数。β²=π の数学的等式を前提とする。
+
+再現コード:
+```python
+from fractions import Fraction as F
+from math import factorial
+from time import perf_counter
+s=perf_counter()
+for r in (3,5,7):
+    n=4*r*r+1
+    a=[F(2*r*(-r*r)**k,factorial(k)*(2*k+1)) for k in range(n+1)]
+    lo=sum(a)
+    hi=sum(a[:-1])+F(1,r*2**(r*r))
+    print(r,float(hi*hi-lo*lo))
+c=[0,0]
+errors=0
+for d in range(1,1001):
+    for i,q in enumerate((F(d),F(d*d,4))):
+        if q.denominator!=1:
+            continue
+        w=str(q.numerator)+'00'
+        decoded=sum(int(x)*10**j for j,x in enumerate(reversed(w[:-2])))
+        errors+=decoded!=q
+        c[i]+=1
+print(c,errors,perf_counter()-s)
+```

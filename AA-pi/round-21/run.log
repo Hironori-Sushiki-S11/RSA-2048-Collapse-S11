@@ -1,0 +1,52 @@
+3.12.16 Linux x86_64
+prior roots 8.1191 0.8919 26
+prior full 8.82 1.0 0
+prior fresh 11.3293 1.2937 3
+prior scale 5.6771 0.6122 30
+prior select 5.5821 0.6462 31
+prior AAfull 9.3478 1.0266 14
+prior AA110 6.5462 0.7394 30
+prior scale/fresh 0.4884 31
+prior AA110/AAfull 0.7144 30
+prior select/scale 1.041 12
+scale roots 2.3572 0.9618 21
+scale full 2.5154 1.0 0
+scale fresh 3.345 1.3303 4
+scale scale 1.2038 0.4872 30
+scale select 1.1786 0.4777 31
+scale AAfull 3.2329 1.2781 3
+scale AA110 1.8296 0.7163 30
+scale scale/fresh 0.3634 31
+scale AA110/AAfull 0.5472 31
+scale select/scale 0.974 16
+unique roots 2.9839 0.9303 20
+unique full 3.1253 1.0 0
+unique fresh 3.639 1.1877 7
+unique scale 3.6837 1.1727 6
+unique select 3.1399 1.0266 15
+unique AAfull 3.8881 1.2398 3
+unique AA110 3.8277 1.2117 4
+unique scale/fresh 1.0317 13
+unique AA110/AAfull 0.9567 20
+unique select/scale 0.8409 27
+repeat roots 2.2596 14.0382 0
+repeat full 0.1572 1.0 0
+repeat fresh 3.4365 20.4271 0
+repeat scale 1.042 6.2547 0
+repeat select 0.2733 1.687 5
+repeat AAfull 0.6774 4.2646 0
+repeat AA110 0.8307 4.9808 0
+repeat scale/fresh 0.3019 31
+repeat AA110/AAfull 1.1697 6
+repeat select/scale 0.2571 31
+shuffled roots 8.5953 0.9147 25
+shuffled full 9.4758 1.0 0
+shuffled fresh 11.5885 1.2387 4
+shuffled scale 6.2668 0.6546 30
+shuffled select 6.0807 0.6445 30
+shuffled AAfull 9.9181 1.015 14
+shuffled AA110 6.8909 0.7341 30
+shuffled scale/fresh 0.5366 30
+shuffled AA110/AAfull 0.6843 30
+shuffled select/scale 1.0109 14
+requests 9454 mismatches 0

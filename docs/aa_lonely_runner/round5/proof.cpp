@@ -1,4 +1,4 @@
-// c++ -O3 -std=c++17 solve.cpp -o solve && ./solve
+// c++ -O3 -std=c++17 -fopenmp proof.cpp -o proof && ./proof
 #include <algorithm>
 #include <cstdint>
 #include <iostream>

@@ -1,4 +1,4 @@
-"""Reproduce six AA-pi experiments in isolated directories, without changing records."""
+"""Reproduce AA-pi in isolated directories without changing records."""
 import csv
 from fractions import Fraction as F
 import hashlib
@@ -127,4 +127,10 @@ def main():
 
 
 if __name__ == "__main__":
+    import runpy
+    require(__debug__, "Run without -O")
+    later = runpy.run_path(str(ROOT / "verify_later.py"))
+    later["coverage"]()
     main()
+    later["main"]()
+    print(f"PASS rounds 1-{max(later['OUTPUTS'])}")

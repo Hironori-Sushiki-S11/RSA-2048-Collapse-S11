@@ -17,6 +17,23 @@ AA studies how observations and relationships across elements shape a whole, and
 
 [研究理念と評価の原則を読む](docs/AA_EMERGENCE_JA.md) · [AA-πで関係を再利用した実例](AA-pi/round-22/README.md)
 
+## 一意識別から100億桁の完全復元へ
+
+**一意識別では「候補のどれか」を見分けます。** [52個の整数を使った実験](https://github.com/Hironori-Sushiki-S11/IKERUSIKI-Adaptive-Address-Huge-Integers#results)では、観測結果が同じで見分けられない組が、観測を重ねると1,326組から4組、最後に0組になりました。
+
+**完全復元では「数字がどんな順に並んでいたか」を一桁ずつ再現します。** AA29では、決めた規則で生成した数字列を、復元中に参照できる仕組み（Sensor）に問い合わせ、その答えを使って数字列を組み立てました。元の列と直接比べたところ、**100億桁すべてが一致し、不一致は0桁**でした。100億は再現した桁数を表します。
+
+では、一般の整数 N から素因子も分かったのでしょうか。例えば、数字の「77」を再現することと、与えられた「77」から素因子「7」と「11」を求めることでは、答える問いが違います。AA29で確かめたのは前者です。この結果から、一般の N だけで素因子を求められるとは言えません。
+
+[AA29の再実行報告・全1,000区間の記録](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/main/aa_review/aa29_replay_20261226/README.md)
+
+<details>
+<summary>English</summary>
+
+Identification distinguished all 52 integers in a fixed set. Reconstruction tested whether AA29 could reproduce every digit of a generated sequence using responses from a Sensor that consulted the source during decoding. All 10 billion digits matched. This experiment did not test recovery of prime factors from N alone.
+
+</details>
+
 ## 研究記録と追試
 
 **[三障四魔を越えて、AIたちとたどり着いた100億桁](docs/AA29_RESEARCH_JOURNEY_JA.md)**　2026年12月26日、AA29で合成十進系列100億桁を61.364秒で復元し、全桁一致。蘇 博則がAIたちとの衝突と協力を振り返ります。[再実行報告・生ログ](aa_review/aa29_replay_20261226/README.md)

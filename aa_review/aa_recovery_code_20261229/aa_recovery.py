@@ -45,7 +45,9 @@ def recover_in_range(N, lo, hi):
         remaining=sum(alive); transitions.append(remaining)
     candidates=[lo+i for i,v in enumerate(alive) if v]
     for a in candidates:
-        b2=a*a-N; b=math.isqrt(b2)
+        b2=a*a-N
+        if b2<0: continue
+        b=math.isqrt(b2)
         if b*b==b2:
             p,q=a-b,a+b
             if p*q==N:

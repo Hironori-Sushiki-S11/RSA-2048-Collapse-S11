@@ -1,4 +1,4 @@
-// Full circle, closed arcs. Reuse a subfamily whenever its obstruction number exceeds 12.
+// Full circle, closed arcs. Reuse a subfamily whenever its obstruction number exceeds 11.
 #include <algorithm>
 #include <array>
 #include <cstdint>

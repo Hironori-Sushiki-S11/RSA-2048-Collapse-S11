@@ -1,0 +1,4 @@
+0 fixed extras: cases=1 masks=384 peak=384 nodes=1105 choices=394
+1 fixed extras: cases=384 masks=141025 peak=385 nodes=61718 choices=26984
+2 fixed extras: cases=123072 masks=39885644 peak=385 nodes=36547997 choices=14949279
+3 fixed extras: cases=2796160 masks=837089528 peak=365 nodes=69458056 choices=34020076

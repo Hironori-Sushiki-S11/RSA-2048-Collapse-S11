@@ -63,11 +63,21 @@
 
 Can one radix or a combination of radices represent the exact circumference-to-diameter ratio in finitely many digits? Can that representation give the exact circumference and area for a given diameter? Finite integer-radix expansions, including mixed radices, are rational. Intersecting finitely many digit intervals still leaves positive width around π. Using π itself as the radix assumes the value in advance. [Round 6](round-06/README.md) uses the Gaussian integral as an exact radix. The finite notation relies on an exact value equivalent to √π. The five supporting studies examine motion and approximation bounds.
 
-## 全6回の自動照合
+## 第1〜23回の自動照合
 
-このフォルダで Python 3.12.16 を使い `python3 verify.py` を実行します。[GitHub Actions](../.github/workflows/aa-pi.yml) でも同じ照合を行う設定です。[実行履歴](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/actions/workflows/aa-pi.yml)
+[第21回](round-21/README.md) · [第22回](round-22/README.md) · [第23回の結果](round-23/README.md) · [第23回の条件](round-23/PROTOCOL.md) · [実行履歴](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/actions/workflows/aa-pi.yml)
 
-各回のSHA-256を照合し、一時フォルダで再実行して出力とログを比較します。第2回では誤判定も観測条件の限界を示す結果として保存しています。第4・5回では、別の公式でも π の範囲を検算します。
+リポジトリ直下で Python 3.12.16 を使う。
+
+```sh
+python -m pip install sympy==1.14.0 mpmath==1.3.0
+python -u AA-pi/verify.py
+```
+
+- 第1〜6回は従来のハッシュ、出力とログの照合を継続する。
+- 第7〜23回は各回の一時コピーで出力先を消して再実行し、保存した係数、判定や履歴と照合する。第15回の規則には第14回の保存済み計時を使う。第17回の30進検算、第18回の標準出力照合、第22回の別直径試験を含む。
+- 計時表は試行・方式・順序と非計時列を照合し、時間が正であることを確認する。速度やメモリ量には環境差がある。第23回は保存分と再実行分をそれぞれ監査し、選択履歴と件数も照合する。
+- 新しい `round-*` フォルダを追加するときは [検証一覧](verify_later.py) に実行方法と照合対象を登録する。未登録か欠落があると開始時に停止する。
 
 ---
 

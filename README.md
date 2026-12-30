@@ -50,7 +50,7 @@ AA studies how observations and relationships across elements shape a whole, and
 
 **現代が獲得したものと、その獲得の過程で失ったものとを、ともに包摂する要請からAAが湧現した。**
 
-[研究理念と評価の原則を読む](docs/AA_EMERGENCE_JA.md) · [AA-πで関係を再利用した実例](AA-pi/round-22/README.md)
+[検証の鉄則と事前登録](docs/AA_VERIFICATION_RULES_JA.md) · [研究理念と評価の原則を読む](docs/AA_EMERGENCE_JA.md) · [AA-πで関係を再利用した実例](AA-pi/round-22/README.md)
 
 ## 一意識別から100億桁の完全復元へ
 

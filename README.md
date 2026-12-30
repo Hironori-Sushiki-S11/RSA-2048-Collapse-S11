@@ -2,6 +2,41 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22378466.svg)](https://doi.org/10.5281/zenodo.22378466)
 
+## AAの原理 ―― 折り紙に見る全体調律性
+
+> 折り紙を折るのに中心の数値は無くても現実は折れる。
+>
+> ―― 蘇 博則（Ikeru Hironori）
+
+紙の両端を合わせ、全体の釣り合いが成立するとき、紙そのものが媒質となり、その内に具わる関係性が折り目として顕現する。
+
+部分と全体は相互に関係し、互いの位置と働きを規定し合う。
+
+この原理を、元素ルール媒質・数論媒質・空間媒質に通底するものとして探究するのが、AAの包摂主義・全体調律性である。
+
+**関係が調えば、構造が顕れる。**  
+**構造が顕れれば、位置が定まる。**  
+**全体が部分を顕し、部分が全体を顕す。**
+
+――依正不二・相互互具・全体調律性。
+
+<details>
+<summary>The Origami Principle · English</summary>
+
+> You can fold a sheet of paper in half without knowing the numerical position of its center.
+>
+> — Ikeru Hironori
+
+Bring the two edges together. The paper itself becomes the medium through which their relationship appears as a crease. Each part helps determine the shape of the whole, and the whole in turn gives each part its place and role.
+
+Adaptive Address explores this principle of inclusion and holistic tuning across the underlying rules, number theory, and space.
+
+**When relationships align, structure emerges.**  
+**When structure emerges, position becomes clear.**  
+**The whole reveals the parts, and the parts reveal the whole.**
+
+</details>
+
 **研究の主軸 / Research focus**  
 AAは、数論媒質と空間媒質に通底する「包摂主義・全体調律性」を探究します。個々の働きと相互関係を全体に取り込み、全体の状態を次の個々の観測に生かします。整数はこの働きを検証する対象の一つです。
 
@@ -19,18 +54,18 @@ AA studies how observations and relationships across elements shape a whole, and
 
 ## 一意識別から100億桁の完全復元へ
 
+ある観測で二つの対象を見分けられなかったとき、AAは「どの対象同士が、どの観測で重なったか」を保有情報として残します。第二層は、全体に残る重なりを見て次の観測軸を選びます。新たな観測で違いが分かると、各対象の住所（Address）を更新し、その結果を次の選択に生かします。
+
 **一意識別では「候補のどれか」を見分けます。** [52個の整数を使った実験](https://github.com/Hironori-Sushiki-S11/IKERUSIKI-Adaptive-Address-Huge-Integers#results)では、観測結果が同じで見分けられない組が、観測を重ねると1,326組から4組、最後に0組になりました。
 
 **完全復元では「数字がどんな順に並んでいたか」を一桁ずつ再現します。** AA29では、決めた規則で生成した数字列を、復元中に参照できる仕組み（Sensor）に問い合わせ、その答えを使って数字列を組み立てました。元の列と直接比べたところ、**100億桁すべてが一致し、不一致は0桁**でした。100億は再現した桁数を表します。
-
-では、一般の整数 N から素因子も分かったのでしょうか。例えば、数字の「77」を再現することと、与えられた「77」から素因子「7」と「11」を求めることでは、答える問いが違います。AA29で確かめたのは前者です。この結果から、一般の N だけで素因子を求められるとは言えません。
 
 [AA29の再実行報告・全1,000区間の記録](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/main/aa_review/aa29_replay_20261226/README.md)
 
 <details>
 <summary>English</summary>
 
-Identification distinguished all 52 integers in a fixed set. Reconstruction tested whether AA29 could reproduce every digit of a generated sequence using responses from a Sensor that consulted the source during decoding. All 10 billion digits matched. This experiment did not test recovery of prime factors from N alone.
+Identification distinguished all 52 integers in a fixed set. Reconstruction tested whether AA29 could reproduce every digit of a generated sequence using responses from a Sensor that consulted the source during decoding. All 10 billion digits matched.
 
 </details>
 

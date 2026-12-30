@@ -1,0 +1,10 @@
+hitting set: 1 2 3 5 8 11 23 25 26 27 28 29 30 31
+negative control centers=513 retained=127 peak=127 nodes=3907 choices=1272
+hitting set: 2 7 9 10 12 16 17 19 22 26 28 29 31
+13-speed control centers=513 retained=127 peak=127 nodes=56454 choices=18461
+both large centers=1025 retained=127 peak=127 nodes=4455 choices=1511
+one large centers=426560 retained=29639 peak=131 nodes=299136 choices=114647
+both small centers=25748632 retained=3315453 peak=126 nodes=2396498 choices=1157754
+control and large passed
+256 passed
+32640 passed

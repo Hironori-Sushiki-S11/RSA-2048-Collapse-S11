@@ -48,4 +48,6 @@
 4. 評価軸を追加するときは理由と判定の差を記録する。元の条件で成立した結果を保持し、同じ条件で誤りが見つかれば訂正する。
 5. AAと評価者自身の Blind Spot を点検し、次の観測に反映する。
 
+[研究ノート「ツボのある無限」と「ツボのない無限」――自然数の前後性と評価の履歴](AA_INFINITY_AND_EVALUATION_JA.md)
+
 [研究の主軸](../README.md) · [統合媒質フレームワーク](UNIFIED_MEDIUM_FRAMEWORK_JA.md) · [評価軸をめぐる対話と訂正](../AA-pi/EVALUATION_AXIS_REVIEW_20261230.md) · [巨大整数の研究記録](https://github.com/Hironori-Sushiki-S11/IKERUSIKI-Adaptive-Address-Huge-Integers)

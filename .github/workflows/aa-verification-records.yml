@@ -1,0 +1,32 @@
+name: AA verification records
+on:
+  pull_request:
+    paths:
+      - 'aa_protocol/**'
+      - '.github/workflows/aa-verification-records.yml'
+permissions:
+  contents: read
+jobs:
+  check-records:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check registered plans and completed records
+        shell: bash
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -eu
+          git diff --no-renames --exit-code --diff-filter=MDT "$BASE" HEAD -- aa_protocol/records/
+          for folder in aa_protocol/records/*/; do
+            name=$(basename "$folder")
+            if test -f "$folder/result.json"; then
+              python3 aa_protocol/check.py after "$name"
+            else
+              python3 aa_protocol/check.py before "$name"
+            fi
+          done

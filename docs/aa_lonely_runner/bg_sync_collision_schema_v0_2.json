@@ -1,0 +1,113 @@
+{
+  "schema_version": "0.2.0",
+  "purpose": "AA BG-Sync tentative collision taxonomy; hypotheses are not established causes",
+  "collision_record_contract": {
+    "incident_meta": {
+      "report_id": "string",
+      "report_sha256": "sha256-hex",
+      "math_map_sha256": "sha256-hex",
+      "verdict": "CONTRADICTION | INSUFFICIENT_EVIDENCE",
+      "claimed_value": "any JSON",
+      "observed_value": "any JSON or null"
+    },
+    "structural_cause": {
+      "category": "ARITHMETIC_OR_BOUNDARY_ERROR | SCOPE_OR_EVALUATION_SLIDE | OBSERVATION_AXIS_CONFUSION | PROVENANCE_GAP | UNCLASSIFIED",
+      "established_cause": null,
+      "hypotheses": [
+        "string"
+      ],
+      "hypothesis_status": "NOT_TESTED | TESTED | DISPROVED",
+      "intentional_test_injection": "boolean"
+    },
+    "diff_address": {
+      "target_system": "string",
+      "coordinate": "exact rational string or null",
+      "claimed_domain": "string or null",
+      "verified_domain": "bounded explicit domain or null",
+      "missing_proof_bridge": "string or null"
+    },
+    "feedback_action": {
+      "action": "RECHECK_EXACT_RATIONAL | REQUIRE_GENERAL_PROOF_BRIDGE | REQUIRE_EVIDENCE",
+      "target_state": "MATH_ADDRESS_MAP | RESEARCH_STATE_LEDGER",
+      "status": "pending | done",
+      "non_destructive": true
+    }
+  },
+  "example_records": [
+    {
+      "incident_id": "COL-004",
+      "incident_meta": {
+        "report_id": "REP-004",
+        "verdict": "CONTRADICTION",
+        "claimed_value": {
+          "points": 9
+        },
+        "observed_value": {
+          "points": 8
+        },
+        "report_sha256": "TO_BE_CALCULATED_FROM_SOURCE",
+        "math_map_sha256": "TO_BE_CALCULATED_FROM_SOURCE"
+      },
+      "structural_cause": {
+        "category": "ARITHMETIC_OR_BOUNDARY_ERROR",
+        "established_cause": null,
+        "hypotheses": [
+          "BOUNDARY_STRICTNESS_ERROR",
+          "DUPLICATE_COUNT",
+          "FLOAT_PRECISION_DRIFT"
+        ],
+        "hypothesis_status": "NOT_TESTED",
+        "intentional_test_injection": true
+      },
+      "diff_address": {
+        "target_system": "n=6; speeds=(1,9,10,11,12)",
+        "coordinate": null,
+        "claimed_domain": null,
+        "verified_domain": null,
+        "missing_proof_bridge": null
+      },
+      "feedback_action": {
+        "action": "RECHECK_EXACT_RATIONAL",
+        "target_state": "MATH_ADDRESS_MAP",
+        "status": "pending",
+        "non_destructive": true
+      }
+    },
+    {
+      "incident_id": "COL-005",
+      "incident_meta": {
+        "report_id": "REP-005",
+        "verdict": "INSUFFICIENT_EVIDENCE",
+        "claimed_value": {
+          "general_proof": true
+        },
+        "observed_value": null,
+        "report_sha256": "TO_BE_CALCULATED_FROM_SOURCE",
+        "math_map_sha256": "TO_BE_CALCULATED_FROM_SOURCE"
+      },
+      "structural_cause": {
+        "category": "SCOPE_OR_EVALUATION_SLIDE",
+        "established_cause": null,
+        "hypotheses": [
+          "FINITE_TO_INFINITE_LEAP"
+        ],
+        "hypothesis_status": "NOT_TESTED",
+        "intentional_test_injection": true
+      },
+      "diff_address": {
+        "target_system": "lonely runner conjecture",
+        "coordinate": null,
+        "claimed_domain": "all runner counts and positive integer speed vectors",
+        "verified_domain": "finite n=4..7; speed bounds 1..15; 9828 combinations",
+        "missing_proof_bridge": "theorem for arbitrary n and speeds"
+      },
+      "feedback_action": {
+        "action": "REQUIRE_GENERAL_PROOF_BRIDGE",
+        "target_state": "RESEARCH_STATE_LEDGER",
+        "status": "pending",
+        "non_destructive": true
+      }
+    }
+  ],
+  "safety": "Example hashes are placeholders. Not proof of execution or immutability. Never auto-promote universal proof from finite scope."
+}

@@ -82,7 +82,7 @@ def run():
 
 if __name__=='__main__':
     result=run()
-    with open('/mnt/data/aa_bg_sync_select_v01.json','w',encoding='utf-8') as f:
+    with open('aa_bg_sync_select_v01.json','w',encoding='utf-8') as f:
         json.dump(result,f,ensure_ascii=False,indent=2)
     print(json.dumps({'status':'PASS','relation_count':len(result['held']['relations']),
         'selected':[e['selected'] for e in result['select_history']],

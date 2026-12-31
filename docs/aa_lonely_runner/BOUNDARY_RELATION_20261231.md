@@ -1,0 +1,30 @@
+# 境界関係の再現と Blind Spot (2026-12-31)
+事後記録。事前登録済み実験とは扱わない。一般予想は未証明。
+n=4,5,6,7、相対速度は1〜15からn−1個を選ぶ。分母q=n〜2n+1、分子1〜q−1。整数演算で判定。
+|n|全件|初期残存|GCD正規化で解消|最小速度境界で成立|最大速度境界で成立|全境界で成立（残存中）|
+|---|---:|---:|---:|---:|---:|---:|
+|4|455|13|2|12|13|13|
+|5|1365|17|1|14|17|17|
+|6|3003|43|1|35|42|43|
+|7|5005|32|0|26|32|32|
+全9828件成立。初期残存105件。最大速度境界の例外は n=6, v=(1,9,10,11,12)。速度10の左境界31/60,37/60、速度11の左境界25/66,31/66が成立。速度1,9,12の左境界は不成立。
+## 再現コード（Python 3）
+```python
+from itertools import combinations
+from math import gcd
+from functools import reduce
+for n in range(4,8):
+    def ok(v,j,q):
+        return all(n*min(j*x%q,(-j*x)%q)>=q for x in v)
+    def grid(v):
+        return any(ok(v,j,q) for q in range(n,2*n+2) for j in range(1,q))
+    def edge(v,x):
+        return any(ok(v,n*k+1,n*x) for k in range(x))
+    vs=list(combinations(range(1,16),n-1))
+    bad=[v for v in vs if not grid(v)]
+    norm=[v for v in bad if grid(tuple(x//reduce(gcd,v) for x in v))]
+    fail=[v for v in bad if not edge(v,max(v))]
+    print(n,len(vs),len(bad),len(norm),sum(edge(v,min(v)) for v in bad),len(bad)-len(fail),fail,sum(any(edge(v,x) for x in v) for v in bad))
+```
+## 一般証明との接続
+成立域は閉区間の有限和（孤立点含む）。0は不成立なので非空なら最左端は少なくとも一速度の合格区間の左端 (nk+1)/(nv_i)。したがって全速度の左境界のいずれかが成立することと予想の当該入力での成立は同値。最大速度だけへの限定は上記反例で否定。軸を増やさず速度間の境界関係を調べる。第6回の境界不等式に兆候があるが、一般存在法則は未確定。今回の選択は人間側（ChatGPT）の設計であり第二層の自律選択の実証ではない。過去の報告数値を今回実際に再実行して確認した。

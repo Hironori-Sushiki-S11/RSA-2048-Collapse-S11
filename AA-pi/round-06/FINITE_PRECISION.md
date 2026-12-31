@@ -21,45 +21,110 @@ M の現行規則で円周と面積がともに有限桁となる正の有理数
 ## 証跡
 PR #81 はマージ済み（f64024b1052c0a97650c1184838ee1972f370be9）。確認した GitHub Actions: [AA-pi reproduction](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/actions/runs/52487637538)、[Verify AA Independent Reproduction](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/actions/runs/52487637500) は成功。
 
-対話中に報告された500件および1500件の独立実行については実行証跡が確認できないため、実測成果として登録しない。直径1〜1000のうち円周1000件、面積500件が有限表記可能という件数は上記の必要十分条件から導かれる理論値である。
+[訂正と集計基準](../CHATGPT_CORRECTION_AND_HANDOVER_20261229.md)に従い、[旧版](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/d78632b7d7c857c07cadd52518a603938e3a59ab/AA-pi/round-06/FINITE_PRECISION.md)の除外集計と上位桁だけの照合を以下の全件検査に置き換えた。旧版の時間は性能評価に使わない。
+
+## 全件検査（2026年12月31日）
+
+直径1〜1,000の各整数について円周 C と面積 S を1件ずつ記録した。現行 M で表せない奇数直径の面積も分母に含む。
+
+| 対象 | 全件 | 成立・復号一致 | 表記非成立 | 復号不一致 | 成立率 |
+|---|---:|---:|---:|---:|---:|
+| 円周 | 1,000 | 1,000 | 0 | 0 | 100% |
+| 面積 | 1,000 | 500 | 500 | 0 | 50% |
+| 全出力 | 2,000 | 1,500 | 500 | 0 | 75% |
+
+円周と面積がともに成立した円は **500 / 1,000個（50%）**。直径1では円周は 100_M、面積は π/4 で、面積の係数 1/4 を表記非成立として残す。
+
+第6回の条件に従い、β²=π を前提に、π の係数 q が整数なら M の数字列を作る。復号では右から順に全桁を読み、重み (1, β, β²) に対応する係数を (0, 0, q) と比較する。各出力は rows に係数・表記・復号値・判定を保持する。表記非成立の場合、表記と復号値は None とする。
+
+成立した各数字列の下位2桁を一つずつ 0 から 1 に変更した。1 の位と β の位で各1,500件、計3,000件すべての変化を検出した。この追加検査は全出力の分母に含めない。冒頭の3行は従来の積分区間幅の参考計算で、表示時のみ浮動小数点に変換する。
 
 ## English summary
 Decimal truncation of π necessarily introduces nonzero error under finite numerical precision. The exact Gaussian-integral axis combined with decimal place weights permits finite numeral strings for π and integer multiples of π without decimal truncation during exact coefficient arithmetic. This preserves the same circle constant; it does not change its irrationality. Exact symbolic decimal-coefficient arithmetic is also possible. Physical measurement and numerical evaluation remain subject to finite precision.
 
+The revised check includes all 2,000 outputs for integer diameters 1 through 1,000. All 1,000 circumferences and 500 areas matched after decoding every digit. The remaining 500 areas were unrepresentable under M. Coverage was 75% of outputs and 50% of circles for both quantities together. Separate tests detected all 3,000 single-digit changes in the two lowest positions.
 
-## 独立再実行（2026-12-29）
-上記の過去報告とは別に、Python で実際に以下のコードを実行した。PR #81 の全コードの再実行ではなく、分数演算と混合位取りの独立実装である。
+## 標準出力（Python 3.12.16、アサーション有効）
 
-標準出力:
+集計の順序は（成立・復号一致、表記非成立、復号不一致）。
+
 ```text
 3 0.0023082596701365647
 5 2.1129296468322765e-08
 7 8.995744344506644e-16
-[1000, 500] 0 0.011204514999917592
+C (1000, 0, 0)
+S (500, 500, 0)
+total (1500, 500, 0)
+both 500 / 1000
+detected changes (1, beta) [1500, 1500]
 ```
-円周1000件、面積500件、計1500件の係数復号で不一致0件。総実行時間約0.0112秒（環境依存）。奇数直径の面積500件は現行有限表記の対象外。区間幅の表示のみ浮動小数点に変換し、内部演算は厳密な分数。β²=π の数学的等式を前提とする。
 
-再現コード:
+## 再現コード
+
 ```python
 from fractions import Fraction as F
 from math import factorial
-from time import perf_counter
-s=perf_counter()
-for r in (3,5,7):
-    n=4*r*r+1
-    a=[F(2*r*(-r*r)**k,factorial(k)*(2*k+1)) for k in range(n+1)]
-    lo=sum(a)
-    hi=sum(a[:-1])+F(1,r*2**(r*r))
-    print(r,float(hi*hi-lo*lo))
-c=[0,0]
-errors=0
-for d in range(1,1001):
-    for i,q in enumerate((F(d),F(d*d,4))):
-        if q.denominator!=1:
-            continue
-        w=str(q.numerator)+'00'
-        decoded=sum(int(x)*10**j for j,x in enumerate(reversed(w[:-2])))
-        errors+=decoded!=q
-        c[i]+=1
-print(c,errors,perf_counter()-s)
+
+# ガウス積分の区間幅の参考計算。全件集計とは独立。
+for r in (3, 5, 7):
+    n = 4*r*r + 1
+    a = [F(2*r*(-r*r)**k, factorial(k)*(2*k+1)) for k in range(n+1)]
+    lo = sum(a)
+    hi = sum(a[:-1]) + F(1, r*2**(r*r))
+    print(r, float(hi*hi - lo*lo))
+
+def decode(word):
+    # 1, β, β² の係数を返す。今回の対象は小数点なしの M。
+    if len(word) < 3 or any(x not in "0123456789" for x in word):
+        raise ValueError(word)
+    coeff = [0, 0, 0]
+    for j, x in enumerate(reversed(word)):
+        if j < 2:
+            if x not in "01":
+                raise ValueError(word)
+            coeff[j] = int(x)
+        else:
+            coeff[2] += int(x) * 10**(j-2)
+    return tuple(coeff)
+
+assert decode("100") == (0, 0, 1)
+assert decode("101") == (1, 0, 1)
+assert decode("110") == (0, 1, 1)
+
+rows = {}
+detected = [0, 0]
+for d in range(1, 1001):
+    for kind, q in (("C", F(d)), ("S", F(d*d, 4))):
+        target = (0, 0, q)
+        word = str(q.numerator) + "00" if q.denominator == 1 else None
+        value = None if word is None else decode(word)
+        if word is None:
+            status = "unrepresentable"
+        else:
+            status = "match" if value == target else "mismatch"
+            for j in (0, 1):
+                changed = list(word)
+                changed[-1-j] = "1"
+                detected[j] += decode("".join(changed)) != target
+        rows[d, kind] = (q, word, value, status)
+
+def counts(records):
+    return tuple(sum(row[-1] == s for row in records)
+                 for s in ("match", "unrepresentable", "mismatch"))
+
+assert len(rows) == 2000
+for kind in ("C", "S"):
+    group = [rows[d, kind] for d in range(1, 1001)]
+    print(kind, counts(group))
+    for d, row in enumerate(group, 1):
+        expected = "match" if kind == "C" or d % 2 == 0 else "unrepresentable"
+        assert row[-1] == expected, (d, kind, row)
+
+both = sum(all(rows[d, k][-1] == "match" for k in ("C", "S"))
+           for d in range(1, 1001))
+print("total", counts(rows.values()))
+print("both", both, "/", len(rows)//2)
+print("detected changes (1, beta)", detected)
+assert counts(rows.values()) == (1500, 500, 0)
+assert both == 500 and detected == [1500, 1500]
 ```

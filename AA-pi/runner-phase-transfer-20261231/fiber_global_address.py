@@ -100,7 +100,7 @@ def run():
                             'nonempty_intervals':len(intervals)},
             'sample':[survey[0], survey[-1]],
             'general_proof':'OPEN'}
-    with open('/mnt/data/aa_fiber_global_20261231.json','w') as f:
+    with open('fiber_global_address.json','w') as f:
         json.dump(report,f,ensure_ascii=False,indent=2,sort_keys=True)
     print(json.dumps(report,ensure_ascii=False,sort_keys=True))
 

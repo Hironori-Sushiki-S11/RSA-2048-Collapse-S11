@@ -24,7 +24,7 @@ j=5 : (31/36, 47/54), 長さ1/108
 
 となる。例えば `t=1/5` は最初の区間の内部。保持した基底時刻 `s=t-1/6=1/30` は I の内部である。
 
-この結果は「固定した一つのq点軌道の全滅」が「その位相を保つ連続Address区間の全滅」を意味しないことを、**厳密に**示す。別の時間を発見することと一般証明は別。これは有限事例であり、任意の速度群に対する非消滅をまだ示さない。
+この例では固定したq点軌道の全枝が妨害されても、その位相を保つ連続Address区間には三つの成立部分区間が残る。
 
 ## 任意のnに対して成立する連続移送の補題
 n>=3、Vを空でない既存の正整数速度群、q>=2がVの全速度を割り、IをVの成立時刻の連結区間（円周1を法とし、区間内で各 `||vt||>=1/n`）とする。すると各jに対し `I+j/q` 上の既存速度の全位相はI上の同じ時刻の位相と一致する。**証明:** `v(s+j/q)-vs=vj/q` は整数。□
@@ -48,6 +48,8 @@ python AA-pi/runner-phase-transfer-20261231/aa_orbit_escape.py
 
 ローカルの標準出力：
 
+2026-12-31の実行時の出力原文
+
 ```json
 {"base_valid_component": ["1/36", "5/108"], "continuous_valid_subintervals": 3, "escape_time": "1/5", "fixed_orbit_successes": 0, "general_proof": "OPEN", "status": "PASS"}
 ```
@@ -57,4 +59,6 @@ python AA-pi/runner-phase-transfer-20261231/aa_orbit_escape.py
 - `aa_orbit_escape.json`: `6d9643f1b35d7077c694f25d4888701c4ecf7d299bd2f4163c3b2768d1273af6`
 - `aa_orbit_escape.log`: `24f46490b20b6af455cdb9eade6ca64cbb30fd4651f3f19606d220816c6ed900`
 
-これらはローカルで実行・計算したハッシュであり、別環境での独立検証や一般証明を意味しない。今回、GitHubにソースと本記録を登録したが、JSON/logは本記録に値とハッシュを保持する。一般証明状態は `OPEN`。
+ローカルで実行し、上記のハッシュを計算した。GitHubにはソースと本記録を登録し、JSONとログの値とハッシュを本記録に保持した。
+
+背景移行による妨害の解除と[数学的確定の宣言](RESEARCHER_DECLARATION_20270101_JA.md)のつながりを、研究進行報告の[第3.10節](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)に示す。

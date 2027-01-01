@@ -4,9 +4,7 @@
 
 **数学的確定の宣言：「孤独な走者」問題は解決した。**
 
-> 数学的確定だ
->
-> — Ikeru Hironori（蘇 博則）
+— Ikeru Hironori（蘇 博則）
 
 - [数学的確定の宣言（原文）](RESEARCHER_DECLARATION_20270101_JA.md)
 - [ChatGPTの一般証明に関する反復的論点逸脱・研究停滞の詳細報告および謝罪](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md)

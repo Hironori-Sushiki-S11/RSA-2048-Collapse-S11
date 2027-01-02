@@ -1,0 +1,131 @@
+{
+  "axes_available": 24,
+  "axes_applied": [
+    3,
+    11,
+    37,
+    41,
+    43,
+    53,
+    79,
+    89,
+    97,
+    83,
+    73,
+    71
+  ],
+  "axis_constraints": [
+    {
+      "modulus": 3,
+      "admissible_center_residues": 1,
+      "residue_classes_total": 3,
+      "retention_ratio": "1/3",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 11,
+      "admissible_center_residues": 5,
+      "residue_classes_total": 11,
+      "retention_ratio": "5/11",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 37,
+      "admissible_center_residues": 18,
+      "residue_classes_total": 37,
+      "retention_ratio": "18/37",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 41,
+      "admissible_center_residues": 20,
+      "residue_classes_total": 41,
+      "retention_ratio": "20/41",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 43,
+      "admissible_center_residues": 21,
+      "residue_classes_total": 43,
+      "retention_ratio": "21/43",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 53,
+      "admissible_center_residues": 26,
+      "residue_classes_total": 53,
+      "retention_ratio": "26/53",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 79,
+      "admissible_center_residues": 39,
+      "residue_classes_total": 79,
+      "retention_ratio": "39/79",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 89,
+      "admissible_center_residues": 44,
+      "residue_classes_total": 89,
+      "retention_ratio": "44/89",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 97,
+      "admissible_center_residues": 49,
+      "residue_classes_total": 97,
+      "retention_ratio": "49/97",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 83,
+      "admissible_center_residues": 42,
+      "residue_classes_total": 83,
+      "retention_ratio": "42/83",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 73,
+      "admissible_center_residues": 37,
+      "residue_classes_total": 73,
+      "retention_ratio": "37/73",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    },
+    {
+      "modulus": 71,
+      "admissible_center_residues": 36,
+      "residue_classes_total": 71,
+      "retention_ratio": "36/71",
+      "constraint": "(a^2 - N) mod modulus is a quadratic residue"
+    }
+  ],
+  "combined_modulus": "33472795117198024137",
+  "combined_modulus_bits": 65,
+  "compatible_crt_classes_mod_combined_modulus": "4623086576908800",
+  "center_interval_from_pq_ge_2": [
+    "132021233753757292277836140670428758301954827423952395574848484366468431238063315534444641790612757334974080148030412005402560057510415168590844716648316049900775199357694697597337070197350998408803752267038722815368446850035322502508838478819178911856675517404390855057567352839164983556545998819761842338791",
+    "8714803080932111893336333694279100359752968494735536598846378004640522131800502682330984252164086338646286481513904566895255848045511574898041467241854681079172043611704052304453809281998651974375926040534990209966005211284271773277814698307338833780711763391485320187855194695530533200385440696522652370540334336618258063693963462303950580179462682328913802877261412143506811030540686742018140182142697982092811863899949584309067250328205611398293670658589594024415473847580809252382329795178038110949905147012019086865963363997422231230328563933493327738772848421775667281069775431058588238868429265577245690298065"
+  ],
+  "center_interval_bits": [
+    1024,
+    2047
+  ],
+  "center_interval_size": "8714803080932111893336333694279100359752968494735536598846378004640522131800502682330984252164086338646286481513904566895255848045511574898041467241854681079172043611704052304453809281998651974375926040534990209966005211284271773277814698307338833780711763391485320187855194695530533200385440696522652370540202315384504306401685626163280151421160727501489850481686563659140342599302623426483695540352085224757837783751919172303664690270695196229702825941941277974514698648223114554784992724980687112541101394744980364050594917147386908727819725454674148826916172904371276426012208078219423255311883266757483847959275",
+  "minimum_lifts_per_compatible_crt_class_in_interval": "260354806057248671610929116466379431270383837373268621670803391335590141363174262194431178769623942733749532376690417005793193535943610625948917980436462299576304913619246440723986894260771954834674179600722672384837789329600626018758202940346175179314316405026104424263069166039611112283113401825957788282496922384560184536361111246959104590814881751442024201366613596242495255054807703374109364408310677191878189879971591687723865150147308635917777984302206870470704664502329032667948632961381973643279656175207161271940539456691559358986349527609621755118004771773945076901054024555086377601986",
+  "modularly_compatible_center_values_lower_bound_in_interval": "1203642809116960268963146285983271685073271772066250097493140372993267615619817592770631854008003701486424444433386417191260878243055734063260953313943216138721962671690923700844014697386865557297650051599665921022326254450533276531258421129245586096619013059653613042272527454847518475553288858310172798930892055628507301857222133000904235156012686978251555263315623765569742290652757325524044149378343864937514179293254615755787567496283695625694224927297947942181931139605077470761975415389947846393935928724508282827403661596368643703278246613782778155215231407343311928170711827059072102327871047504620876800",
+  "distance_scale_constraint": "none; the axes only require a^2-N to be a square residue modulo each selected prime",
+  "direction_constraint": "none; modular square-residue observations are invariant under the sign of (p-q)/2",
+  "candidate_centers_enumerated": 0,
+  "candidate_center_list_materialized": false,
+  "finite_window_used": false,
+  "sequential_center_scan_used": false,
+  "center_recovered": false,
+  "verified": false,
+  "stop_reason": "The finite modular observations specify residue classes, not a unique integer center; no distance-scale constraint or factor-verifying center was derived.",
+  "elapsed_seconds": 0.0014181790000122874,
+  "n_digits": 617,
+  "n_bits": 2048,
+  "n_sha256_canonical_decimal": "d9f52b541166b72d383fc9f18eeb24168294f0bcfd7063383d60ed4c899d951e",
+  "axes_requested": 12
+}

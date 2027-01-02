@@ -41,3 +41,7 @@ experiment.py: OK
 ```
 
 Automated verification on a clean environment runs via GitHub Actions: `.github/workflows/verify.yml`.
+
+## 観測範囲の指定
+
+要請するのは人間であり、観測範囲は人間が指定する。`run_range(N, lo, hi)` は指定された範囲 `[lo, hi)` の中で、観測軸の自律選択・履歴再利用・非破壊保持により候補を絞り、`pq=N` 検証を通る復元を返す。範囲の指定自体は入力情報として会計する。

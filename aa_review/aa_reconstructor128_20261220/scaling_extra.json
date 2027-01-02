@@ -1,0 +1,175 @@
+{
+  "summary": {
+    "digits": 15,
+    "node_limit": 20000000,
+    "samples": 20,
+    "success": 20,
+    "aborted": 0,
+    "median_nodes_all": 5892593.5,
+    "median_nodes_success": 5892593.5,
+    "max_nodes_success": 10397171,
+    "all_successes_verified": true
+  },
+  "cases": [
+    {
+      "N": 200337240559163,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 3911445,
+      "elapsed_ms": 731.471,
+      "verified": true
+    },
+    {
+      "N": 377458007259629,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 7689460,
+      "elapsed_ms": 1385.87,
+      "verified": true
+    },
+    {
+      "N": 507829402769851,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 7506790,
+      "elapsed_ms": 1326.84,
+      "verified": true
+    },
+    {
+      "N": 609274942878467,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 7441742,
+      "elapsed_ms": 1321.07,
+      "verified": true
+    },
+    {
+      "N": 348738997865879,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 2648339,
+      "elapsed_ms": 423.971,
+      "verified": true
+    },
+    {
+      "N": 346841222448277,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 7866229,
+      "elapsed_ms": 1463.54,
+      "verified": true
+    },
+    {
+      "N": 687251912101589,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 6396326,
+      "elapsed_ms": 1179.27,
+      "verified": true
+    },
+    {
+      "N": 289764035973551,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 6776888,
+      "elapsed_ms": 1237.27,
+      "verified": true
+    },
+    {
+      "N": 339651746187011,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 5254989,
+      "elapsed_ms": 909.964,
+      "verified": true
+    },
+    {
+      "N": 403077565152413,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 5874056,
+      "elapsed_ms": 1027.77,
+      "verified": true
+    },
+    {
+      "N": 226662778809083,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 5911131,
+      "elapsed_ms": 1043.19,
+      "verified": true
+    },
+    {
+      "N": 276855281058337,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 3911341,
+      "elapsed_ms": 687.246,
+      "verified": true
+    },
+    {
+      "N": 344883901068169,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 272572,
+      "elapsed_ms": 41.4902,
+      "verified": true
+    },
+    {
+      "N": 131564195867327,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 1560173,
+      "elapsed_ms": 228.126,
+      "verified": true
+    },
+    {
+      "N": 310463264740261,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 6115231,
+      "elapsed_ms": 1083.36,
+      "verified": true
+    },
+    {
+      "N": 335921644751227,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 220177,
+      "elapsed_ms": 33.8467,
+      "verified": true
+    },
+    {
+      "N": 530901760723273,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 10397171,
+      "elapsed_ms": 1896.06,
+      "verified": true
+    },
+    {
+      "N": 277349994676267,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 2667385,
+      "elapsed_ms": 449.218,
+      "verified": true
+    },
+    {
+      "N": 357530559820391,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 2794520,
+      "elapsed_ms": 442.73,
+      "verified": true
+    },
+    {
+      "N": 442239348143279,
+      "exit": 0,
+      "result": "RECONSTRUCTED",
+      "nodes": 7022466,
+      "elapsed_ms": 1256.58,
+      "verified": true
+    }
+  ]
+}

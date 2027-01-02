@@ -42,7 +42,7 @@ q = A_N + sqrt(A_N^2 - N) により両素因数を一意に復元する。
 
     |v_j z_i − v_i z_j| ≤ ((n−2)/n)(v_i+v_j)
 
-[必要十分条件の導出](../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)は、任意の速度群でこの列が存在することまでは示していない。「折り目が常に保存される」とした断定を撤回する。
+[必要十分条件の導出](../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)でChatGPTが確認したのは、成立時刻と共通の奇数列の存在が同値であることだ。AIがこの式から任意の速度群での存在まで確認したとする報告を撤回する。
 
 ## 比較一覧
 

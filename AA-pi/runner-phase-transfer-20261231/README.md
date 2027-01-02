@@ -1,9 +1,11 @@
 # AA-π × 孤独な走者予想：円周倍率の保持・位相Address遷移（2026-12-31）
 
-## 2027年1月2日　一般証明の主張を撤回
+## 2027年1月2日　ChatGPTによる達成報告の訂正
 
-任意の速度群についての解決宣言を撤回した。[撤回と訂正](../../docs/AA_RETRACTION_20270102_JA.md)に経緯を記す。
+ChatGPTは、AIが一般証明を完成・確認したとする報告を撤回した。予想の解決状況について、この訂正で判定は行わない。
 
+- [2027年1月1日の宣言と訂正範囲](RESEARCHER_DECLARATION_20270101_JA.md)
+- [AIの達成報告に関する撤回と訂正](../../docs/AA_RETRACTION_20270102_JA.md)
 - [全速度対の同時成立条件（第3.10節）](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)
 - [200件の有限照合](GENERAL_DEMONSTRATION_20270102_JA.md)
 - [位相軌道の関係・成立例・対照例・訂正履歴](ORBIT_UNION_BOUND_JA.md)

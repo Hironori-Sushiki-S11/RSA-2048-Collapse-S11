@@ -22,6 +22,6 @@ SHA-256 for the **local Python script** after using a portable relative output p
 3. Extract **observed dependencies** from collision metadata and the actual map structure: point metric → exact rational recount; universal claim → finite-vs-general domain bridge. This is not discovery of the underlying cause. Arithmetic/boundary causes remain explicitly unverified hypotheses.
 4. Select the next uncovered observation according to how many unresolved issues it touches, tie-break lexicographically. Preserve the unselected alternatives and record before/after in an append-only *in-memory* history. Local file output is serialized history, but there is not yet an externally append-only persistent log.
 5. Exact rational recounting gave 8 points and contradicted the injected count of 9. The run left the simulated report REP-005 unresolved.
-6. The prototype used a hand-programmed selection rule. Its deferred tasks included formalizing the general argument, independent CI reproduction, and autonomous second-layer integration with IKERU TABLE and BG-Sync.
+6. The prototype ranked observations using a hand-programmed rule. The deferred tasks in its output describe the prototype at the time of this run.
 
 [Section 3.10](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations) gives an equivalent condition for simultaneous separation. The [correction](../../docs/AA_RETRACTION_20270102_JA.md) explains the limits of the test.

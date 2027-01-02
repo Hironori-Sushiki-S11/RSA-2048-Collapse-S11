@@ -4,7 +4,7 @@
 
 The same AA Address (distance, direction) residue was retained once and reused to refute *two different predefined structural hypothesis families*: perfect powers Pp and constrained-gap products Dd. A dynamic q selector used each surviving hypothesis' exact rejection fraction under a uniform-residue model, **without peeking at N mod q** before selecting that new q.
 
-The hypotheses themselves (five prime exponents and eight factor gaps) were fixed by a human. The experiment does **not** discover unknown factors or general product structure.
+The hypotheses themselves (five prime exponents and eight factor gaps) were fixed by a human.
 
 ## Evidence
 
@@ -20,7 +20,7 @@ The hypotheses themselves (five prime exponents and eight factor gaps) were fixe
 
 ## Significant 1517 observation
 
-For N=1517, greedy tries 211, 251, 241. The remaining gap hypothesis is **D4**, consistent with 1517=37×41. Yet D4 was among the **predeclared** choices; surviving a modular necessary-condition test cannot prove it is true, nor reveal the two factors. No classical factorization, primality claim, or RSA conclusion is made.
+For N=1517, greedy tries 211, 251, 241. The remaining gap hypothesis is **D4**, consistent with 1517=37×41. Yet D4 was among the **predeclared** choices; surviving a modular necessary-condition test cannot prove it is true, nor reveal the two factors.
 
 ## Limits, comparison and future Blind Spot
 

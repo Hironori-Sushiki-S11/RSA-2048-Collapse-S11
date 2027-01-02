@@ -22,7 +22,7 @@ This document proves properties of adaptive identification inside the current fi
 - **implementation choices** such as the finite candidate-axis pool and lexicographic Select rule;
 - **empirical outcomes** such as particular Address depths or Collision trajectories.
 
-No result below implies a fixed finite Address for all integers, a universal depth bound, a universal `2..512` guarantee, bit-length-independent arithmetic runtime, RSA factorization, or recovery of arbitrary unknown factors.
+No result below implies a fixed finite Address for all integers, a universal depth bound, a universal `2..512` guarantee, or bit-length-independent arithmetic runtime.
 
 ---
 

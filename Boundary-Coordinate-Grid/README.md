@@ -237,4 +237,4 @@ Efficiency and implementation cross-checks:
 
 These materials concern the current finite-corpus Adaptive Address model and its collision-resolution structure.
 
-They do not claim universal indexing, arbitrary-integer uniqueness, unknown-factor recovery, or bit-length-independent CPU runtime.
+They do not claim universal indexing, arbitrary-integer uniqueness, or bit-length-independent CPU runtime.

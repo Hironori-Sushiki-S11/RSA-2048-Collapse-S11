@@ -1,5 +1,7 @@
 # IKERUSIKI Computational Verification
 
+> Editorial note (2027-01-02). Scope wording has been revised. [Earlier version](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/ea86aa994399a8160e2cbc0e051c4d0c2ebedc36/IKERUSIKI_COMPUTATIONAL_VERIFICATION.md)
+
 ## Verification030 status
 
 Use the second version for the recorded status of Verification030 because it contains an explicit **Pending execution** entry. The first version is retained for comparison and historical traceability. Both contain example output with unfilled fields. Neither supplies a verdict.
@@ -4189,7 +4191,7 @@ where
 p and q are large primes.
 ```
 
-The purpose of this verification is not to claim immediate RSA-2048 factorization.
+
 
 The purpose is to test whether Boundary Coordinate methods can provide useful structural constraints for RSA-type numbers.
 
@@ -4385,7 +4387,7 @@ It investigates whether Boundary Coordinate information can constrain the factor
 
 ## Important Limitation
 
-Verification030 does not claim practical RSA-2048 factorization.
+
 
 Its purpose is to evaluate structural feasibility on controlled semiprime examples.
 
@@ -4440,7 +4442,7 @@ where
 p and q are large primes.
 ```
 
-The purpose of this verification is not to claim immediate RSA-2048 factorization.
+
 
 The purpose is to test whether Boundary Coordinate methods can provide useful structural constraints for RSA-type numbers.
 
@@ -4640,7 +4642,7 @@ It investigates whether Boundary Coordinate information can constrain the factor
 
 ## Important Limitation
 
-Verification030 does not claim practical RSA-2048 factorization.
+
 
 Its purpose is to evaluate structural feasibility on controlled semiprime examples.
 
@@ -5349,7 +5351,7 @@ Discussion
 
 Application002 extends the completed IKERUSIKI Theory from RSA2048-scale semiprimes to significantly larger integers.
 
-The purpose is not to claim integer factorization, but to evaluate whether the structural coordinate framework remains consistent as integer size increases.
+This verification evaluates whether the structural coordinate framework remains consistent as integer size increases.
 
 The investigation focuses on structural scalability.
 

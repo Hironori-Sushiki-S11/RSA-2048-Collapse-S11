@@ -6,7 +6,7 @@
 
 対象は $N=2^E+\delta$ で表した24整数（12ペア）、100,000,001〜100,061,747桁（332,192,811〜332,397,928ビット）。第一層の有限コーパスで、既存の8座標を保持しながら1座標を追加した結果を検証する。巨大な十進列は展開せず、指数と小さな差分から剰余を計算する。
 
-The test uses sparse inputs and a fixed ninth axis. It makes no claim about dense input performance, general factorization, primality testing or RSA cryptanalysis. 汎用素因数分解やRSA暗号解読は主張しない。
+The test uses sparse inputs and a fixed ninth axis. 測定対象は疎な入力と固定した第9軸の組合せです。
 
 ## Key findings / 照合値
 
@@ -79,7 +79,7 @@ v1と同じ24整数・同じ初期8軸から開始し、**1ラウンドで mod 4
 
 各ペアは同じ $\delta$ を持ち、指数差は $7920k$（$1\le k\le12$）。衝突が残る必要十分条件は $\mathrm{ord}_q(2)\mid7920k$ である。31、37、41では位数が7920を割り切る。29、43では7の倍数の $k$ だけが残る。47では位数23と7920が互いに素なので、衝突には $23\mid k$ が必要になる。該当する $k$ はない。この位数計算は選択結果の数理的な検算であり、コードは候補ごとの分離数で判断する。
 
-**検証範囲 / Scope** — ループは指定12ペアを追跡し、最終的な住所の種類数を24整数全体で確認する。この有限集合での第一層の実証であり、単一の未知整数の生成構造の確定、速度優位、汎用素因数分解、RSA暗号解読は主張しない。
+**検証範囲 / Scope** — ループは指定12ペアを追跡し、最終的な住所の種類数を24整数全体で確認する。評価対象は、この有限集合における第一層の識別結果である。
 
 The loop scored six candidate axes and retained one. Starting from the same eight axes as v1, it selected 47 in one round. All 24 sparse inputs had distinct final addresses, with zero replay mismatches. The candidate pool and scoring rule were predefined.
 

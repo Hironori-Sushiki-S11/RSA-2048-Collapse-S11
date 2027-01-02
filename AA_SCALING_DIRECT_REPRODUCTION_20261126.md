@@ -60,6 +60,6 @@ python3 AA_SCALING_ADDRESS_CROSSCHECK_20261126.py
 ```
 
 ## Evidence boundary and next work
-This verifies **finite-corpus one-to-one identification in the specified runs**. It neither claims universal depth 2 nor bit-length-independent CPU cost, unknown-factor extraction, primality of the random corpus, or an RSA-2048 break.
+This verifies **finite-corpus one-to-one identification in the specified runs**. Depth and CPU costs refer to the measured inputs.
 
 This artifact closes the *direct public-code re-execution* item of the current publication evidence ledger. Genuine independent external replication, comparable AA-removed baselines, and complete resource logs remain separate projects and should be evaluated with the same inputs and final decision rule.

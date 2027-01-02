@@ -44,7 +44,7 @@ IKERU TABLE asks how the parts support one another. The stored Addresses reveal 
 | Accuracy | Check uniqueness across all 24 inputs separately from replay using the same formula. |
 | Continuity | Reuse coordinates within a run. Long-term operating costs remain unmeasured. |
 
-**How much additional work can we avoid by using relationships among observations we already hold?** A fair comparison would measure time, memory and unresolved pairs under identical inputs and final checks. These Layer-1 runs establish no universal identification guarantee, general factorization method, RSA break, runtime advantage or energy saving.
+**How much additional work can we avoid by using relationships among observations we already hold?** A fair comparison would measure time, memory and unresolved pairs under identical inputs and final checks. These Layer-1 runs establish no universal identification guarantee, runtime advantage or energy saving.
 
 ## 4. Reproduction and evidence
 

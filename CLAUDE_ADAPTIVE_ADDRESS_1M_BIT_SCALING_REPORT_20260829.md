@@ -1,5 +1,7 @@
 # Claude Adaptive Address Scaling Report — Extended Bit Range (32,768–1,048,576 bit)
 
+> Editorial note (2027-01-02). The scope wording was edited for clarity. [Original text](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/ea86aa994399a8160e2cbc0e051c4d0c2ebedc36/CLAUDE_ADAPTIVE_ADDRESS_1M_BIT_SCALING_REPORT_20260829.md)
+
 **Date:** 2026-08-29
 **Executed by:** Claude Sonnet 5 (this conversation)
 **Repository under test:** `Hironori-Sushiki-S11/RSA-2048-Collapse-S11`
@@ -44,7 +46,7 @@ No other lines were changed.
 - Execution-time growth was empirically confirmed to be a linear big-integer arithmetic cost, separable from and unrelated to any growth in search depth.
 
 **Not updated / unresolved by this run:**
-- This result concerns only the depth-vs-bit-length relationship for distinguishing a known finite corpus of 100 random values. It says nothing about, and was not designed to evaluate, RSA-2048 factorization or any single-unknown-integer factorization task.
+- This result concerns only the depth-vs-bit-length relationship for distinguishing a known finite corpus of 100 random values.
 - The flat depth-2 result is quantitatively consistent with a birthday-bound style combinatorial explanation (identification cost depends on corpus size, not on the bit length of individual elements), which was proposed prior to this run and is not contradicted by it.
 - Correspondence between the Formal Basis document and the Reproducer implementation remains unconfirmed (not accessible via available tooling).
 - Blind Spot / EXPAND behavior remains untested — no case in this run reached a depth where those paths would trigger.

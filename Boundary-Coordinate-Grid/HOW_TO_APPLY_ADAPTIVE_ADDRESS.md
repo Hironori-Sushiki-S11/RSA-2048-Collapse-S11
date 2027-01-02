@@ -182,4 +182,4 @@ Efficiency and implementation notes are provided in:
 
 This guide describes how to transfer the Adaptive Address procedure, operating on a current held-information corpus, to another currently instantiated problem..
 
-It does not claim universal indexing, arbitrary-integer uniqueness, automatic discovery of all useful observables, unknown-factor recovery, or bit-length-independent CPU runtime.
+It does not claim universal indexing, arbitrary-integer uniqueness, automatic discovery of all useful observables, or bit-length-independent CPU runtime.

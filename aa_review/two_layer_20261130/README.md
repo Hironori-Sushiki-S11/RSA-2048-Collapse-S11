@@ -4,7 +4,7 @@ This is a **separate task** from [the 2026-11-29 fixed-SHA review](../REVIEW_TAS
 
 ## Purpose / 目的
 
-Keep **finite-corpus Identity Complete** (Collision Potential Phi = 0) distinct from **multiplicative-generation certification** (PRIME / COMPOSITE / UNRESOLVED). This is a task-relative evidence-status gate; it does **not** claim novel primality, factorization, or factor-blind adaptive axis discovery.
+Keep **finite-corpus Identity Complete** (Collision Potential Phi = 0) distinct from **multiplicative-generation certification** (PRIME / COMPOSITE / UNRESOLVED).
 
 ## Files
 

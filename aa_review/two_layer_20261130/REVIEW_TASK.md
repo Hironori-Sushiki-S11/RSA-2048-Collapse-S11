@@ -12,7 +12,7 @@
 | AA-TL4 | The archived matched comparison on 20006 integer/axis cases produces no difference between decoded AA-residue decisions and direct-residue control decisions; no AA-exclusive generative observable is established by this gate. | Matched implementation/control; scope-limited |
 | AA-TL5 | The constructed pair from known prime 2^1279-1 and a planted composite has identical Address for every axis 2 through 512; the added axis 521 is a post-hoc diagnostic control, not an autonomous Select result. | Constructed counterexample + explicit boundaries |
 
-**Scope:** AA finite-corpus identification is an existing separate research result. This packet tests *task-relative completion evidence for multiplicative structure*, not general RSA factor recovery, novel primality, nor a completed infinite corpus. Unresolved `AA-TL` claims are not grounds to downgrade an unrelated verified result.
+**Scope:** AA finite-corpus identification is an existing separate research result. This packet tests *task-relative completion evidence for multiplicative structure*. Unresolved `AA-TL` claims are not grounds to downgrade an unrelated verified result.
 
 ## Independent review procedure
 

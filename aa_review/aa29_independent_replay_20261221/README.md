@@ -22,5 +22,4 @@ AA evaluation records fixed on 2026-12-21. It resolves the public report's
 
 - The AA29 series is a seeded synthetic decimal series held by a Sensor that
   answers scan/observe queries; observer responses count as input information.
-- This is not restoration of arbitrary external input and not prime
-  factorization.
+

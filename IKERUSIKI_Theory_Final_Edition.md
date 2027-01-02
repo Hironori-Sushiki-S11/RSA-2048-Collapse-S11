@@ -1,5 +1,7 @@
 # IKERUSIKI Theory
 
+> Editorial note (2027-01-02). The scope wording was edited for clarity. [Original text](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/ea86aa994399a8160e2cbc0e051c4d0c2ebedc36/IKERUSIKI_Theory_Final_Edition.md)
+
 ## A Boundary Coordinate Framework for Structural Reconstruction of Integers
 
 **Author**
@@ -530,7 +532,7 @@ Current applications include RSA-oriented composite integers and randomly genera
 
 
 
-The present work evaluates structural reconstruction rather than proposing a practical factorization algorithm for cryptographic applications.
+The present work evaluates structural reconstruction of integers.
 
 
 

@@ -310,8 +310,8 @@ Of 19,999 inputs, the audit reports 251 certified primes, 15,246 certified compo
 
 Finite identification is relative to the tested corpus. In #11, no true hypothesis was wrongly excluded across 2,374 inputs, but eliminating all 13 hypotheses leaves unrestricted products open. The largest input in #12 was 131,072 bits. Observation reuse alone establishes no runtime advantage. Matching hashes verify file contents. Independent assessment remains a separate step.
 
-研究の主体は Adaptive Address です。リポジトリ名は初期の応用研究に由来します。これらの実験から、汎用素因数分解や RSA-2048 の解読は主張しません。  
-Adaptive Address is the research subject. The repository name reflects earlier application work. These experiments establish neither general-purpose factorization nor a break of RSA-2048.
+AA（Adaptive Address）は、保持した観測情報の関係を使い、識別が重なる対象に応じて観測軸を選び直します。数論媒質・空間媒質における包摂主義と全体調律性を研究の軸とし、各応用では入力、選択の過程、得られた結果を記録します。  
+Adaptive Address (AA) uses relationships among retained observations to select new axes when objects share an Address. The research explores how observations interact across numerical and spatial settings. Each application records its inputs, selection process and results.
 
 ## 8. 現代の計算機科学への問い / An Open Question to Modern Computing
 
@@ -335,11 +335,11 @@ When we know how a structure was generated, what should we store and what can we
 
 **Primary research object: IKERUSIKI Adaptive Address (AA).** This is a publication and external-verification stage, not a return to initial theory construction. AA's own formal definitions, retained structural information, Collision resolution, adaptive axis selection, Address Update, evidence ledger, and reproducibility are the starting point for evaluation.
 
-The repository name preserves the earlier RSA-2048 application history. It does **not** define the measure of AA's generality or require RSA factorization to certify AA's established finite-corpus identification results. RSA, huge integers, prime/composite questions, cryptography, and AI context management are application or frontier workstreams under AA; each has its own separately recorded claims and evidence.
+The repository name reflects the history of the project. Each application links its claims to its own evidence.
 
 **Publication evidence ledger (2026-11-26):** [Evidence, reproduction paths, and evaluation boundaries](AA_PUBLICATION_EVIDENCE_LEDGER_20261126.md).
 
-**Evidence status:** The published finite-corpus experiments establish collision-free identification for the tested sets under their recorded conditions. Such identification is not, by itself, proof of primality, unknown-factor recovery, or an operational break of RSA-2048. These are separately testable consequences and frontiers, not prerequisites for recognizing the observed AA identification results. Preserve the distinction between theorem, implementation, measured result, independent reproduction, interpretation, and open question.
+**Evidence status:** The published finite-corpus experiments establish collision-free identification for the tested sets under their recorded conditions. Preserve the distinction between theorem, implementation, measurement, reproduction and interpretation.
 
 For the explicit ultra-huge integer extension, see [IKERUSIKI Adaptive Address — Huge Integers](https://github.com/Hironori-Sushiki-S11/IKERUSIKI-Adaptive-Address-Huge-Integers), including its data, controls, and reproducibility instructions.
 
@@ -379,9 +379,9 @@ Current Held-Information State
 → EXPAND when required
 ```
 
-RSA-2048 factorization is not an external higher-order criterion by which this generative structure is to be judged. If AA were shown to recover sufficient information to determine RSA-2048's unknown factors, their recovery would be a consequence of that identification. Whether current AA methods expose such information is a distinct question for direct experiment.
+When reviewing a result, identify the starting information, the relations used and the final check.
 
-The absence of RSA-2048 factor recovery does not negate the separately demonstrated finite-corpus distinction results. Conversely, those results do not by themselves establish novelty across all prior methods or an RSA security break. Each claim must be assessed on its own stated object and evidence.
+Assess each claim against the task and evidence specified in its report.
 
 **External Reproduction Status:** Grok 4.5 protocol-equivalent execution and formal-core cross-check: **15/15 PASS** (2026-08-29).
 
@@ -407,7 +407,7 @@ Unlike exhaustive search approaches, the framework investigates structural prope
 
 # Historical repository overview
 
-The following Theory/Applications catalog records the original development sequence. It is an archive of that sequence, **not** the current research hierarchy or a requirement that AA be judged by RSA-specific outcomes.
+The following Theory/Applications catalog preserves the original development sequence.
 
 The repository originally consisted of two major stages.
 

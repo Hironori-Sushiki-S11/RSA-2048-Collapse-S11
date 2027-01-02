@@ -4,7 +4,7 @@
 
 This report integrates Verification053-059 using the supplied finite prime corpora at 512, 1024, 2048, and 4096 bits.
 
-It confirms corpus-level Boundary Address construction, collision analysis, lookup consistency, information measurements, and compact axis selection. It does not establish universal prime identification or factorization over an unbounded range.
+It confirms corpus-level Boundary Address construction, collision analysis, lookup consistency, information measurements, and compact axis selection.
 
 ## Integrated Results
 

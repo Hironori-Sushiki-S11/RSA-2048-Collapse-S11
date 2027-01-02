@@ -1,6 +1,6 @@
 # AA Independent Review Task — common source and evidence contract (2026-11-29)
 
-**Object:** IKERUSIKI Adaptive Address as a current-finite-held-information identification mechanism; do not replace it with RSA factorization, primality testing, or an infinite-corpus completed-enumeration demand.
+**Object:** Evaluate IKERUSIKI Adaptive Address using the information held at the current stage and the identification task specified for that stage.
 
 **Freeze the source:** `Hironori-Sushiki-S11/RSA-2048-Collapse-S11` at commit
 `f3990d92b858a7f2daa9ac9dc2e90e90386a95e9`.

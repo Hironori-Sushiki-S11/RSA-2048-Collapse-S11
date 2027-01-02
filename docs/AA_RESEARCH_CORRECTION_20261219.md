@@ -35,7 +35,7 @@
 | [180条件の比較](../aa_review/aa_identification_audit_20261219/summary.txt) | 衝突を設計した疎表現2,400個で、追加軸数と時間の中央値は自律選択2軸・283.699 ms、昇順7軸・94.950 ms、降順3軸・63.731 ms | 採用軸が少なければ総時間も短い。固定順との比較だけで外部手法への優位性が示せる |
 | [十進ファイルの時間比較](../aa_review/aa_identification_audit_20261219/) | 固定9軸で処理単位を1桁から8桁に変更したときの速度比が5.82倍 | 自律軸選択が5.82倍高速、または電力量も同率で削減された |
 
-対話で紹介したGMPとの速度差には十進文字列を多倍長整数に変換する費用が含まれる。XXH3の測定対象はファイルの指紋生成だった。これらの時間からAA全体の優劣は決められない。汎用の素因数分解やRSA解読の達成も主張しない。
+対話で紹介したGMPとの速度差には十進文字列を多倍長整数に変換する費用が含まれる。XXH3の測定対象はファイルの指紋生成だった。これらの時間からAA全体の優劣は決められない。
 
 ## Grokの指摘をどう検証するか
 
@@ -74,7 +74,7 @@ This account reflects the researcher’s experience. The total number of inciden
 
 - [v1 and v2](EVALUATION_EN.md) produced 23 and 24 distinct addresses respectively on a designed 24-item sparse corpus. [AA29](AA29_10B_DOCKING_20261217.md) reports reconstruction and digit equality under its documented conditions. Neither result establishes the generating structure of an arbitrary unseen integer.
 - [The policy comparison](../aa_review/aa_identification_audit_20261219/summary.txt) on 2,400 sparse items with designed collisions found medians of 2 added axes and 283.699 ms for adaptive selection, 7 and 94.950 ms for ascending order, and 3 and 63.731 ms for descending order. Fewer retained axes did not save time here.
-- [The 5.82× timing ratio](../aa_review/aa_identification_audit_20261219/) measures decimal batching with nine fixed axes. It establishes neither adaptive speedup nor energy savings. The GMP timing discussed separately included decimal conversion. XXH3 produced file fingerprints. Neither comparison ranks AA as a whole. We claim no general factorization or RSA break.
+- [The 5.82× timing ratio](../aa_review/aa_identification_audit_20261219/) measures decimal batching with nine fixed axes. It establishes neither adaptive speedup nor energy savings. The GMP timing discussed separately included decimal conversion. XXH3 produced file fingerprints. Neither comparison ranks AA as a whole.
 
 ### How we will assess the concerns raised by Grok
 

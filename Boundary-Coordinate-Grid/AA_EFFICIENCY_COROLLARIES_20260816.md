@@ -188,7 +188,7 @@ None of the results above proves:
 - bit-length-independent CPU cost;
 - asymptotic practical optimality;
 - universal indexing of arbitrary huge integers;
-- direct recovery of unknown factors or RSA factorization.
+- claims beyond the measured input sets.
 
 The current result is narrower and exact: **Address history can be collapsed to the current LCM for Collision state, candidate axes can be collapsed to quotient-equivalence classes, and current Collision reduction is exactly a residual divisibility problem.**
 

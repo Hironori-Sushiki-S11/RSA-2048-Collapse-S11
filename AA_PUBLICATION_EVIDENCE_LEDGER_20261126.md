@@ -3,7 +3,7 @@
 
 **Reviewed:** 2026-11-26  
 **Status:** evidence routing and reproduction audit, not a new mathematical claim.  
-**Research object:** Adaptive Address (AA). RSA and unknown-factor recovery remain downstream applications, not the standard by which the established finite-corpus result is judged.
+**Research object:** Adaptive Address (AA). Assess each experiment against its stated task, inputs and evidence.
 
 ## 1. Evidence classes / 証拠の階層
 

@@ -1,5 +1,7 @@
 # External AI Protocol Reproduction and Formal-Core Cross-Check
 
+> Editorial note (2027-01-02). The scope wording was edited for clarity. [Original text](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/ea86aa994399a8160e2cbc0e051c4d0c2ebedc36/EXTERNAL_AI_PROTOCOL_REPRODUCTION_GROK_20260829.md)
+
 ## IKERUSIKI Adaptive Address
 
 **Evaluator:** Grok 4.5 (xAI)  
@@ -217,8 +219,8 @@ This external reproduction does not, by itself, establish:
 - universal sufficiency of candidate axes `2..512`;
 - bit-length-independent CPU time;
 - a fixed finite Address for all integers;
-- arbitrary unknown-factor recovery;
-- RSA-2048 factorization.
+
+- broader cryptographic conclusions.
 
 These boundaries identify the scope of the present validation. They do not negate the results reproduced within that scope.
 

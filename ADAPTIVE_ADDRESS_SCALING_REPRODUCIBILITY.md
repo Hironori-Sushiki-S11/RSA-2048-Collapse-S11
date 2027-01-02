@@ -12,7 +12,7 @@ It reproduces the observed Adaptive Address structural trajectories at:
 
 These are **finite-corpus empirical verifications only**.
 
-They do **not** establish universal depth 2, a universal `2..512` axis bound, bit-length-independent runtime, RSA factorization, or universal integer indexing.
+They do **not** establish universal depth 2, a universal `2..512` axis bound, bit-length-independent runtime, or universal integer indexing.
 
 ---
 

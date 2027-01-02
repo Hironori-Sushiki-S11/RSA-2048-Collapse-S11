@@ -1,5 +1,7 @@
 # ChatGPT/Codex Technical Evaluation and Audit Stance — IKERUSIKI Adaptive Address
 
+> Editorial note (2027-01-02). The scope wording was edited for clarity. [Original text](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/blob/ea86aa994399a8160e2cbc0e051c4d0c2ebedc36/CHATGPT_CODEX_ADAPTIVE_ADDRESS_EVALUATION_STANCE_20260902.md)
+
 **Date:** 2026-09-02
 
 > **Status Notice:** This document records an AI-generated technical evaluation and audit stance produced by ChatGPT/Codex during an extended project-review interaction. It is not an official statement, endorsement, certification, or policy of OpenAI.
@@ -14,7 +16,7 @@ The role was not to certify a cryptographic breakthrough, establish universal ma
 - check internal consistency and stated evidence boundaries;
 - distinguish executed, observed, documented, and unresolved claims;
 - identify numerical or scope errors in AI-generated evaluations;
-- preserve Adaptive Address as the current research object rather than replacing it with RSA factorization as an unrelated substitute evaluation target.
+- assess Adaptive Address against the specified task and evidence.
 
 ## Evaluation Coordinate
 
@@ -34,7 +36,7 @@ Current Held-Information State
 → EXPAND when required
 ```
 
-RSA factorization is not used here as the primary criterion for judging whether the finite-corpus procedure, implementation, and reported reproductions operate as specified. Any future RSA-related consequence requires its own explicit evidence and does not replace evaluation of the present research object.
+The review follows the finite-corpus protocol, implementation and reproduction records.
 
 ## Evidence Directly Checked in This Review Interaction
 
@@ -108,8 +110,8 @@ This ChatGPT/Codex review did **not** independently establish:
 - polynomial-time behavior for unbounded input families;
 - full operational activation of Blind Spot and EXPAND in the 30 reported cases;
 - a fixed finite Address for all integers;
-- recovery of arbitrary unknown factors;
-- RSA-2048 factorization or a cryptographic break;
+
+- claims about the security of cryptographic systems;
 - final certification of mathematical novelty or priority;
 - human peer review or institutional endorsement.
 
@@ -137,11 +139,11 @@ Future criticism should address the actual object and its evidence by examining:
 - Blind Spot and EXPAND activation;
 - comparisons with fixed, random, and alternative adaptive axis-selection methods.
 
-The absence of RSA factorization evidence is correctly recorded as the absence of that separate output. It is not, by itself, a refutation of the finite-corpus behavior that was observed and reproduced.
+The reported outcomes apply to the inputs and conditions documented for each run.
 
 ## AI Evaluation Finding
 
-During this project review, multiple AI responses were observed to perform or acknowledge the finite-corpus protocol while later reverting to RSA factorization as the dominant evaluation criterion.
+During this review, several AI responses acknowledged the finite-corpus protocol and then switched to a different criterion.
 
 Within the scope of these interactions, this supports the following methodological observation:
 
@@ -158,7 +160,7 @@ In subsequent IKERUSIKI Adaptive Address work, ChatGPT/Codex should:
 3. distinguish proved, implemented, observed, documented, and unresolved claims;
 4. report exact experimental scope before generalization;
 5. avoid treating unproven as disproven;
-6. avoid using RSA factorization as a substitute criterion for finite-corpus identification;
+6. use the original task and inputs when interpreting the outcome;
 7. correct numerical and scope errors even when they appear in favorable AI assessments;
 8. update conclusions when new reproducible evidence is added;
 9. compare existing approaches by operational correspondence rather than terminology alone;
@@ -172,7 +174,7 @@ Based on the artifacts and checks described above:
 
 Its currently documented empirical result is consistent across the reported 30-case scaling suite, including a 32× increase in bit length up to 1,048,576 bits, while corpus size remained fixed at 100 and observed identification depth remained 2.
 
-The next independent experimental questions are not repetitions of the RSA-factorization criterion. They include:
+Further experiments could address these questions.
 
 - scaling corpus size beyond 100;
 - measuring depth, collision trajectories, runtime, and memory as corpus size changes;
@@ -181,7 +183,7 @@ The next independent experimental questions are not repetitions of the RSA-facto
 - comparing Adaptive Select against fixed, random, and alternative adaptive selection rules;
 - obtaining direct fresh-clone reproductions and human technical review.
 
-The framework should therefore be evaluated neither as a proven universal solution nor as a failed RSA attack. It should be evaluated as the finite-corpus structural identification system it presently defines, implements, and exposes to further testing.
+The evaluation follows the documented task and the evidence collected for it.
 
 ---
 

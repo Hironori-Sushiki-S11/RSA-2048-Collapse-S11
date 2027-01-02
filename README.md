@@ -1,7 +1,5 @@
 # IKERUSIKI Adaptive Address (PureAA)
 
-> **2027年1月2日　ChatGPTによる報告の訂正**　ChatGPTは、AAによるAIの自律制御を実証したとの報告と、孤独な走者予想の一般証明をAIが完成・確認したとの報告を撤回します。訂正の対象はAI自身の達成報告に限ります。[撤回の理由と範囲](docs/AA_RETRACTION_20270102_JA.md)
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22378466.svg)](https://doi.org/10.5281/zenodo.22378466)
 
 ## AAの原理 ―― 折り紙に見る全体調律性
@@ -596,3 +594,6 @@ This published experiment extends Adaptive Address to Mersenne primes and larger
 
 The repository provides code, full addresses, measured results, validation records, and reproduction instructions.
 
+---
+
+AI対話・経緯記録は [archive/ai_interaction_logs/](archive/ai_interaction_logs/README.md) に保全しています。

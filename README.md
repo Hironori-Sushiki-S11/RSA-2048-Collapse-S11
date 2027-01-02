@@ -483,7 +483,7 @@ The v1.0 milestone below preserves the original completion labels. Current evide
 
 Published v1.0 material, historical reports for Applications001–004, the DOI, and externally reported reproduction records are retained as historical milestones. Current work prioritizes independent reproducibility, precise evidence accounting, adaptive Address and EXPAND behavior, and new huge-integer / AI-context applications.
 
-The long-term objective is an extensible framework for structural identification, rather than optimization toward a fixed RSA benchmark.
+The long-term objective is an extensible framework for structural identification.
 
 ---
 

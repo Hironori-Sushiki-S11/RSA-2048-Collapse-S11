@@ -265,7 +265,7 @@ These components form the theoretical basis for the computational applications p
 
 Application001 proposes an evaluation of the framework on RSA2048-oriented composite integers.
 
-The objective is not to factor RSA2048 through a new cryptographic algorithm, but to demonstrate that Boundary Coordinates preserve sufficient structural information for candidate reconstruction.
+The proposed study asks which structural information the boundary coordinates preserve.
 
 ---
 

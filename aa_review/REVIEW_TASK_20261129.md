@@ -26,7 +26,7 @@ Use these **exact IDs, propositions and scope** in each independent packet; the 
 | AA-F2 | Under the explicitly stated fair, unbounded prime EXPAND schedule, the formal model eventually separates a fixed finite Collision state. | Model-level termination; not a runtime bound |
 | AA-E1 | The public scaling reproducer specifies 15 deterministic archived structural test cases for 32,768 / 65,536 / 131,072 bits, and compares axes and collision trajectories to their recorded expectations. | Implementation and reported conditions |
 | AA-R1 | GitHub Actions run 46259368775 executed that public reproducer and logged 15/15 matching structural outputs with depth 2 and zero final Collision. | Reproduction run only; does not imply generic 2-depth guarantee |
-| AA-B1 | Finite-corpus collision-free distinction by itself provides a general primality decision method or unknown RSA factor recovery. | This is a **separate implication to assess**, not a substitute research target |
+| AA-B1 | What does collision-free identification establish for the tested corpus? | Specify the input set, the retained coordinates and the final identification check. |
 
 Use each claim's `proposition` field exactly as in the table. Put the actual constraints/source interpretation you used in `conditions` and divergence layer in `layer`. Assess `SUPPORTED`, `CONTRADICTED`, `NOT ESTABLISHED` or `NOT ASSESSED` from inspected sources. In particular, do not turn absence of proof into `CONTRADICTED` without contradictory evidence.
 

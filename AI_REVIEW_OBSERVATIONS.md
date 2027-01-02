@@ -64,7 +64,7 @@
 **Self-correction**:
 - Collapse expression clarification: ✓ Revised and clarified
 - "Code not executed" declaration: ✓ Revised and clarified  
-- RSA factorization-centric evaluation axis: Remained (not revised)
+- The reviewer retained the original application-specific criterion during the review.
 
 **Reproducer execution capability**: Unavailable in current environment (explicitly stated)
 

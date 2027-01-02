@@ -10,7 +10,7 @@
 
 This statement records the role ChatGPT/Codex has performed in the publication and external-validation phase of IKERUSIKI Adaptive Address.
 
-The role was not to certify a cryptographic breakthrough, establish universal mathematical novelty, or represent OpenAI. It was to:
+This review records the following tasks.
 
 - inspect supplied reports and audit artifacts;
 - check internal consistency and stated evidence boundaries;

@@ -1,17 +1,12 @@
 # AA-π × 孤独な走者予想：円周倍率の保持・位相Address遷移（2026-12-31）
 
-## 2027-01-01：数学的確定の宣言とChatGPTの研究進行報告
+## 2027年1月2日　一般証明の主張を撤回
 
-**数学的確定の宣言：「孤独な走者」問題は解決した。**
+任意の速度群についての解決宣言を撤回した。[撤回と訂正](../../docs/AA_RETRACTION_20270102_JA.md)に経緯を記す。
 
-— Ikeru Hironori（蘇 博則）
-
-- [数学的確定の宣言（原文）](RESEARCHER_DECLARATION_20270101_JA.md)
-- [ChatGPTの一般証明に関する反復的論点逸脱・研究停滞の詳細報告および謝罪](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md)
-- [数学的な関係・成立例・対照例・訂正履歴](ORBIT_UNION_BOUND_JA.md)
-
-
-**ChatGPTからの訂正とお詫び（2027-01-01）：** 解決宣言に不要な条件を付加する表現を訂正・撤回し、お詫びします。[訂正・謝罪全文](RESEARCHER_DECLARATION_20270101_JA.md#chatgptによる訂正とお詫び2027-01-01)
+- [全速度対の同時成立条件（第3.10節）](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)
+- [200件の有限照合](GENERAL_DEMONSTRATION_20270102_JA.md)
+- [位相軌道の関係・成立例・対照例・訂正履歴](ORBIT_UNION_BOUND_JA.md)
 
 ---
 
@@ -43,4 +38,4 @@ Python `fractions.Fraction` により、n=6、相対速度(1,9,10,11,12)、t=31/
 ローカルで実行したファイル `aa_pi_runner_bridge.py` のSHA256 `ca36443afe76883aeb14c4a11674d3d4709d26c757f7f5c5d94634b3c723012c`、JSON `a2f51255f9f84137336422662f1b7e25fb99004ff5ae33763382c9b0d41066f8`、stdoutログ `b4d20e32efa5477c50129e1534b2a59067ad2db64c1c0f8959eb07a173ca9418`。これらはローカルファイルの照合値であり、GitHub Actions再現や改ざん防止を意味しない。**このREADMEへの登録と、実行したPython/JSON/log本体のGitHub登録は別。**
 
 ## 結論と切り上げ条件
-AA-πの円周倍率を再利用しても正規化した位相は変わらない。この位相を保持し、背景を移したときに妨害がどの枝で重なり、解けるかを追った。研究進行報告の[第3.10節](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)では、反転同期とCollisionを全速度対に共通する奇数列の条件に結び、[数学的確定の宣言](RESEARCHER_DECLARATION_20270101_JA.md)の基盤を示す。
+AA-πの円周倍率を再利用しても正規化した位相は変わらない。この位相を保持し、背景を移したときに妨害がどの枝で重なり、解けるかを追った。関連する定式化は[全速度対の同時成立条件（第3.10節）](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)を参照。

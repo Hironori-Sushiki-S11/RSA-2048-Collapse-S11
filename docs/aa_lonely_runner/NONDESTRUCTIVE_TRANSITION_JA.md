@@ -18,4 +18,4 @@ n≥4、q≥2 を整数とする。既存の正整数相対速度 v_i がすべ�
 ## そうであるならば
 共通約数が1の場合や追加速度が q の倍数の場合を包摂するため、成立域の余裕と部分的な位相移動を検討する。当時のChatGPTはこの補題を任意の速度群へ一般化できなかった。新規実測・独立査読なし。本記録は導出済み補題の事後記録であり、事前登録や既存結果を書き換えない。
 
-背景移行で保持される位相関係と[数学的確定の宣言](../../AA-pi/runner-phase-transfer-20261231/RESEARCHER_DECLARATION_20270101_JA.md)のつながりを、研究進行報告の[第3.10節](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)に示す。
+関連する定式化は[全速度対の同時成立条件（第3.10節）](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)を参照。

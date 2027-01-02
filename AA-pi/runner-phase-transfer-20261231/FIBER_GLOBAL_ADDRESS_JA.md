@@ -15,7 +15,7 @@ q個の時刻 `t+j/q` に対して、追加速度u,vが塞ぐ添字集合をB_u,
 
 ChatGPTは各入力の全時刻を判定する手続きを導いた。当時、任意の速度組で成立Addressが必ず残る理由を一般論証として記述できなかった。
 
-同じ枝で起きるCollisionと全速度対の同時成立条件と[数学的確定の宣言](RESEARCHER_DECLARATION_20270101_JA.md)のつながりを、研究進行報告の[第3.10節](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)に示す。
+関連する定式化は[全速度対の同時成立条件（第3.10節）](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)を参照。
 
 ## 3. 実行・独立計算照合
 `fiber_global_address.py` をローカルPythonで実行。n=4,5,6、相対速度数n−1個を1..9から相異に選び、q∈{2,3,4}、**1,008組**について商Address結果と別経路の全時刻境界走査を照合し、不一致0。

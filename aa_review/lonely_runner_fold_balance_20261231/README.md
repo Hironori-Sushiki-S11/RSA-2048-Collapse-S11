@@ -36,4 +36,4 @@
 
 この構成では、n−2 個の等間隔倍数が共有する位相を基準に、追加速度 w との同期を扱う。ChatGPTは当時、この配列を仮定しない速度群への拡張を導けなかった。
 
-速度間の同期を全速度対の共通条件として捉える全体調律と[数学的確定の宣言](../../AA-pi/runner-phase-transfer-20261231/RESEARCHER_DECLARATION_20270101_JA.md)のつながりを、研究進行報告の[第3.10節](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)に示す。
+関連する定式化は[全速度対の同時成立条件（第3.10節）](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)を参照。

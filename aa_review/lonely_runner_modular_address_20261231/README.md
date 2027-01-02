@@ -30,7 +30,7 @@ Pythonの整数・`fractions.Fraction` を使い、`n=4,5,6,7`、各 `n-1` 個�
 ## AAの次のSelectにつながる関係
 2,720組の照合では、小分母のAddressを塞ぐ速度の組合せをHeld-Informationとして残した。ChatGPTは当時、この被覆情報から任意の速度群での非消滅を導けなかった。
 
-背景を移したときの妨害の再配置と[数学的確定の宣言](../../AA-pi/runner-phase-transfer-20261231/RESEARCHER_DECLARATION_20270101_JA.md)のつながりを、研究進行報告の[第3.10節](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)に示す。
+関連する定式化は[全速度対の同時成立条件（第3.10節）](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)を参照。
 
 検証コード：[`verify.py`](verify.py)
 

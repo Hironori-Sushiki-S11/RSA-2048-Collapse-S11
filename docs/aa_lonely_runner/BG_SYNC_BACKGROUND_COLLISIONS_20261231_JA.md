@@ -37,4 +37,4 @@ aa_bg_sync_bridge.log   556cc0fc0c3080b4815ae6fc820007db21efbb635c81b002e3f19e74
 - IKERU TABLE、BG-Sync、第二層 Select、一般証明への橋渡しを、個別手法へのスライドなしで実装・検証すること。
 - 既存の過大・未実行報告の訂正状況を個別証跡と照合すること。
 
-数学的Address地図上のCollisionが背景移行でどう変化するか、またその関係が[数学的確定の宣言](../../AA-pi/runner-phase-transfer-20261231/RESEARCHER_DECLARATION_20270101_JA.md)にどうつながるかを、研究進行報告の[第3.10節](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)に示す。
+関連する定式化は[全速度対の同時成立条件（第3.10節）](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)を参照。

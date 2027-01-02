@@ -61,4 +61,4 @@ python AA-pi/runner-phase-transfer-20261231/aa_orbit_escape.py
 
 ローカルで実行し、上記のハッシュを計算した。GitHubにはソースと本記録を登録し、JSONとログの値とハッシュを本記録に保持した。
 
-背景移行による妨害の解除と[数学的確定の宣言](RESEARCHER_DECLARATION_20270101_JA.md)のつながりを、研究進行報告の[第3.10節](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)に示す。
+関連する定式化は[全速度対の同時成立条件（第3.10節）](CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)を参照。

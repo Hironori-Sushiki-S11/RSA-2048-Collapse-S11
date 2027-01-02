@@ -84,7 +84,7 @@ $
 
 ## 6　次の問いと再現方法
 
-ChatGPTは当時、妨害集合の重なりから任意の速度群での非消滅を導く論証を組み立てられなかった。研究進行報告の[第3.10節](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)では、反転同期とCollisionによる妨害の再配置を、全速度対が一つの奇数列を共有する必要十分条件に結び、[数学的確定の宣言](../../AA-pi/runner-phase-transfer-20261231/RESEARCHER_DECLARATION_20270101_JA.md)の基盤を示す。
+[全速度対の同時成立条件（第3.10節）](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)では、各速度の成立区間が共通点を持つ条件を示す。任意の速度群での存在は本記録では証明していない。[撤回と訂正](../../docs/AA_RETRACTION_20270102_JA.md)を参照。
 
 このディレクトリで **node verify.mjs** を実行する。元の16時刻、30までの新構成、31の境界検査、第5節のビット選択例を再現する。数式による一般化と有限検査を区別し、既存研究に対する優先権は主張しない。
 

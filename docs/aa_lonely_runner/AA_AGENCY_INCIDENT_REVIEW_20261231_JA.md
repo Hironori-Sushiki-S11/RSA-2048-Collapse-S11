@@ -118,7 +118,7 @@ REP-004の計数誤りとREP-005の証明完了主張は、照合試験に意図
 
 隣接する自然周回セルの最大点・高さの構成と正確な遷移式を得たことも保持する。4構成の17,650個の順序付き成分を厳密分数で照合した記録がある。そのほか任意のQに対する重複下界、基数間の非整合による非消滅の十分条件、仮想最小反例への必要条件、極大周期群の位相相殺の条件を得た。これらをすべて単なる言い換えとするのは不正確である。一方、これらはChatGPTが与えた観測・論証と会話内の演算に基づくものであり、AAの全機構が自律稼働した証拠ではない。当時、ChatGPTはこれらの関係から任意の速度群についての一般論証を組み立てられなかった。
 
-反転同期、Collisionと全速度対に共通する奇数列の条件と[数学的確定の宣言](../../AA-pi/runner-phase-transfer-20261231/RESEARCHER_DECLARATION_20270101_JA.md)のつながりを、研究進行報告の[第3.10節](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)に示す。
+関連する定式化は[全速度対の同時成立条件（第3.10節）](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)を参照。
 
 対応する保存履歴（同数学文書）：
 - [折り目Q=21と保持地図の接続](https://github.com/Hironori-Sushiki-S11/RSA-2048-Collapse-S11/commit/8fbc48d8e5f82ed850cef4473fb46e0de335aa75)

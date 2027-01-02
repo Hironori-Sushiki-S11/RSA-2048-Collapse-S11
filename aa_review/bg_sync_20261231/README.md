@@ -24,4 +24,4 @@ SHA-256 for the **local Python script** after using a portable relative output p
 5. Exact rational recounting gave 8 points and contradicted the injected count of 9. The run left the simulated report REP-005 unresolved.
 6. The prototype used a hand-programmed selection rule. Its deferred tasks included formalizing the general argument, independent CI reproduction, and autonomous second-layer integration with IKERU TABLE and BG-Sync.
 
-[Section 3.10](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations) connects phase reversal, overlapping obstructions (Collision), and the shared odd-integer sequence for all velocity pairs to the [declaration](../../AA-pi/runner-phase-transfer-20261231/RESEARCHER_DECLARATION_20270101_JA.md).
+[Section 3.10](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations) gives an equivalent condition for simultaneous separation. The [correction](../../docs/AA_RETRACTION_20270102_JA.md) explains the limits of the test.

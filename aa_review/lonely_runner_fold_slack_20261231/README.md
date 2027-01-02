@@ -33,6 +33,6 @@ Python標準ライブラリの厳密有理数計算で、n=4..10、2既存速度
 GitHub上の `verify.py` は同じ計算規則を登録したコードであり、ローカルのコードとコメントが異なるため上記SHAをGitHubコードのハッシュとして扱わない。GitHub Actions/外部査読は未確認。
 
 ## 余裕の適用範囲と区間の端点
-この定理は既存速度に **正の余裕を持つ成立時刻がある**ことを仮定する。既存群の成立時刻が孤立点のみ（ε=0）の場合には適用できない。研究進行報告の[第3.10節](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)では、端点だけを共有する場合も含め、全速度対で同じ奇数列を用いる条件を[数学的確定の宣言](../../AA-pi/runner-phase-transfer-20261231/RESEARCHER_DECLARATION_20270101_JA.md)に接続している。
+この定理は既存速度に **正の余裕を持つ成立時刻がある**ことを仮定する。既存群の成立時刻が孤立点のみ（ε=0）の場合には適用できない。端点を含む場合は[全速度対の同時成立条件（第3.10節）](../../AA-pi/runner-phase-transfer-20261231/CHATGPT_PROOF_DETOUR_REPORT_20270101_JA.md#phase-relations)を参照。
 
 再現コード：[`verify.py`](verify.py)。

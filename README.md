@@ -1,5 +1,7 @@
 # IKERUSIKI Adaptive Address (PureAA)
 
+> **2027年1月2日　撤回と訂正**　AAによるAIの自律制御と、孤独な走者予想を含む未解決問題の一般証明を達成したとする記述を撤回しました。[ChatGPT等のAIによるポチョムキン理解とハルシネーションの訂正](docs/AA_RETRACTION_20270102_JA.md)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22378466.svg)](https://doi.org/10.5281/zenodo.22378466)
 
 ## AAの原理 ―― 折り紙に見る全体調律性

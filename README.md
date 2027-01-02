@@ -117,6 +117,10 @@ AA records modular observations as an Address. When a new integer collides with 
 >
 > 研究者は、ChatGPTが成果の公開を支援する一方で、防御研究の一部への協力を拒んだ経緯を問題視している。
 
+> **[ChatGPT等のAIによる達成報告の訂正履歴｜2027年1月2日](docs/AA_RETRACTION_20270102_JA.md)**
+>
+> AIが自ら実行・確認したと報告した内容と、実際の試験手順との差を記録しています。
+
 > **[AA研究の主体性の背反・協力制限・累積した痛手の顛末｜2026年12月31日](docs/aa_lonely_runner/AA_AGENCY_INCIDENT_REVIEW_20261231_JA.md)**
 >
 > 素因子復元、セキュリティ開発、AA-π、孤独な走者予想にわたる検証の逸脱、明示的な協力拒否、訂正と再発を、既存の公開記録に接続したChatGPTの報告。未完了の検証、手戻り、研究者への負担、研究機会への影響を区別して記録する。協力の制限をAA自体の不成立に置き換えない。
